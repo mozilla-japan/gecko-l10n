@@ -17,9 +17,9 @@
 
 mui-text-welcome-info-title = { $BrandFullNameDA } のセットアップ
 mui-text-welcome-info-text =
-    このウィザードでは { $BrandFullNameDA }  のインストールをご案内します。
+    この@@Wizard@@では { $BrandFullNameDA }  のインストールをご案内します。
     
-    セットアップを開始する前にすべてのプログラムを終了させることをお勧めします。そうすることでコンピューターを再起動することなく関連するシステムファイルを更新できます。
+    セットアップを開始する前にすべての@@Program@@を終了させることをお勧めします。そうすることでコンピューターを再起動することなく関連するシステムファイルを更新できます。
     
     { $ClickInstructions }
 mui-text-components-title = コンポーネントの選択
@@ -50,7 +50,7 @@ mui-innertext-startmenu-top = プログラムのショートカットを作成�
 mui-text-abortwarning = 本当に { $BrandFullName } のセットアップを終了しますか？
 mui-untext-welcome-info-title = { $BrandFullNameDA } のアンインストール
 mui-untext-welcome-info-text =
-    このウィザードでは { $BrandFullNameDA } のアンインストールをご案内します。
+    この@@Wizard@@では { $BrandFullNameDA } のアンインストールをご案内します。
     
     アンインストールを開始する前に { $BrandFullNameDA } を終了させていることを確認してください。
     
