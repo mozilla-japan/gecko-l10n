@@ -40,5 +40,5 @@ changes-context-menu-copy-rule =
 changes-context-menu-copy-declaration =
     .label = CSS 宣言をコピー
 changes-context-menu-select-all =
-    .label = すべて選択
+    .label = @@SelectAll@@
     .accesskey = A
