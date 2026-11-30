@@ -3,9 +3,9 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 # The non-variable portion of this MUST match the translation of
-# "PRIVATE_BROWSING_SHORTCUT_TITLE" in custom.properties
+# "private-browsing-shortcut-title" in installer/custom.ftl
 private-browsing-shortcut-text-2 = { -brand-shortcut-name } プライベートブラウジング
-# This MUST match the translation of "BRIEF_APP_DESC" in custom.properties
+# This MUST match the translation of "brief-app-desc" in installer/custom.ftl
 browser-shortcut-description = 高速でプライベートなウェブブラウジング
 # This is the initial default title for the browser window.
 # It gets updated based on loaded tabs or private browsing state.
@@ -895,10 +895,61 @@ urlbar-result-dates-ends-today = { $name } · 今日まで
 ## The flight status suggestions shows the flight time, origin and destination
 ## and the status like delayed, etc.
 
+# This string is shown in the result menu.
+urlbar-result-menu-dont-show-flight-status = フライト状況の提案を表示しない
+    .accesskey = n
+urlbar-result-flight-status-status-ontime = 定刻通り
+urlbar-result-flight-status-status-inflight = 航行中
+urlbar-result-flight-status-status-arrived = 到着
+urlbar-result-flight-status-status-cancelled = 欠航
+# Example: Delayed until 5:50pm
+# Variables:
+#   $departureEstimatedTime (string) - The estimated departure time.
+urlbar-result-flight-status-status-delayed = { $departureEstimatedTime } まで遅延
+# Example: 30 min left
+# Variables:
+#   $timeLeft (string) - Localized duration string, e.g., "1 hr, 30 min"
+urlbar-result-flight-status-time-left = 残り { $timeLeft }
+# Example: Los Angeles (LAX)
+# Variables:
+#   $city (string) - The city of the airport.
+#   $code (string) - The code of the airport.
+urlbar-result-flight-status-airport = { $city } ({ $code })
+# Example: AC 8170, Air Canada
+# Variables:
+#   $flightNumber (string) - The flight number.
+#   $airlineName (string) - The airline name.
+urlbar-result-flight-status-flight-number-with-airline = { $flightNumber }, { $airlineName }
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-flight-status =
+    .aria-label = フライト状況の提案
 
 ## These strings are used for sports suggestions in the urlbar. Sports
 ## suggestions show team names, scores, game times, etc.
 
+# This string is shown for a scheduled future game. Please list $homeTeam before
+# $awayTeam so that the ordering of teams in the string matches the ordering of
+# the team icons in the suggestion UI. Without violating the team ordering,
+# please use your language's equivalent of "vs". "and" is another option.
+# Variables:
+#   $homeTeam (string) - Name of the home team.
+#   $awayTeam (string) - Name of the visiting team.
+urlbar-result-sports-team-names = { $homeTeam } vs { $awayTeam }
+# This string is shown when the game is today, in the near future, or in the
+# recent past.
+# Variables:
+#   $date (string) - Localized date string, e.g., "Today", "Oct 31"
+#   $time (string) - Localized time
+urlbar-result-sports-game-date-with-time = { $date } { $time }
+urlbar-result-sports-status-live = ライブ
+urlbar-result-sports-status-final = 決勝戦
+urlbar-result-menu-dont-show-sports = スポーツの提案を表示しない
+    .accesskey = n
+# This accessibility label is read by screen readers when an item in the row is
+# selected.
+urlbar-result-aria-group-sports =
+    .aria-label = スポーツの提案
 
 ## Strings used for buttons in the urlbar
 
@@ -1032,6 +1083,11 @@ urlbar-group-quickactions =
 #  $engine (String): the name of the search engine used to search.
 urlbar-group-recent-searches =
     .label = 最近の検索
+# A label shown above the Shortcuts aka Top Sites group in the urlbar results
+# if there's another result before that group. This should be consistent with
+# addressbar-locbar-shortcuts-option.
+urlbar-group-shortcuts =
+    .label = ショートカット
 # The header shown above trending results.
 # Variables:
 #  $engine (String): the name of the search engine providing the trending suggestions
@@ -1201,6 +1257,7 @@ qrcode-save-button =
     .label = 保存
 qrcode-window-title = QR コード
 qrcode-dialog-title = QR コード
+qrcode-dialog-title-download-mobile = モバイル版 { -brand-product-name } をダウンロード
 qrcode-image =
     .aria-label = QR コード
 qrcode-close-button =
@@ -1702,6 +1759,7 @@ onboarding-aw-finish-setup-button =
 
 trustpanel-etp-label-enabled = 強化型トラッキング防止はオンです
 trustpanel-etp-label-disabled = 強化型トラッキング防止はオフです
+trustpanel-etp-label-redesign = 強化型トラッキング防止
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-etp-toggle-on =
@@ -1712,6 +1770,9 @@ trustpanel-etp-toggle-off =
     .aria-label = 強化型トラッキング防止: { $host } でオフ
 trustpanel-etp-description-enabled = このサイトでの動作に問題があるときはトラッキング防止をオフにしてみてください。
 trustpanel-etp-description-disabled = { -brand-product-name } は企業によるユーザー追跡を減らします。トラッキング防止をオンにすると、できるだけ多くのトラッカーをブロックします。
+trustpanel-trackercount-label = ブロックしたトラッカー数をアドレスバーに表示する
+trustpanel-trackercount-toggle =
+    .aria-label = ブロックしたトラッカー数をアドレスバーに表示します
 trustpanel-connection-label-secure = 接続は安全です
 trustpanel-connection-label-insecure = 接続は安全ではありません
 trustpanel-header-enabled = { -brand-product-name } が保護しています
@@ -1721,7 +1782,10 @@ trustpanel-description-enabled-insecure = { -brand-product-name } が不審な�
 trustpanel-header-disabled = 保護がオフになっています
 trustpanel-description-disabled = { -brand-product-name } によるトラッキング防止が動作していません。オンに戻すことをおすすめします。
 trustpanel-clear-cookies-button = Cookie とサイトデータを消去
+trustpanel-delete-site-data-button = サイトデータを削除
+trustpanel-fix-site-issue-button = サイトの問題を修正
 trustpanel-privacy-link = プライバシー設定
+trustpanel-manage-settings-button = 設定を管理
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-clear-cookies-header =
@@ -1731,10 +1795,23 @@ trustpanel-clear-cookies-subview-button-clear = 消去
 trustpanel-clear-cookies-subview-button-cancel = キャンセル
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
+trustpanel-clear-cookies-header-redesign =
+    .title = { $host } のサイトデータを削除します
+trustpanel-clear-cookies-description-redesign = サイトからログアウトされ、買い物かごが空になります。
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
 trustpanel-site-information-header =
     .title = { $host } への接続の保護
+# Variables
+#  $host (String): the hostname of the site that is being displayed.
+trustpanel-connection-info-header =
+    .title = { $host } の接続情報
+trustpanel-connection-secure = このサイトとの接続は安全です。
+trustpanel-connection-not-secure = このサイトとの接続は安全ではありません。
+trustpanel-connection-not-secure-description = このサイトではパスワードやクレジットカード情報等の入力を避けてください。盗聴から保護に役立ちます。
 trustpanel-siteinformation-morelink = サイトの詳細情報
 trustpanel-blocker-see-all = すべて表示
+trustpanel-blocker-see-trackers-button = トラッカーを見る
 # Variables
 #  $host (String): the hostname of the site that is being displayed.
 trustpanel-blocker-header =
@@ -1750,6 +1827,11 @@ urlbar-trust-icon-notsecure-label = 安全でない
 # Variables
 #  $count (number): the number of trackers blocked.
 urlbar-trust-icon-trackers-blocked-longform-label = { $count } 個のトラッカーをブロックしました
+# Variables:
+#   $count (Number) - Number of trackers blocked on the current site.
+urlbar-trust-icon-trackers-blocked-tooltip = このサイトで { $count } 個のトラッカーをブロックしました
+urlbar-trust-icon-no-trackers-found-tooltip = このサイトではトラッカーが見つかりませんでした
+urlbar-trust-icon-tracking-protection-off-tooltip = このサイトではトラッキング防止がオフです
 
 ## Variables
 ##  $count (String): the number of trackers blocked.
@@ -1760,6 +1842,16 @@ trustpanel-tracking-header = { -brand-product-name } はサイトが動作する
 trustpanel-tracking-description = トラッカーがブロックされると、一部のボタンやフォーム、ログインフィールドがうまく動作しない場合があります。
 trustpanel-insecure-section-header = 接続が安全ではありません
 trustpanel-insecure-description = このサイトに送信するデータは暗号化されません。第三者によるデータの盗聴や窃取、改竄のおそれがあります。
+# Title of the subview opened by trustpanel-fix-site-issue-button.
+trustpanel-site-issue-header =
+    .title = サイトが動作しない場合は、以下の手順を試してください。
+# Shown when the user reports that the current site isn’t working. It
+# introduces a bulleted list of features (trustpanel-site-issue-step-*) that
+# can break sites: turning them off one at a time helps the user find out
+# whether one of them causes the problem.
+trustpanel-site-issue-steps-intro = これらをオフにして問題が解決するか確認してください:
+trustpanel-report-broken-site-button = 動作しないサイトを報告
+trustpanel-report-broken-site-description = ご報告は { -brand-short-name } のすべてのユーザーのための改善に役立てられます。
 trustpanel-list-label-tracking-cookies = { $count } 個のクロスサイトトラッキング Cookie
 trustpanel-list-label-tracking-content = トラッキングコンテンツ
 trustpanel-list-label-fingerprinter = { $count } 個のフィンガープリント採取
@@ -1787,14 +1879,24 @@ trustpanel-blocker-section-header2 = このサイトで <span data-l10n-name="co
 
 ## Feature callout shown the first time the tracker count appears in the URL bar
 
+urlbar-trust-icon-tracker-count-callout-title = ユーザーのプライバシー保護
+urlbar-trust-icon-tracker-count-callout-subtitle = { -brand-short-name } は企業によるユーザー情報の収集を困難にします。盾アイコンを開いてブロックされたトラッカーを確認してください。
 
 ## Items of the bulleted list introduced by trustpanel-site-issue-steps-intro.
 ## Each one names a feature the user can turn off to check whether it causes
 ## the site issue.
 
+trustpanel-site-issue-step-extensions = 拡張機能
+trustpanel-site-issue-step-vpn = 組み込み VPN
+trustpanel-site-issue-step-etp = 強化型トラッキング防止
 
 ##  $count (String): the number of trackers blocked.
 
+trustpanel-blocker-section-header2-redesign = このサイトで { -brand-short-name } が <span data-l10n-name="count">{ $count }</span> 個のトラッカーをブロックしました
+trustpanel-blocker-description-redesign = これらのトラッカーによるユーザーのブラウジング情報の収集がブロックされました。
+trustpanel-no-trackers-header-redesign = このサイトではトラッカーが見つかりませんでした
+trustpanel-no-trackers-description-redesign = { -brand-short-name } が既知のトラッカーがないか確認しましたが見つかりませんでした。
+trustpanel-etp-off-description-redesign = 保護をオンにしてください。{ -brand-short-name } が既知のトラッカーによるユーザーのブラウジング情報の収集をブロックします。
 
 ## Reduced Protection Infobar ("ReducedProtectionNotification.sys.mjs")
 

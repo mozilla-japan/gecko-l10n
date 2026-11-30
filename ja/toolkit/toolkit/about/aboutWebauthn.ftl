@@ -18,6 +18,8 @@ about-webauthn-pin-section-title = PIN の管理
 about-webauthn-credential-management-section-title = 認証情報の管理
 about-webauthn-pin-required-section-title = PIN が必要
 about-webauthn-confirm-deletion-section-title = 削除の確認
+# Section showing a log of the messages exchanged with a security token (CTAP protocol).
+about-webauthn-logging-section-title = ログ記録
 # Registered biometric features for authentication. Mostly, but not exclusively, fingerprints.
 about-webauthn-bio-enrollment-section-title = 生体情報の登録
 
@@ -31,6 +33,9 @@ about-webauthn-text-non-ctap2-device = ご使用のセキュリティトーク�
 about-webauthn-text-not-available = このプラットフォームでは利用できません。
 about-webauthn-bio-enrollment-list-subsection-title = 登録:
 about-webauthn-add-bio-enrollment-section-title = @@New-CMD@@生体情報を追加
+about-webauthn-logging-warning = ログにはユーザー名やアカウント情報、ウェブサイトのアドレスなどの個人情報が含まれる可能性があります。共有する前に内容を確認してください。
+# CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
+about-webauthn-logging-scope-note = これは { -brand-short-name } ネイティブの CTAP 実装への要求のみが記録されます。プラットフォームの WebAuthn API やブラウザー拡張への要求は記録しません。
 
 ## Results label
 
@@ -75,6 +80,12 @@ about-webauthn-add-bio-enrollment-button = 生体情報を追加
 about-webauthn-cancel-button = キャンセル
 about-webauthn-send-pin-button = OK
 about-webauthn-delete-button = 削除
+# Starts recording the log of messages exchanged with a security token.
+about-webauthn-start-button = 開始
+# Stops recording the log of messages exchanged with a security token.
+about-webauthn-stop-button = 停止
+# Clears the log of messages exchanged with a security token.
+about-webauthn-clear-button = 消去
 about-webauthn-start-enrollment-button = 登録開始
 about-webauthn-update-button = 更新
 

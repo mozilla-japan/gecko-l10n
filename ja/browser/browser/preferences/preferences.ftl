@@ -2,6 +2,9 @@
 # License, v. 2.0. If a copy of the MPL was not distributed with this
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
+
+## Downloads - Files and applications
+
 global-privacy-control-description =
     .label = ウェブサイトにユーザーデータの販売や共有の拒否を通知する
     .accesskey = s
@@ -14,6 +17,12 @@ non-technical-privacy-heading =
 preferences-privacy-relay-available =
     .label = { -relay-brand-name } メールマスクのご提案
     .description = 受信トレイをスパムから守るため、本当のメールアドレスを隠します。
+preferences-window-lock-macos =
+    .label = プライベート@@Window@@を自動的にロックする
+    .description = コンピューターがロック、スリープ状態、またはスクリーンセーバーが開始された後、{ -brand-short-name } が端末のパスワードやパスキーを尋ねます。
+preferences-window-lock-windows =
+    .label = プライベート@@Window@@を自動的にロックする
+    .description = コンピューターがロックされた後、{ -brand-short-name } が端末のパスワードやパスキーを尋ねます。
 # Do not translate.
 # "Global Privacy Control" or "GPC" are a web platform feature name and abbreviation
 # included to facilitate power-user search of the about:preferences page.
@@ -217,6 +226,9 @@ open-external-link-next-to-active-tab =
 ask-on-close-multiple-tabs =
     .label = 同時に複数のタブを閉じる前に確認する
     .accesskey = m
+ask-on-close-multiple-tabs-pbmode =
+    .label = プライベート@@Window@@で複数のタブを閉じる前に確認する
+    .accesskey = v
 # This string is used for the confirm before quitting preference.
 # Variables:
 #   $quitKey (string) - the quit keyboard shortcut, and formatted
@@ -464,7 +476,7 @@ spellcheck-promo =
     .heading = スペルチェック機能の使い方
     .message = テキストフィールドで右クリックしてスペルチェックのオンとオフを切り替えるか、言語を変更します。テキストフィールドの種類によってスペルチェックが利用できない場合があります。
 
-## General Section - Files and Applications
+## Downloads - Files and applications
 
 files-and-applications-title = ファイルと@@Application@@
 download-save-files-header =
@@ -634,6 +646,14 @@ support-get-help =
     .label = ヘルプを表示
 support-share-ideas =
     .label = アイデアとフィードバックを共有
+
+## Firefox newsletter
+
+newsletter-settings-heading =
+    .label = { -brand-product-name } ニュースレター
+    .description = { -brand-product-name } を使いこなすためのアドバイスやニュースなどを受け取れます。
+newsletter-sign-up-link =
+    .label = アカウント登録
 
 ## General Section - Performance
 
@@ -1514,6 +1534,26 @@ payment-moz-box-item =
     .description = { $expDate }
 # Used in place of payment-moz-box-item when a security code is saved alongside
 # the card. Only the presence of a saved security code is ever shown, never the
+# code itself.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-with-security-code-3 =
+    .label = { $cardNumber }
+    .description = { $expDate } | { $securityCode } を保存しました
+# Used in place of payment-moz-box-item-with-security-code-3 for a card that has
+# a saved security code but no expiry date to show alongside it.
+# Variables:
+#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
+#   $securityCode (string) - The name of the card's security code, which depends
+#     on the card network (for example: CVV)
+payment-moz-box-item-security-code-only-3 =
+    .label = { $cardNumber }
+    .description = { $securityCode } を保存しました
+# Used in place of payment-moz-box-item when a security code is saved alongside
+# the card. Only the presence of a saved security code is ever shown, never the
 # code itself: "•••" stands for the hidden code, so keep it as is rather than
 # translating it into words.
 # Variables:
@@ -1534,23 +1574,6 @@ payment-moz-box-item-with-security-code-2 =
 payment-moz-box-item-security-code-only-2 =
     .label = { $cardNumber }
     .description = { $securityCode } •••
-# Used in place of payment-moz-box-item when a security code is saved alongside
-# the card. Only the presence of a saved security code is ever shown, never the
-# code itself. "CVV" is a common abbreviation for the security code printed on a
-# payment card; use whichever abbreviation is most familiar in your locale.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-#   $expDate (string) - The obscured expiry date of the credit card (for example: XX/2027)
-payment-moz-box-item-with-security-code =
-    .label = { $cardNumber }
-    .description = { $expDate } | CVV を保存しました
-# Used in place of payment-moz-box-item-with-security-code for a card that has a
-# saved security code but no expiry date to show alongside it.
-# Variables:
-#   $cardNumber (string) - The obscured credit card number (for example: ********* 2423)
-payment-moz-box-item-security-code-only =
-    .label = { $cardNumber }
-    .description = CVV を保存しました
 addresses-group =
     .label = 住所など
 payments-group =

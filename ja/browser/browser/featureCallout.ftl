@@ -203,6 +203,20 @@ tab-groups-2026-onboarding-callout-subtitle = 作業やトピックごとにタ�
 # callout UI. "Start a group" means "create a new tab group."
 tab-groups-2026-onboarding-cta-button = グループを作成する
 
+## Closed-browser web notifications callout
+## Shown after the browser starts delivering notifications from sites the
+## user has allowed, even while the browser is closed.
+
+closed-browser-notifications-callout-title = { -brand-short-name } を閉じた状態でウェブ通知を受け取る
+# <a data-l10n-name="learn-more"> is a link to a support article.
+closed-browser-notifications-callout-body = { -brand-short-name } を閉じていても、許可したサイトが通知を送信できるようになりました。<a data-l10n-name="learn-more">詳細情報</a>
+# Opens the notification settings.
+closed-browser-notifications-callout-manage-button = 管理
+# Stops notifications from being delivered while the browser is closed.
+closed-browser-notifications-callout-turn-off-button = オフにする
+# Keeps notifications being delivered while the browser is closed.
+closed-browser-notifications-callout-keep-on-button = 維持する
+
 ## Sidebar Vertical Tabs Strings
 
 vertical-tabs-callout-1-title = 多すぎるタブに目が回る？

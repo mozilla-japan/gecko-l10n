@@ -282,6 +282,9 @@ colorway-removal-notice-button = 更新された Colorway テーマを入手
 # This notice is only visible on Windows.
 forced-colors-theme-notice =
     .message = Windows のコントラスト設定が { -brand-short-name } のテーマを上書きしています。{ -brand-short-name } でテーマを使用するには、これらの設定をオフに切り替えてください。
+# Message-bar notice shown in the about:addons themes list view after users opt in into the Smart Window mode.
+smartwindow-themes-notice =
+    .message = { -smart-window-brand-name } にはシステム設定に従った独自のライトテーマとダークテーマが組み込まれています。
 privacy-policy = プライバシーポリシー
 # Refers to the author of an add-on, shown below the name of the add-on.
 # Variables:

@@ -7,6 +7,9 @@ about-translations-title = { -brand-short-name } 翻訳
 # The brief description of the Translations functionality on the page.
 about-translations-description = ユーザーのプライバシーを尊重するお手軽翻訳。
 about-translations-learn-more-link = 詳細情報
+# This button closes the about:translations page's split-view tab, and leaves the adjacent tab open as a full tab.
+about-translations-split-view-close-button =
+    .title = { -brand-short-name } 翻訳を閉じます
 # An info message displayed if the device's hardware is not compatible with the Translations feature requirements.
 about-translations-unsupported-info-message-2 =
     .heading = この端末では翻訳機能が利用できません

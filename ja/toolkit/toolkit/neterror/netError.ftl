@@ -14,6 +14,7 @@ neterror-dns-not-found-title = サーバーが見つかりませんでした
 neterror-malformed-uri-page-title = 不正な URL
 general-body-title = 注意してください。何かがいつもと違います。
 problem-with-this-site-title = このサイトに問題があるようです
+neterror-http-auth-scheme-disabled-title = このサイトのログイン方式はオフになっています
 
 ## Error page actions
 
@@ -160,6 +161,7 @@ neterror-unsafe-content-type = この問題をウェブサイトの管理者に�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 neterror-basic-http-auth = 接続が安全でないため { -brand-short-name } は { $hostname } を信頼しません。URL を HTTPS に変更してみてください。
+neterror-http-auth-scheme-disabled = このサイトにログインする必要がある場合はシステム管理者に問い合わせてください。
 neterror-nss-failure-not-verified = 受信したデータの真正性を検証できなかったため、このページは表示できませんでした。
 neterror-nss-failure-contact-website = この問題をウェブサイトの管理者に連絡してください。
 # Variables:
@@ -245,6 +247,9 @@ fp-neterror-coop-coep-intro = { -brand-short-name } がこのページの読み�
 fp-neterror-blocked-by-policy-intro = あなたの所属組織が、このページまたはウェブサイトへのアクセスをブロックしました。
 fp-neterror-http-auth-disabled-intro = このサイトに偽装した何者かがユーザー名やパスワード、メールアドレスなどの個人情報を盗もうとする可能性があります。
 fp-neterror-http-auth-disabled-secure-connection = このサイトには安全な接続が必要です。訪問するために例外を追加することはできません。
+# Variables:
+#   $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-http-auth-scheme-disabled-intro = <strong>{ $hostname }</strong> が接続設定でオフになっている方式を使用してログインするよう求めています。
 fp-neterror-why-did-this-happen = なぜこのようなことが起こったのか？
 # This string appears after the following string: "What makes the site look dangerous?" (fp-certerror-why-site-dangerous)
 fp-neterror-cypher-overlap-why-dangerous-body = このサイトは既知のセキュリティの問題が修正されていない古いソフトウェアを使用しているようです。
@@ -258,4 +263,6 @@ fp-neterror-coop-coep-why-did-this-happen-body = 時々、ウェブサイト側�
 fp-learn-more-about-https-connections = HTTPS 接続についての詳細情報
 fp-neterror-vpn-error-title = VPN に接続できませんでした
 fp-neterror-vpn-error-description = 数分後にもう一度試してください。
+fp-neterror-vpn-error-continue-button = VPN 無しで続ける
+    .accesskey = C
 fp-neterror-denied-port-access = 通常、ウェブサイトの表示以外の目的で使用されるネットワークポートがこのアドレスでは使用されています。ユーザーを保護するため { -brand-short-name } がリクエストをキャンセルしました。

@@ -177,11 +177,6 @@ genai-options-hide-shortcut =
 genai-options-about-chatbot =
     .label = { -brand-short-name } の AI チャットボットについて
 
-## Chatbot message
-
-genai-page-warning =
-    .message = ページ内容が多いため、部分的な要約が表示されています。
-
 ## Chatbot footer
 
 genai-page-button-summarize = ページを要約

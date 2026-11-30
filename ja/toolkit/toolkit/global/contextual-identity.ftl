@@ -99,3 +99,5 @@ user-context-icon-circle =
     .label = 丸
 user-context-icon-fence =
     .label = 柵
+user-context-icon-robot =
+    .label = ロボット

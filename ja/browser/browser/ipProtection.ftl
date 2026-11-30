@@ -185,6 +185,13 @@ ipprotection-connection-status-connecting-1 = VPN に接続しています...
 # Button to turn off the VPN
 ipprotection-button-turn-vpn-off-1 = オフにする
 
+## Unlimited bandwidth disclaimer shown during a promotion or if the user has a Mozilla VPN subscription
+
+# Variables
+#   $endDate (date) - The date the promotion ends, formatted as month and day (e.g. "January 31")
+ipprotection-unlimited-bandwidth-promo = { DATETIME($endDate, month: "long", day: "numeric") } まで帯域が無制限です
+ipprotection-unlimited-bandwidth-upgraded = 無制限の帯域
+
 ## Location controls
 
 # The button displays the selected VPN location.
@@ -211,6 +218,12 @@ ipprotection-locations-subview-promo =
     .heading = { -mozilla-vpn-brand-name } で先進の保護を入手
     .message = ブラウジング場所を 300 か所以上から選んで、5 台までのお持ちの端末のすべてのアプリを保護します。
 ipprotection-locations-subview-promo-button = { -mozilla-vpn-brand-name } を入手
+# Variables:
+#   $count (number) - The number of additional VPN locations available after setting Firefox as the default browser
+ipprotection-locations-subview-set-default-promo =
+    .heading = さらに多くの接続先と手厚い保護。
+    .message = { -brand-short-name } を@@DefaultBrowser@@にすると、さらに { $count } か所の接続先が追加されます。ここでは組み込まれた VPN でリンクが開かれます。
+ipprotection-locations-subview-set-default-promo-button = { -brand-short-name } でリンクを開く
 
 ## VPN paused state
 
@@ -247,6 +260,11 @@ ipprotection-message-bandwidth-warning =
 ipprotection-message-bandwidth-warning-mb =
     .heading = VPN データの使用量が上限に近づいています
     .message = 今月は残り { $maxUsage } GB 中 { $usageLeft } MB です。
+# Variables
+#   $additionalLocationsCount (number) - The number of additional VPN locations now available
+ipprotection-message-default-browser-confirmation =
+    .heading = さらに { $additionalLocationsCount } か所の VPN 接続先が追加されました
+    .message = { -brand-short-name } を@@DefaultBrowser@@に選んでくださりありがとうございます。ブラウジングできる接続先をさらに追加しました。
 ipprotection-message-continuous-onboarding-intro = VPN をオンにしてあなたの現在位置を隠し、ブラウジングを暗号化します。
 ipprotection-message-continuous-onboarding-autostart = <a data-l10n-name="setting-link">VPN をオンに設定</a> すると、{ -brand-short-name } の起動時に追加の保護レイヤーが適用されます。
 ipprotection-message-continuous-onboarding-site-settings = VPN を利用するウェブサイトを { -brand-short-name } に記憶させましょう。これらはいつでも <a data-l10n-name="setting-link">設定</a> で変更できます。
@@ -257,6 +275,12 @@ ipprotection-come-back-title = もう一度、組み込み VPN を試しませ�
 ipprotection-message-body-hide-location = { -brand-product-name } の接続元を隠してプライバシー保護とコントロールを強化します。
 ipprotection-connection-status-generic-error-title-1 = VPN に接続できませんでした
     .aria-label = VPN に接続できませんでした
+ipprotection-connection-status-try-again-button = 再試行
+# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn = VPN 無しで続ける
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title = 再試行...
+    .aria-label = もう一度試します...
 
 ## IP Protection bandwidth callouts
 

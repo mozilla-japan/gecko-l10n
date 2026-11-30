@@ -23,6 +23,9 @@ menu-history-chats-recent =
     .label = 最近のチャット
 smartwindow-fullpage-heading = { -smart-window-brand-name }
 smartwindow-document-title = @@NewTab@@
+main-context-menu-open-link-new-smart-window-2 =
+    .label = @@New-CMD@@{ -smart-window-brand-name }で開く
+    .accesskey = S
 
 ## Smart Window Toggle Button
 
@@ -98,28 +101,16 @@ aiwindow-website-chip-remove-button =
 ## Firstrun onboarding
 
 aiwindow-firstrun-title = { -smart-window-brand-name }へようこそ
-aiwindow-firstrun-model-title = どれを重視しますか？
 aiwindow-firstrun-model-title-v2 = 始めに AI モデルを選んでください
-aiwindow-firstrun-model-subtitle = AI モデルを選んで{ -smart-window-brand-name }を強化。いつでも切り替えられます。
 aiwindow-firstrun-model-subtitle-v2 = 各モデルは開いているタブの要約、比較、探索に役立ちます。いつでも切り替えられます。
-aiwindow-firstrun-model-fast-label = 高速
-aiwindow-firstrun-model-fast-body = すばやく答えます
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-fast-label-v2 = 高速: { $shortName }
 aiwindow-firstrun-model-fast-body-v2 = 移動中などすばやく回答が欲しい場合に最適です
-# $model (string) - The name of the AI model
-# $ownerName (string) - The name of the model owner/provider
-# $shortName (string) - The short name of the model version
-aiwindow-firstrun-model-chip-subtitle = { $ownerName } による AI モデル { $model }
-aiwindow-firstrun-model-allpurpose-label = 柔軟
-aiwindow-firstrun-model-allpurpose-body = 多くのニーズに適応します
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-flexible-label = 柔軟: { $shortName }
 aiwindow-firstrun-model-flexible-body = 様々なタスクに適応します
 # Recommended represents the chat brand and model we recommend for users. Only affects European users.
 aiwindow-firstrun-model-recommended = おすすめ
-aiwindow-firstrun-model-personal-label = 私的
-aiwindow-firstrun-model-personal-body = 最も適した回答を返します
 # $shortName (string) - The short name of the model version
 aiwindow-firstrun-model-personal-label-v2 = 私的: { $shortName }
 aiwindow-firstrun-model-personal-body-v2 = 言語を越えて私的な用途に役立ちます
@@ -133,16 +124,25 @@ aiwindow-input-model-select-button-label-fast = 高速
 aiwindow-input-model-select-button-label-allpurpose = 柔軟
 aiwindow-input-model-select-button-label-personal = 私的
 aiwindow-input-model-select-button-label-custom = カスタム
-aiwindow-input-model-select-button-description-custom = 使用する LLM を指定します
-# Variables:
-# $ownerName (string) - The name of the model owner/provider
-# $model (string) - The model name
-aiwindow-input-model-select-menu-item-description = { $ownerName } { $model }
-aiwindow-input-model-select-menu-item-description-custom = LLM を指定する
+# Auto lets Smart Window pick the model for each request.
+aiwindow-input-model-select-button-label-auto = 自動選択
 aiwindow-input-model-select-default-badge =
     .label = @@Default@@
     .title = 選択された@@Default-@@ AI モデル
+# Badge next to the Auto model in the smartbar model select, shown when Auto
+# isn't the default model.
+aiwindow-input-model-select-recommended-badge =
+    .label = おすすめ
+    .title = おすすめの AI モデル
 aiwindow-input-model-select-settings-link = AI モデルの設定
+
+## Descriptions shown under each model in the smartbar model select when the
+## Auto model is offered.
+
+aiwindow-input-model-select-auto-description = { -smart-window-brand-name } があなたのタスクに最適なモデルを選択します
+aiwindow-input-model-select-fast-description = すばやく回答を求めたいときに最適です
+aiwindow-input-model-select-flexible-description = 様々なタスクに適応します。
+aiwindow-input-model-select-personal-description = 複数言語でのチャットや閲覧に向いています。
 
 ## Firstrun memories onboarding
 
@@ -377,3 +377,98 @@ aiwindow-starter-scroll-end =
 aiwindow-starter-dismiss =
     .title = { $text } を閉じます
     .aria-label = { $text } を閉じる
+
+## Single-page onboarding
+
+# The line break is intentional and is preserved when displayed.
+smartwindow-onboarding-welcome-subtitle =
+    一緒に仕事を片付けます。
+    計画、比較、探索など。
+smartwindow-onboarding-title = あなただけの設定にします
+smartwindow-onboarding-subtitle = { -smart-window-brand-name } をお好みにセットアップします。設定からいつでも変更可能です。
+smartwindow-onboarding-model-label = あなたの AI モデルを選んでください
+smartwindow-onboarding-model-description = { -smart-window-brand-name } で AI モデルがチャットとアクションを動作させます。
+smartwindow-onboarding-model-auto = 自動選択
+# Badge identifying the recommended model during onboarding: Mistral in the EEA, Auto elsewhere.
+smartwindow-onboarding-model-recommended = おすすめ
+smartwindow-onboarding-model-auto-description = { -smart-window-brand-name } があなたの作業に最適なモデルを選択します
+smartwindow-onboarding-model-mistral-description = 複数言語でのチャットや閲覧に向いています
+smartwindow-onboarding-model-gemini-description = すばやく回答を求めたいときに最適です
+smartwindow-onboarding-memories-label = { -smart-window-brand-name } がどのように学ぶか選んでください
+smartwindow-onboarding-memories-description = { -smart-window-brand-name } はチャットや閲覧から学習して AI メモリーを作成します。これらはユーザー体験をパーソナライズするために使用されます。
+smartwindow-onboarding-memories-both = チャットと閲覧
+smartwindow-onboarding-memories-browsing = 閲覧のみ
+smartwindow-onboarding-memories-chats = チャットのみ
+smartwindow-onboarding-memories-none = 操作から学習しない
+smartwindow-onboarding-memories-both-description = { -smart-window-brand-name } 内のチャット、{ -brand-short-name } での閲覧
+smartwindow-onboarding-memories-browsing-description = { -brand-short-name } での閲覧
+smartwindow-onboarding-memories-chats-description = { -smart-window-brand-name } 内のチャット
+smartwindow-onboarding-memories-none-description = あなたに合わせた提案が減るため、チャットのたびに詳細な指示を繰り返す必要があります。
+smartwindow-onboarding-default-window =
+    .label = { -smart-window-brand-name } で始める
+    .description = { -brand-short-name } の起動、再起動、他のアプリからリンクを開いたときに使用します。
+smartwindow-onboarding-save =
+    .label = 保存して続行
+
+## Smart Form Fill
+## Generates values for form fields from one or more sources, which are tabs
+## selected by the user.
+
+# Accessible name for the Smart Form Fill autocomplete row, read by screen
+# readers only. Should match the visible ai-smart-form-fill-autocomplete-sources-label.
+ai-smart-form-fill-autocomplete-label = ソースから入力
+ai-smart-form-fill-autocomplete-loading = 読み込み中
+ai-smart-form-fill-autocomplete-sources-label = ソースから入力
+ai-smart-form-fill-autocomplete-choose-tabs = このフォームに関連するページを開くか選択して自動入力の候補を取得します
+ai-smart-form-fill-autocomplete-open-tabs = このフォームに関連するページを開いて自動入力の候補を取得します
+ai-smart-form-fill-close-review-button =
+    .label = 閉じる
+# Variables:
+#   $tabs (number) - The number of tabs used as a source for autofill
+ai-smart-form-fill-autocomplete-tabs-count = タブ { $tabs } 個
+# Button in the autocomplete row that opens the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-button = ソースを編集
+# Title of the dialog for choosing sources.
+ai-smart-form-fill-edit-sources-title = ソースの編集
+ai-smart-form-fill-suggested-tabs-heading = 提案されたタブ
+ai-smart-form-fill-other-tabs-heading = 他のタブ
+# Variables:
+#   $tabTitle (string) - Title of the tab controlled by the toggle
+ai-smart-form-fill-tab-select-toggle =
+    .aria-label = “{ $tabTitle }” のタブ選択を切り替えます
+ai-smart-form-fill-cancel-tab-select-button =
+    .label = キャンセル
+ai-smart-form-fill-accept-tab-select-button =
+    .label = 完了
+ai-smart-form-fill-fill-form-button =
+    .label = フォームに入力
+ai-smart-form-fill-review-heading = 入力候補をレビュー
+# Variables:
+#   $count (number) - The number of generated form field suggestions
+ai-smart-form-fill-review-description = { $count } 個のフィールドの入力候補が見つかりました。正しくないものを編集または削除してください。
+# Used when a field of the form being filled in doesn’t have a name to use as
+# its label.
+ai-smart-form-fill-field-fallback-label =
+    .label = フィールド
+ai-smart-form-fill-jump-to-bottom =
+    .tooltiptext = 下部へジャンプします
+    .aria-label = 入力候補の最下部へジャンプします
+ai-smart-form-fill-cancel-review-button =
+    .label = キャンセル
+ai-smart-form-fill-finding-suggestions = 入力候補を検索しています
+# Accessible name for the button showing a “stop” icon, read by screen readers
+# only.
+ai-smart-form-fill-stop-finding-suggestions =
+    .aria-label = 入力候補の検索を停止します
+ai-smart-form-fill-success-heading = 入力候補をフォームに追加しました
+ai-smart-form-fill-success-description = 送信する前に、フォームへの入力を見直して残りのフィールドにも入力してください。
+ai-smart-form-fill-no-changes-heading = フォームに追加するものはありません
+ai-smart-form-fill-no-changes-description = いくつかのフィールドが変更またはすでに入力されています。もう一度試すには、フィールドの内容を消去して選択し、ソースからの入力を選んでください。
+ai-smart-form-fill-no-suggestions-heading = 入力候補が見つかりませんでした
+ai-smart-form-fill-no-suggestions-description = このフォームを読み取れないか、ソース内に一致するものを見つけられません。別のソースを選んでください。
+ai-smart-form-fill-error-try-again-heading = 入力候補がフォームに追加されませんでした
+ai-smart-form-fill-error-try-again-description = 問題が発生しました。もう一度候補を追加してみてください。
+ai-smart-form-fill-error-heading = 入力候補を追加しませんでした
+ai-smart-form-fill-error-description = 問題が発生しました。もう一度試すには、フォームフィールドを選択し、ソースからの入力を選んでください。
+ai-smart-form-fill-try-again-button =
+    .label = 再試行

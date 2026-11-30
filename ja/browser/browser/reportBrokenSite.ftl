@@ -6,8 +6,11 @@ report-broken-site-mainview-title = 動作しないサイトを報告
 report-broken-site-panel-header =
     .label = 動作しないサイトを報告
     .title = 動作しないサイトを報告
+report-broken-site-panel-intro-text2 = ご報告は、すべての人のための { -brand-product-name } の改善に役立てられます。
 report-broken-site-panel-intro-text = ご報告は、{ -brand-product-name } の問題を理解して解決し、すべての人にとって製品をより良くするために役立ちます。
 report-broken-site-panel-learn-more-link = 詳細情報
+# Label above the address of the page being reported.
+report-broken-site-panel-site-address-label = サイトのアドレス
 report-broken-site-panel-url-label = 動作しないサイトの URL
 report-broken-site-panel-reason-intro-text = 何が動作しませんか？
 report-broken-site-panel-reason-load-moz-box-button =
@@ -32,9 +35,15 @@ report-broken-site-panel-reason-deceptive-moz-box-button =
 report-broken-site-panel-reason-other-moz-box-button =
     .label = その他
 report-broken-site-panel-instructions-other = 問題について、できるだけ詳しく書いてください。調査の助けになります。
+# Shown above the description field when a description is optional.
+report-broken-site-panel-instructions-optional = 問題の詳細を記入してください (任意)
 report-broken-site-panel-instructions-other-optional = 問題について、できるだけ詳しく書いてください。調査の助けになります。(任意)
 report-broken-site-panel-description2 =
     .placeholder = 何が起こりましたか？ どのような動作を期待していましたか？ 問題を再現する手順を記入してください。
+# Opens a website in a new tab to send more details about the problem.
+# $website (String) - The name of the website, for example "webcompat.com".
+report-broken-site-panel-send-info-website-button =
+    .label = { $website } 経由で情報を送信
 report-broken-site-panel-send-more-info-button =
     .label = 詳しい情報を送信
 report-broken-site-panel-button-cancel =
@@ -60,6 +69,8 @@ report-broken-site-panel-blocked-trackers-label2 =
     .label = トラッキング防止でブロックされたアイテムのリストを送信する
 report-broken-site-panel-url-input-label =
     .aria-label = 報告されたページの URL
+report-broken-site-panel-view-diagnostic-data-button =
+    .label = 診断データを表示
 report-broken-site-panel-preview-button =
     .label = レポートをプレビュー
 report-broken-site-panel-preview-header2 =
