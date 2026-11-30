@@ -66,6 +66,11 @@ about-logging-preset-gfx-description = グラフィックの問題を診断す�
 # This is specifically "Microsoft Windows". Microsoft normally doesn't localize it, and we should follow their convention here.
 about-logging-preset-windows-label = Windows
 about-logging-preset-windows-description = Microsoft Windows 特有の問題を診断するログモジュールです
+# Input Method refers to the IME.
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-label = IME
+# IME is a component of the operating system used to input Asian languages.
+about-logging-preset-ime-description = キーボードと Input Method Editor (IME) の問題を診断するログモジュールです
 about-logging-preset-custom-label = カスタム
 about-logging-preset-custom-description = 手動で選択されたログモジュールです
 # Error handling

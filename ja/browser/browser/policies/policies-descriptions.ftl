@@ -17,6 +17,7 @@ policy-AllowFileSelectionDialogs = ファイル選択ダイアログを許可し
 policy-AppAutoUpdate = アプリケーションの自動更新を有効または無効にします。
 policy-AppUpdatePin = { -brand-short-name } が指定のバージョン以降に更新されるのを抑止します。
 policy-AppUpdateURL = アプリケーションのカスタム更新 URL を設定します。
+policy-Authentication2 = ウェブサイトが対応する統合認証を設定します。その HTTP 認証スキームは無効化されます。
 policy-Authentication = ウェブサイトが対応する統合認証を設定します。
 policy-AutofillAddressEnabled = アドレスの自動入力を有効にします。
 policy-AutofillCreditCardEnabled = 支払い方法の自動入力を有効にします。

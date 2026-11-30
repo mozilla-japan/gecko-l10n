@@ -1127,9 +1127,6 @@ newtab-weather-search-back-button =
 # lists matching locations as the user types.
 newtab-weather-location-search-results =
     .aria-label = 場所の提案
-newtab-weather-cancel-input =
-    .title = キャンセルします
-    .aria-label = キャンセル
 # "Current" refers to the user's physical/geographic location detected via geolocation.
 newtab-weather-change-location-search-use-current =
     .label = 現在地を使用する
@@ -1386,10 +1383,6 @@ newtab-widget-lists-menu-create = @@New-CMD@@リストを作成
 newtab-widget-lists-menu-delete = このリストを削除
 newtab-widget-lists-menu-copy = リストをクリップボードにコピー
 newtab-widget-lists-menu-learn-more = 詳細情報
-# "Change" is a verb here: the button switches which list is shown
-newtab-widget-lists-change-list =
-    .title = リストを変更します
-    .aria-label = リストを変更
 newtab-widget-lists-button-add-item = アイテムを追加
 newtab-widget-lists-input-add-an-item2 =
     .placeholder = アイテムを追加します
@@ -1805,8 +1798,6 @@ newtab-sports-widget-team-tbd = 未定
 newtab-sports-widget-message-wallpapers-title = 新しい壁紙でワールドカップをキックオフ
 newtab-sports-widget-message-wallpapers-body = トーナメント試合の日に備えてブラウザーにエネルギー注入
 newtab-sports-widget-message-wallpapers-cta = 壁紙を選ぶ
-newtab-sports-widget-message-wallpapers-semifinals-title = 準決勝用の新しい壁紙を入手
-newtab-sports-widget-message-wallpapers-semifinals-body = ワールドカップの大事な試合のためにステージを設定しましょう。
 newtab-sports-widget-message-add-widgets-cta =
     .label = ウィジェットを追加
 newtab-sports-widget-message-day-in-play-title = { -brand-product-name } ウィジェットで試合の日に備えましょう

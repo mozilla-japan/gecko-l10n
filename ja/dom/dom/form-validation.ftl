@@ -51,3 +51,13 @@ dom-form-validation-step-mismatch-one-value = 正しい値を選択してくだ�
 #   $maximum (String) - The latest time allowed in the field.
 dom-form-validation-time-reversed-range = { $minimum } から { $maximum } の間の値を選択してください。
 dom-form-validation-bad-input-number = 数値を入力してください。
+# Variables:
+#   $maxLength (Number) - Maximum number of characters allowed in the field. Only use it to select the plural form, don't display it.
+#   $maxLengthText (String) - Maximum number of characters allowed in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-long = このテキストを { $maxLengthText } 文字以下に短くしてください (現在 { $textLength } 文字)。
+# Variables:
+#   $minLength (Number) - Minimum number of characters required in the field. Only use it to select the plural form, don't display it.
+#   $minLengthText (String) - Minimum number of characters required in the field, as digits.
+#   $textLength (String) - Number of characters currently in the field, as digits.
+dom-form-validation-text-too-short = 最低 { $minLengthText } 文字以上にしてください (現在 { $textLength } 文字)。

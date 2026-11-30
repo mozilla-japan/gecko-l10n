@@ -32,24 +32,21 @@ ai-window-smart-cursor-in-smart-window =
 smart-window-model-section =
     .label = アシスタントのモデル
     .description = 利用に際して重点を置きたいことをベースにしたモデルを選んでください。
+smart-window-model-section-v2 =
+    .label = AI モデル
+    .description = AI モデルがチャットとアクションを動作させます。
 smart-window-model-radio-group =
     .aria-label = アシスタントのモデル
 smart-window-model-learn-link = モデルについての詳細情報
+smart-window-model-auto =
+    .label = 自動 AI モデル
+    .description = { -smart-window-brand-name } があなたのタスクに最適なモデルを選択します。
 
 ## Full name indicates the full version name of the model currently listed along with its publisher
 ##   $shortName (string) - The display name of the model collection
 ##   $model (string) - The name of the AI model
 ##   $ownerName (String) - The name of owner of the AI model
 
-smart-window-model-fast =
-    .label = 高速: すばやく回答します
-    .description = { $model } ({ $ownerName } によるモデル)
-smart-window-model-flexible =
-    .label = 柔軟: 多くのニーズに合致します
-    .description = { $model } ({ $ownerName } によるモデル)
-smart-window-model-personal =
-    .label = パーソナル: 最も的確な回答を得られます
-    .description = { $model } ({ $ownerName } によるモデル)
 smart-window-model-custom =
     .label = カスタム: ユーザーが選択した LLM を使用します
 smart-window-model-custom-name =
@@ -69,6 +66,10 @@ smart-window-model-custom-save-confirmation = モデルの詳細を保存しま�
 ai-window-memories-section =
     .label = AI メモリー
     .description = { -brand-short-name } はユーザーの活動を学習して AI メモリーを作成できます。これらは応答のパーソナライズに役立てられ、この端末にのみ保存されます。
+ai-window-memories-section-v2 =
+    .label = AI メモリー
+    .description = { -brand-short-name } はユーザーの活動を学習して AI メモリーを作成できます。これらはユーザー体験に役立てられ、この端末にのみ保存されます。
+
 ai-window-learn-from-chat-activity =
     .label = { -smart-window-brand-name } のチャットから学習する
 ai-window-learn-from-browsing-activity =
@@ -112,3 +113,12 @@ smart-window-model-flexible-v2 =
 smart-window-model-personal-v2 =
     .label = { $shortName }: 私的
     .description = 言語を越えて私的な用途に役立ちます。モデル名称: { $model } by { $ownerName }
+smart-window-model-qwen =
+    .label = { $shortName }
+    .description = 様々なタスクに適応します。正式名: { $model } by { $ownerName }
+smart-window-model-mistral =
+    .label = { $shortName }
+    .description = 複数言語でのチャットや閲覧に向いています。正式名: { $model } by { $ownerName }
+smart-window-model-gemini =
+    .label = { $shortName }
+    .description = すばやく回答を求めたいときに最適です。正式名: { $model } by { $ownerName }

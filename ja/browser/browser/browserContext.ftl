@@ -147,6 +147,30 @@ main-context-menu-edit-bookmark-2 =
 main-context-menu-edit-bookmark-with-shortcut-2 =
     .aria-label = ブックマークを編集...
     .tooltiptext = ブックマークを編集します ({ $shortcut })
+main-context-menu-open-link-2 =
+    .label = 開く
+    .accesskey = O
+main-context-menu-open-link-new-tab-2 =
+    .label = @@NewTab@@で開く
+    .accesskey = T
+main-context-menu-open-link-split-view-2 =
+    .label = 分割ビューで開く
+    .accesskey = M
+main-context-menu-open-link-container-tab-2 =
+    .label = @@New-CMD@@コンテナータブで開く
+    .accesskey = w
+main-context-menu-open-link-new-window-2 =
+    .label = @@NewWindow@@で開く
+    .accesskey = d
+main-context-menu-open-link-mini-window =
+    .label = ミニ@@Window@@で開く
+    .accesskey = M
+main-context-menu-open-link-new-private-window-2 =
+    .label = @@New-CMD@@プライベート@@Window@@で開く
+    .accesskey = P
+main-context-menu-bookmark-link-3 =
+    .label = ブックマーク...
+    .accesskey = B
 # Variables
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 main-context-menu-bookmark-page-with-shortcut =
@@ -376,6 +400,9 @@ main-context-menu-add-engine =
 main-context-menu-turn-on-actions-menu =
     .label = アクションメニューをオンにする
     .accesskey = A
+main-context-menu-link-send-to-your-devices =
+    .label = あなたの端末へ送信
+    .accesskey = n
 main-context-menu-link-send-to-device =
     .label = リンクを端末へ送信
     .accesskey = n
@@ -443,6 +470,11 @@ main-context-menu-inspect-a11y-properties =
 main-context-menu-eme-learn-more =
     .label = DRM の詳細...
     .accesskey = D
+# Variables
+#   $containerName (String): The name of the current container
+main-context-menu-open-link-in-container-tab-2 =
+    .label = @@New-CMD@@ { $containerName } タブで開く
+    .accesskey = T
 # Variables
 #   $containerName (String): The name of the current container
 main-context-menu-open-link-in-container-tab =

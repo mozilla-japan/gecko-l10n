@@ -34,7 +34,10 @@ unknowncontenttype-choose-handler =
         }
 unknowncontenttype-save-file =
     .label = ファイルを保存する
-    .accesskey = s
+    .accesskey = S
+# Label of the accept button, used when saving the file is the only option.
+unknowncontenttype-accept-save-file =
+    .label = ファイルを保存
 unknowncontenttype-remember-choice =
     .label = 今後この種類のファイルは同様に処理する
     .accesskey = a

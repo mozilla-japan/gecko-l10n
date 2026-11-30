@@ -24,6 +24,11 @@ urlbar-translations-button-loading =
     .tooltiptext = 翻訳中です
 translations-panel-settings-button =
     .aria-label = 翻訳設定を管理
+# The button for "Firefox Translations" in the url bar.
+urlbar-translations-button3 =
+    .tooltiptext = このページを翻訳します
+urlbar-translations-button-intro-2 =
+    .tooltiptext = { -brand-shorter-name } でプライベート翻訳をお試しください
 
 ## Options in the Firefox Translations settings.
 
@@ -57,6 +62,10 @@ translations-panel-settings-never-translate-site =
 translations-panel-header = このページを翻訳しますか？
 translations-panel-translate-button =
     .label = 翻訳
+# This button opens a separate translation tool beside the current page in Split View.
+translations-panel-companion-button =
+    .aria-label = 分割ビューで即席翻訳
+    .tooltiptext = 分割ビューで即席翻訳をします
 translations-panel-translate-button-loading =
     .label = お待ちください...
 translations-panel-translate-cancel =

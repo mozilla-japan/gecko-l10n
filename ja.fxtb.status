@@ -306,11 +306,17 @@ repo  | target dir               gh-rev   (pushdate)    by           comment
 fxsrc | browser, dom, toolkit    0e1a4ee7 (2026-10-30)  mar          sync browser, dom, toolkit
 tbsrc | mail, calendar, chat     8c4f30e3 (2026-10-27)  mar          sync mail, calendar, chat
 
-^---Released!
 
 [l10n-mozilla-161.0]
 repo  | target dir               gh-rev   (pushdate)    by           comment
 -------------------------------------------------------------------------------------
 fxsrc | browser, dom, toolkit    256910d2 (2026-11-10)  mar          sync browser, dom, toolkit
 tbsrc | mail, calendar           2e3f2614 (2026-11-12)  mar          sync mail, calendar
+
+^---Released!
+
+[l10n-mozilla-162.0]
+repo  | target dir               gh-rev   (pushdate)    by           comment
+-------------------------------------------------------------------------------------
+fxsrc | browser, dom, toolkit    3cffe8b4 (2026-11-27)  mar          sync browser, dom, toolkit
 
