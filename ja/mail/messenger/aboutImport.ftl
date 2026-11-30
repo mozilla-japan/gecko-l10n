@@ -63,7 +63,7 @@ profiles-pane-title-outlook = { app-name-outlook } からデータを@@Import-si
 profiles-pane-title-apple-mail = { app-name-apple-mail } からメッセージを@@Import-si@@ます。
 profile-source = プロファイルから@@ImportNoun@@
 # $profileName (string) - name of the profile
-profile-source-named = <strong>"{ $profileName }"</strong> プロファイルから@@Import-suru@@
+profile-source-named = <strong>“{ $profileName }”</strong> プロファイルから@@Import-suru@@
 profile-file-picker-directory = プロファイルフォルダーを選択する
 profile-file-picker-archive = <strong>ZIP</strong> ファイルを選択する
 profile-file-picker-archive-description = ZIP ファイルのサイズは 2GB までです。
@@ -92,11 +92,11 @@ addr-book-csv-field-map-desc = アドレス帳の項目に対応するソース�
 addr-book-directories-title = 選んだデータの@@ImportNoun@@先を選択してください
 addr-book-directories-pane-source = ソースファイル:
 # $addressBookName (string) - name of the new address book that would be created.
-addr-book-import-into-new-directory2 = <strong>"{ $addressBookName }"</strong> という名前の@@New-CMD@@ディレクトリーを作成します
+addr-book-import-into-new-directory2 = <strong>“{ $addressBookName }”</strong> という名前の@@New-CMD@@ディレクトリーを作成します
 # $addressBookName (string) - name of the address book to import into
-addr-book-summary-title = 選んだデータを "{ $addressBookName }" ディレクトリーに@@Import-si@@ます
+addr-book-summary-title = 選んだデータを “{ $addressBookName }” ディレクトリーに@@Import-si@@ます
 # $addressBookName (string) - name of the address book that will be created.
-addr-book-summary-description = "{ $addressBookName }" という名前の@@New-CMD@@アドレス帳が作成されます。
+addr-book-summary-description = “{ $addressBookName }” という名前の@@New-CMD@@アドレス帳が作成されます。
 
 ## Import from calendar file steps
 
@@ -131,16 +131,16 @@ calendar-select-all-items = @@SelectAll@@
 calendar-deselect-all-items = すべての選択を解除
 calendar-target-title = 選んだ項目の@@ImportNoun@@先を選択してください
 # $targetCalendar (string) - name of the new calendar that would be created
-calendar-import-into-new-calendar2 = <strong>"{ $targetCalendar }"</strong> という名前の@@New-CMD@@カレンダーを作成します
+calendar-import-into-new-calendar2 = <strong>“{ $targetCalendar }”</strong> という名前の@@New-CMD@@カレンダーを作成します
 # $itemCount (number) - count of selected items (tasks, events) that will be imported
 # $targetCalendar (string) - name of the calendar the items will be imported into
 calendar-summary-title =
     { $itemCount ->
-        [one] "{ $targetCalendar }" カレンダーに 1 個の項目を@@Import-si@@ます
-       *[other] "{ $targetCalendar }" カレンダーに { $itemCount } 個の項目を@@Import-si@@ます
+        [one] “{ $targetCalendar }” カレンダーに 1 個の項目を@@Import-si@@ます
+       *[other] “{ $targetCalendar }” カレンダーに { $itemCount } 個の項目を@@Import-si@@ます
     }
 # $targetCalendar (string) - name of the calendar that will be created
-calendar-summary-description = "{ $targetCalendar }" という名前の@@New-CMD@@カレンダーが作成されます。
+calendar-summary-description = “{ $targetCalendar }” という名前の@@New-CMD@@カレンダーが作成されます。
 
 ## Import dialog
 

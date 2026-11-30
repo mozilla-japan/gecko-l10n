@@ -22,7 +22,7 @@ spam-message-detection-log = 迷惑メールを検出しました。差出人: {
 # Variables:
 # $errorMsg (String) - The error message about the action that failed.
 # $errorCode (String) - The hexadecimal error code.
-filter-failure-warning-prefix = フィルター処理失敗: "{ $errorMsg }" 適用中のエラーコード={ $errorCode }:
+filter-failure-warning-prefix = フィルター処理失敗: “{ $errorMsg }” 適用中のエラーコード={ $errorCode }:
 filter-failure-sending-reply-error = 返信時にエラーが発生しました
 filter-failure-sending-reply-aborted = 返信を中止しました
 filter-failure-move-failed = 移動に失敗しました
@@ -51,7 +51,7 @@ filter-batch-message-ids =
 # $author (String) - The sender of the message.
 # $subject (String) - The subject line of the message.
 # $date (String) - The date/time the filter was applied.
-filter-log-match-summary = メッセージに "{ $filterName }" フィルターを適用しました。差出人: { $author } 件名: { $subject } 日時: { $date }
+filter-log-match-summary = メッセージに “{ $filterName }” フィルターを適用しました。差出人: { $author } 件名: { $subject } 日時: { $date }
 # Variables:
 # $id (String) - The author of the moved message.
 # $folder (String) - The destination folder of the moved message.
@@ -84,7 +84,7 @@ filter-log-line = [{ $timestamp }] { $message }
 # Variables:
 # $filterName (String) - The name of the filter.
 # $message (String) - The log message from the filter.
-filter-log-message = フィルターからのメッセージ "{ $filterName }": { $message }
+filter-log-message = フィルターからのメッセージ “{ $filterName }”: { $message }
 filter-editor-must-select-target-folder = フォルダーを選択してください。
 filter-editor-enter-valid-email-forward = 正しい転送先メールアドレスを入力してください。
 filter-editor-pick-template-reply = 適用するテンプレートを選択してください。
@@ -204,12 +204,12 @@ filter-editor-invalid-search-title = 無効な検索条件
 # Variables:
 #   $attribute (String) - The search attribute name from the invalid rule.
 #   $operator (String) - The search operator from the bad rule.
-filter-editor-invalid-search-rule = 無効な検索条件 "{ $attribute } { $operator }" が含まれているためフィルターを保存できません。
+filter-editor-invalid-search-rule = 無効な検索条件 “{ $attribute } { $operator }” が含まれているためフィルターを保存できません。
 filter-editor-missing-value-title = 検索値がありません
 # Variables:
 #   $attribute (String) - The search attribute name from the incomplete rule.
 #   $operator (String) - The search operator from the incomplete rule.
-filter-editor-missing-value-rule = 検索条件 "{ $attribute } { $operator }" に値が入力されなかったため、このフィルターは保存できません。
+filter-editor-missing-value-rule = 検索条件 “{ $attribute } { $operator }” に値が入力されなかったため、このフィルターは保存できません。
 filter-editor-action-order-explanation = メッセージがこのフィルターと一致した時、この順序でフィルターが実行されます:
 filter-editor-action-order-title = 実際の動作順
 # Variables:
