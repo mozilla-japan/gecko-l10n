@@ -10,6 +10,7 @@ send-alert-followup-to-sender = このメッセージの作成者は自分にの
 send-unable-to-save-template = メッセージをテンプレートとして保存できませんでした。
 send-unable-to-save-draft = メッセージを下書きとして保存できませんでした。
 send-error-failed = メッセージを送信できませんでした。
+send-error-configured-folder-missing = 送信メッセージのために選択されたフォルダーが見つかりませんでした。別のフォルダーを選択して再度試してください。
 send-unable-to-send-later = 後で送信するためのメッセージが保存できませんでした。
 # Variables:
 # $hostname - outgoing server hostname
@@ -37,17 +38,17 @@ send-progress-copy-failed = コピーできませんでした。
 # $folder - destination folder name; $localFolder - local folders name; $account - account name
 send-error-save-sent-locally =
     メッセージは送信されましたがコピーは送信済みフォルダー ({ $folder }) に保存されませんでした。ネットワークエラーまたはファイルアクセスエラーが原因です。
-    もう一度試すかメッセージをローカルの { $localFolder }/{ $folder }-{ $account } に保存してください。
+    再度試すかメッセージをローカルの { $localFolder }/{ $folder }-{ $account } に保存してください。
 # Variables:
 # $folder - destination folder name; $localFolder - local folders name; $account - account name
 send-error-save-draft-locally =
     下書きメッセージは下書きフォルダー ({ $folder }) にコピーされませんでした。ネットワークエラーまたはファイルアクセスエラーが原因です。
-    もう一度試すか下書きをローカルの { $localFolder }/{ $folder }-{ $account } に保存してください。
+    再度試すか下書きをローカルの { $localFolder }/{ $folder }-{ $account } に保存してください。
 # Variables:
 # $folder - destination folder name; $localFolder - local folders name; $account - account name
 send-error-save-template-locally =
     テンプレートはテンプレートフォルダー ({ $folder }) にコピーされませんでした。ネットワークエラーまたはファイルアクセスエラーが原因です。
-    もう一度試すかテンプレートをローカルの { $localFolder }/{ $folder }-{ $account } に保存してください。
+    再度試すかテンプレートをローカルの { $localFolder }/{ $folder }-{ $account } に保存してください。
 send-dialog-save-title = メッセージ保存
 send-dialog-retry = 再試行(&R)
 send-error-save-to-local-folders = メッセージをローカルフォルダーに保存できませんでした。ファイルストレージの空き領域が足りません。
@@ -121,7 +122,7 @@ smtp-permanent-size-exceeded = 送信メッセージのサイズがサーバー�
 smtp-error-sending-recipient-command =
     メールの送信中にエラーが発生しました。サーバーからの応答:
     { $serverResponse }
-    メッセージの受信者 "{ $recipient }" を確認し、再度試してください。
+    メッセージの受信者 “{ $recipient }” を確認し、再度試してください。
 # Variables:
 # $serverResponse - server response
 smtp-error-sending-data-command = メールの送信中に送信 (SMTP) サーバーエラーが発生しました。サーバーから応答: { $serverResponse }

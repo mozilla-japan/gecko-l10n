@@ -14,6 +14,7 @@ policy-3rdparty = WebExtension が chrome.storage.managed を経由してアク�
 policy-AppAutoUpdate = アプリケーションの自動更新を有効または無効にします。
 policy-AppUpdatePin = { -brand-short-name } が特定のバージョンに更新されることを防ぎます。
 policy-AppUpdateURL = アプリケーションのカスタム更新 URL を設定します。
+policy-Authentication2 = ウェブサイトが対応する統合認証の設定を行います。その HTTP 認証スキームは無効化されます。
 policy-Authentication = ウェブサイトが対応する統合認証の設定を行います。
 policy-BackgroundAppUpdate2 = バックグラウンド更新を有効または無効にします。
 policy-BlockAboutAddons = アドオンマネージャー (about:addons) へのアクセスをブロックします。

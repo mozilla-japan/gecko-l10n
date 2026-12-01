@@ -9,9 +9,9 @@ commands-key =
     詳しい情報は /help &lt;コマンド名&gt; を使用してください。
 # LOCALIZATION NOTE (no-command, no-help-key):
 #  $command (String): is the command name the user typed.
-no-command = '{ $command }' というコマンドはありません。
+no-command = ‘{ $command }’  というコマンドはありません。
 #  $command (String): is the command name the user typed.
-no-help-key = '{ $command }' コマンドのヘルプメッセージはまだありません。
+no-help-key = ‘{ $command }’  コマンドのヘルプメッセージはまだありません。
 say-help-string = say &lt;メッセージ&gt;: コマンドを処理せずにメッセージを送信します。
 raw-help-string = raw &lt;メッセージ&gt;: HTML 実体参照をエスケープせずにメッセージを送信します。
 help-help-string = help &lt;コマンド名&gt;: &lt;コマンド名&gt; コマンドのヘルプメッセージを表示、またはパラメーターなしで使用する場合の可能なコマンドのリストを表示します。

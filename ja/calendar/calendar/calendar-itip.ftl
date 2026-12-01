@@ -164,11 +164,11 @@ itip-cancel-body = { $organizer } はこの予定をキャンセルしました:
 # Variables:
 #   $attendee (String) - The attendee who made the counterproposal.
 #   $summary (String) - The event title.
-itip-counter-body = { $attendee } は "{ $summary }" への対案を提案しています:
+itip-counter-body = { $attendee } は “{ $summary }” への対案を提案しています:
 # Variables:
 #   $organizer (String) - The event organizer.
 #   $summary (String) - The event title.
-itip-decline-counter-body = { $organizer } は "{ $summary }" へのあなたの対案を拒否しました。
+itip-decline-counter-body = { $organizer } は “{ $summary }” へのあなたの対案を拒否しました。
 # Variables:
 #   $summary (String) - The event title.
 itip-decline-counter-subject = 対案が拒否されました: { $summary }

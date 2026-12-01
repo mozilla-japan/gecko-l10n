@@ -14,7 +14,7 @@ virtual-folder-missing-value-title = 検索の値がありません
 # Variables:
 #   $attribute (String) - The search attribute name from the incomplete rule.
 #   $operator (String) - The search operator from the incomplete rule.
-virtual-folder-missing-value-rule = この検索を保存する前に検索語 "{ $attribute } { $operator }" の値を入力してください。
+virtual-folder-missing-value-rule = この検索を保存する前に検索語 “{ $attribute } { $operator }” の値を入力してください。
 virtual-folder-properties-title = @@New-CMD@@検索フォルダー
 # Variables:
 #   $folderName (String): The name of the saved search folder.

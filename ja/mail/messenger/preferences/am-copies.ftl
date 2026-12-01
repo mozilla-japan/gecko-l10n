@@ -4,6 +4,7 @@
 
 account-prefs-show-address-row-description = チェックを入れてアドレスフィールドを空欄にしておくと、メッセージの新規作成時にアドレスフィールドが常に表示されます。
 account-prefs-sent-message-copies-description = 送信メッセージの保存先と Cc/Bcc に自動で追加するメールアドレスが設定できます。
+account-prefs-sent-message-copies-graph-info = 注意: Microsoft Graph は送信メッセージを自動的にサーバーの指定された送信アイテムフォルダーに保存します。
 account-prefs-automatic-cc-bcc-description = 注意: これらのオプションにチェックを入れると、@@New-CMD@@メッセージの作成時に Cc/Bcc 行が自動的に追加されます。
 account-prefs-sent-folder-on =
     .label = 送信済みトレイ:

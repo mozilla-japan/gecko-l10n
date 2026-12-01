@@ -135,6 +135,95 @@ calendar-event-availability-selector =
 calendar-event-availability-default = @@Default@@
 calendar-event-availability-busy = 他の予定あり
 calendar-event-availability-free = 予定なし
+calendar-event-prompt-edit-header = この予定またはこの予定のすべての繰り返しを編集しますか？
+calendar-prompt-edit-confirm-button = 確認
+calendar-event-prompt-edit-title = 予定の編集
+
+## Category controls in the event create/edit dialog.
+
+calendar-event-categories = カテゴリー
+calendar-event-add-category = カテゴリーを追加
+calendar-event-category-name =
+    .aria-label = @@New-CMD@@カテゴリーを追加
+    .placeholder = @@New-CMD@@カテゴリーを追加します
+calendar-event-category-choices =
+    .aria-label = 使用可能なカテゴリー
+calendar-event-selected-categories =
+    .aria-label = 選択したカテゴリー
+calendar-event-remaining-categories =
+    .aria-label = 残りのカテゴリー
+# Variables:
+#   $category (String): The name of the category to remove.
+calendar-event-remove-category =
+    .aria-label = カテゴリー { $category } を削除
+    .title = カテゴリー { $category } を削除します
+# Variables:
+#   $count (Number): The number of categories not shown in the summary.
+calendar-event-more-categories = +{ $count } more
+    .aria-label = +他 { $count } 個のカテゴリー
+
+## Video row in the event create/edit dialog.
+
+calendar-event-video-label = 動画
+calendar-event-video-url =
+    .aria-label = 動画の URL
+    .placeholder = 動画の URL を入力してください
+calendar-event-video-url-clear =
+    .aria-label = 動画の URL を消去
+    .title = 動画の URL を消去します
+
+## Description controls in the event create/edit dialog.
+
+calendar-event-add-description = 説明を追加
+calendar-description-formatting =
+    .aria-label = テキストの書式
+calendar-description-bold =
+    .title = 太字
+    .aria-label = 太字
+calendar-description-italic =
+    .title = イタリック体
+    .aria-label = イタリック体
+calendar-description-bulleted-list =
+    .title = 箇条書きリスト
+    .aria-label = 箇条書きリスト
+calendar-description-numbered-list =
+    .title = 順序付きリスト
+    .aria-label = 順序付きリスト
+calendar-description-indent =
+    .title = インデント
+    .aria-label = インデント
+calendar-description-outdent =
+    .title = インデント削除
+    .aria-label = インデント削除
+calendar-description-link =
+    .title = リンク
+    .aria-label = リンク
+calendar-description-link-popup = リンク
+calendar-description-link-address =
+    .aria-label = リンク先のアドレス
+calendar-description-invalid-link = リンク先の正しいアドレスを入力してください。
+calendar-description-apply-link = リンクを適用
+calendar-description-remove-link = リンクを削除
+calendar-description-cancel-link = キャンセル
+calendar-description-input =
+    .aria-label = 説明
+calendar-description-frame =
+    .title = 説明エディター
+calendar-description-strikethrough =
+    .title = 取り消し線
+    .aria-label = 取り消し線
+calendar-description-undo =
+    .title = @@Undo@@
+    .aria-label = @@Undo@@
+calendar-description-redo =
+    .title = @@Redo@@
+    .aria-label = @@Redo@@
+calendar-event-add-guests = ゲストを追加
+calendar-event-add-guests-expand-icon =
+    .alt = ゲストを追加
+# Variables:
+#   $count (Number): Number of invited guests, including the organizer.
+calendar-event-guests-invited = { $count } 名のゲストを招待しました
 
 ## These strings are formatted as a list using Intl.Listformat,
 ## resulting for example in "1 attending, 2 maybe, etc.".

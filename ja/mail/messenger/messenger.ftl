@@ -251,13 +251,13 @@ move-to-folder-again-key =
 # $folderName (String) - The name of the folder to which the message(s) will be moved.
 # Note: The access key should be a letter that occurs before $folderName in the translated string.
 menu-move-to-folder-again =
-    .label = 前回と同じ "{ $folderName }" に移動
+    .label = 前回と同じ “{ $folderName }” に移動
     .accesskey = t
 # Variables:
 # $folderName (String) - The name of the folder to which the message(s) will be copied.
 # Note: The access key should be a letter that occurs before $folderName in the translated string.
 menu-copy-to-folder-again =
-    .label = 前回と同じ "{ $folderName }" にコピー
+    .label = 前回と同じ “{ $folderName }” にコピー
     .accesskey = t
 menu-move-to =
     .label = メッセージを移動
@@ -472,6 +472,12 @@ decrypt-and-copy-failures-multiple =
 # list, when at least one filter or action failed.
 apply-filters-failed = フィルターの実行が完了しませんでした。詳細はフィルターログを確認してください。
 apply-filters-failed-open-log-button = フィルターログを開く
+archive-message-error-title = メッセージのアーカイブエラー
+archive-message-error = 選択したメッセージをアーカイブできませんでした。
+archive-folder-missing = この差出人のアーカイブフォルダーが見つかりませんでした。別のフォルダーを指定して再度試してください。
+save-template-error-title = テンプレート保存エラー
+save-template-error = メッセージをテンプレートとして保存できませんでした。
+template-folder-missing = 選択したテンプレートフォルダーが見つかりませんでした。別のフォルダーを指定して再度試してください。
 
 ## Spaces toolbar
 
@@ -699,7 +705,7 @@ spam-processing-message = 迷惑メールを処理しています
 #    $subject - the message thread title (subject)
 ignored-theads-feedback =
     { $count ->
-        [one] スレッド "{ $subject }" への返信は表示されません。
+        [one] スレッド “{ $subject }” への返信は表示されません。
        *[other] 選択した { $count } 件のスレッドへの返信は表示されません。
     }
 # Variables:
@@ -707,7 +713,7 @@ ignored-theads-feedback =
 #    $subject - the message thread title (subject)
 ignored-subtheads-feedback =
     { $count ->
-        [one] サブスレッド "{ $subject }" への返信は表示されません。
+        [one] サブスレッド “{ $subject }” への返信は表示されません。
        *[other] 選択した { $count } 件のサブスレッドへの返信は表示されません。
     }
 
