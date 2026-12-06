@@ -42,6 +42,5 @@ changes-context-menu-copy-declaration2 =
     .label = CSS 宣言をコピー
     .accesskey = D
 changes-context-menu-select-all =
-changes-context-menu-select-all =
     .label = @@SelectAll@@
     .accesskey = A

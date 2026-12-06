@@ -182,7 +182,7 @@ markup-context-menu-collapse-all =
     .accesskey = l
 # Shown when a link in an attribute was right-clicked.
 markup-context-menu-open-link-in-new-tab =
-    .label = リンクを新規タブで開く
+    .label = リンクを@@NewTab@@で開く
     .accesskey = k
 markup-context-menu-open-in-style-editor =
     .label = スタイルエディターでファイルを開く
