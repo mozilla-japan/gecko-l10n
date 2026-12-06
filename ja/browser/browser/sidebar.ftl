@@ -101,6 +101,27 @@ sidebar-context-menu-manage-extension =
     .label = 拡張機能を管理
 sidebar-context-menu-report-extension =
     .label = 拡張機能を報告
+sidebar-context-menu-open-in-tab2 =
+    .label = @@NewTab@@で開く
+    .accesskey = w
+sidebar-context-menu-open-in-container-tab2 =
+    .label = @@New-CMD@@コンテナータブで開く
+    .accesskey = i
+sidebar-context-menu-open-in-window2 =
+    .label = @@NewWindow@@で開く
+    .accesskey = N
+sidebar-context-menu-open-in-private-window2 =
+    .label = @@New-CMD@@プライベート@@Window@@で開く
+    .accesskey = P
+sidebar-context-menu-forget-site2 =
+    .label = ウェブサイトのデータをすべて消去...
+    .accesskey = f
+sidebar-context-menu-bookmark-tab2 =
+    .label = タブをブックマークに追加...
+    .accesskey = B
+sidebar-context-menu-copy-link2 =
+    .label = リンクをコピー
+    .accesskey = L
 sidebar-context-menu-open-in-tab =
     .label = @@NewTab@@で開く
 sidebar-context-menu-open-in-container-tab =
@@ -123,6 +144,11 @@ sidebar-context-menu-customize-sidebar =
     .label = サイドバーをカスタマイズ
 # Variables:
 #   $deviceName (String) - The name of the device the user is closing a tab for
+sidebar-context-menu-close-remote-tab2 =
+    .label = { $deviceName } 端末上のタブを閉じる
+    .accesskey = C
+# Variables:
+#   $deviceName (String) - The name of the device the user is closing a tab for
 sidebar-context-menu-close-remote-tab =
     .label = { $deviceName } 端末上のタブを閉じる
 sidebar-context-menu-remove-extension2 =
@@ -141,6 +167,19 @@ sidebar-history-context-menu-delete-pages =
 # Deletes every page listed under a date or site heading in the history sidebar.
 sidebar-history-context-menu-delete =
     .label = 削除
+sidebar-history-context-menu-delete-page-3 =
+    .label = ページを履歴から削除
+    .accesskey = D
+sidebar-history-context-menu-bookmark-page2 =
+    .label = ページをブックマークに追加...
+    .accesskey = B
+sidebar-history-context-menu-delete-pages2 =
+    .label = 選択したページを履歴から削除
+    .accesskey = D
+# Deletes every page listed under a date or site heading in the history sidebar.
+sidebar-history-context-menu-delete2 =
+    .label = 削除
+    .accesskey = D
 
 ## Labels for sidebar bookmarks context menu items
 
@@ -150,6 +189,15 @@ sidebar-bookmarks-context-menu-delete-bookmark =
     .label = ブックマークを削除
 sidebar-bookmarks-context-menu-delete-separator =
     .label = 削除
+sidebar-bookmarks-context-menu-edit-bookmark2 =
+    .label = ブックマークを編集...
+    .accesskey = E
+sidebar-bookmarks-context-menu-delete-bookmark2 =
+    .label = ブックマークを削除
+    .accesskey = D
+sidebar-bookmarks-context-menu-delete-separator2 =
+    .label = 削除
+    .accesskey = D
 
 ## Labels for sidebar open tabs context menu items
 
@@ -157,6 +205,11 @@ sidebar-bookmarks-context-menu-delete-separator =
 # right-clicked in the Open Tabs sidebar panel.
 sidebar-opentabs-context-close-tab =
     .label = タブを閉じる
+# Label for the context menu item that closes the tab the user
+# right-clicked in the Open Tabs sidebar panel.
+sidebar-opentabs-context-close-tab2 =
+    .label = タブを閉じる
+    .accesskey = C
 
 ## Labels for the open tabs panel options menu
 
@@ -164,6 +217,14 @@ sidebar-opentabs-context-close-tab =
 # tab sorting options, which appear directly beneath this heading.
 sidebar-opentabs-sort-by-heading =
     .label = 並べ替え
+# Sort option that lists tabs in the order they appear on the tab strip.
+sidebar-opentabs-sort-option-order2 =
+    .label = タブの並び順
+    .accesskey = T
+# Sort option that lists tabs by most recent activity, newest first.
+sidebar-opentabs-sort-option-recency2 =
+    .label = 最近使用した順
+    .accesskey = R
 # Sort option that lists tabs in the order they appear on the tab strip.
 sidebar-opentabs-sort-option-order =
     .label = タブの並び順
@@ -327,6 +388,21 @@ sidebar-widget-show-sidebar2 =
 #   $shortcut (String) - The OS specific keyboard shortcut.
 sidebar-widget-hide-sidebar2 =
     .tooltiptext = サイドバーを隠します ({ $shortcut })
+    .label = サイドバー
+# Used instead of the four sidebar-widget messages above while toggling the
+# sidebar has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+sidebar-widget-expand-sidebar-without-shortcut =
+    .tooltiptext = サイドバーを展開します
+    .label = サイドバー
+sidebar-widget-collapse-sidebar-without-shortcut =
+    .tooltiptext = サイドバーを折りたたみます
+    .label = サイドバー
+sidebar-widget-show-sidebar-without-shortcut =
+    .tooltiptext = サイドバーを表示します
+    .label = サイドバー
+sidebar-widget-hide-sidebar-without-shortcut =
+    .tooltiptext = サイドバーを隠します
     .label = サイドバー
 # Promotional message displayed in the expanded sidebar state for Vertical Tabs
 # users who do not have any pinned tabs. Indicates that they can drop tabs in

@@ -141,14 +141,6 @@ urlbar-result-menu-show-less-frequently3 = 表示頻度を減らす
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = 天気予報の提案を表示しない
     .accesskey = n
-# Some urlbar suggestions show the user's approximate location as automatically
-# detected by Firefox (e.g., weather suggestions), and this menu item lets the
-# user tell Firefox that the location is not accurate. Typically the location
-# will be a city name, or a city name combined with the name of its parent
-# administrative division (e.g., a province, prefecture, or state).
-urlbar-result-menu-report-inaccurate-location2 = 位置情報の誤りを報告
-urlbar-result-menu-show-less-frequently2 = 表示頻度を減らす
-urlbar-result-menu-dont-show-weather-suggestions2 = 天気予報の提案を表示しない
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -253,6 +245,13 @@ urlbar-star-edit-bookmark =
 #   $shortcut (String) - A keyboard shortcut for the add bookmark command.
 urlbar-star-add-bookmark =
     .tooltiptext = このページをブックマークに追加します ({ $shortcut })
+# Used instead of urlbar-star-edit-bookmark and urlbar-star-add-bookmark while
+# bookmarking has no keyboard shortcut, for example after it was removed in
+# about:keyboard.
+urlbar-star-edit-bookmark-without-shortcut =
+    .tooltiptext = このページのブックマークを編集します
+urlbar-star-add-bookmark-without-shortcut =
+    .tooltiptext = このページをブックマークに追加します
 urlbar-split-view-button =
     .tooltiptext = 分割ビュー
     .aria-label = 分割ビュー
@@ -844,8 +843,6 @@ urlbar-result-realtime-opt-in-dismiss-all2 = これらの候補を表示しな�
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = 市場データの候補を表示しない
     .accesskey = n
-# This string is shown in the result menu.
-urlbar-result-menu-dont-show-market2 = 市場データの候補を表示しない
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = これらの候補を表示しない
 # This string is shown in the result menu.
@@ -1097,9 +1094,6 @@ urlbar-group-trending =
 urlbar-result-menu-trending-dont-show3 = 検索トレンドを表示しない
     .accesskey = n
 # The result menu labels shown next to trending results.
-urlbar-result-menu-trending-dont-show2 = 検索トレンドを表示しない
-    .accesskey = D
-# The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = 検索トレンドを表示しない
     .accesskey = D
@@ -1124,6 +1118,13 @@ picture-in-picture-urlbar-button-open =
     .tooltiptext = ピクチャーインピクチャーを開きます ({ $shortcut })
 picture-in-picture-urlbar-button-close =
     .tooltiptext = ピクチャーインピクチャーを閉じます ({ $shortcut })
+# Used instead of picture-in-picture-urlbar-button-open and
+# picture-in-picture-urlbar-button-close while Picture-in-Picture has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+picture-in-picture-urlbar-button-open-without-shortcut =
+    .tooltiptext = ピクチャーインピクチャーを開きます
+picture-in-picture-urlbar-button-close-without-shortcut =
+    .tooltiptext = ピクチャーインピクチャーを閉じます
 picture-in-picture-panel-header = ピクチャーインピクチャー
 picture-in-picture-panel-headline = このウェブサイトでのピクチャーインピクチャーはおすすめしません
 picture-in-picture-panel-body = ピクチャーインピクチャーを有効にした場合、動画が開発者の意図したように表示されない可能性があります。
@@ -1318,6 +1319,35 @@ toolbar-button-paste =
     .label = @@Paste@@
     .tooltiptext = @@Paste@@ ({ $shortcut })
 
+## Used instead of the toolbar button messages above while the keyboard
+## shortcut of the button's command is removed, for example in about:keyboard.
+
+toolbar-button-save-page-without-shortcut =
+    .label = ページを保存
+    .tooltiptext = このページを保存します
+toolbar-button-open-file-without-shortcut =
+    .label = ファイルを開く
+    .tooltiptext = ファイルを開きます
+toolbar-button-new-private-window-without-shortcut =
+    .label = @@New-CMD@@プライベート@@Window@@
+    .tooltiptext = @@New-CMD@@プライベート@@Window@@を開きます
+toolbar-button-history-without-shortcut =
+    .label = 履歴
+    .tooltiptext = 履歴を表示します
+toolbar-button-find-without-shortcut =
+    .label = 検索
+    .tooltiptext = このページを検索します
+toolbar-button-developer-without-shortcut =
+    .label = 開発ツール
+    .tooltiptext = ウェブ開発ツールを開きます
+toolbar-button-zoom-out-without-shortcut =
+    .label = 縮小
+    .tooltiptext = 縮小
+toolbar-button-zoom-reset-without-shortcut-tooltip = @@Zoom@@をリセットします
+toolbar-button-zoom-in-without-shortcut =
+    .label = 拡大
+    .tooltiptext = 拡大
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 
@@ -1468,6 +1498,11 @@ navbar-overflow-2 =
 navbar-print =
     .label = @@Print@@
     .tooltiptext = このページを@@Print@@します... ({ $shortcut })
+# Used instead of navbar-print while the keyboard shortcut for printing is
+# removed, for example in about:keyboard.
+navbar-print-without-shortcut =
+    .label = @@Print@@
+    .tooltiptext = このページを@@Print@@します...
 navbar-home =
     .label = ホーム
     .tooltiptext = { -brand-short-name } のホームページです

@@ -36,6 +36,15 @@ toolbar-button-back-2 =
 main-context-menu-back-3 =
     .tooltiptext = 前のページへ戻ります ({ $shortcut })
     .aria-label = 戻る
+# Used instead of main-context-menu-back-3 while the Go Back command has no
+# keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-back-without-shortcut =
+    .tooltiptext = 前のページへ戻ります
+    .aria-label = 戻る
+# Used instead of navbar-tooltip-back-3 while the Go Back command has no
+# keyboard shortcut.
+navbar-tooltip-back-without-shortcut =
+    .value = 前のページへ戻ります
 
 ## Forward
 
@@ -55,6 +64,15 @@ navbar-tooltip-forward-3 =
     .value = 次のページへ進みます ({ $shortcut })
 toolbar-button-forward-3 =
     .label = 進む
+# Used instead of main-context-menu-forward-3 while the Go Forward command has
+# no keyboard shortcut, for example after it was removed in about:keyboard.
+main-context-menu-forward-without-shortcut =
+    .tooltiptext = 次のページへ進みます
+    .aria-label = 進む
+# Used instead of navbar-tooltip-forward-3 while the Go Forward command has no
+# keyboard shortcut.
+navbar-tooltip-forward-without-shortcut =
+    .value = 次のページへ進みます
 navbar-tooltip-forward-2 =
     .value = { main-context-menu-forward-2.tooltiptext }
 toolbar-button-forward-2 =
