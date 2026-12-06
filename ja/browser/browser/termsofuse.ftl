@@ -11,6 +11,9 @@ existing-user-tou-message = <strong>お知らせ</strong> 私たちは { -brand-
 existing-user-privacy-notice-update-message = { -brand-short-name } の最新の機能を反映するため、<a data-l10n-name="privacy-notice-link">プライバシー通知</a> を更新しました。
 # Text for secondary button linking to FAQ page
 existing-user-tou-learn-more = 詳細情報
+# Text for secondary button linking to Privacy Notice learn more page
+existing-user-tou-learn-more-2 = 詳細情報
+    .accesskey = L
 # Text for primary button
 existing-user-tou-accept = 承諾
 
