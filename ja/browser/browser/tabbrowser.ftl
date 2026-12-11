@@ -155,6 +155,12 @@ tabbrowser-confirm-close-all-duplicate-tabs-title = 重複タブを閉じます�
 tabbrowser-confirm-close-all-duplicate-tabs-text = この@@Window@@内の重複タブを閉じます。最後に表示していたタブは閉じずに残します。
 tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = タブを閉じる
 
+## Confirmation dialog when reloading a page that was the result of a form
+## submission.
+
+tabbrowser-confirm-repost-message = このページを表示するにはフォームデータを再度送信する必要があります。フォームデータを再送信すると以前実行した検索、投稿や注文などの処理が繰り返されます。
+tabbrowser-confirm-repost-resend-button = 再送信
+
 ##
 
 # Variables:

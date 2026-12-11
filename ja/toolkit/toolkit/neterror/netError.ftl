@@ -79,6 +79,63 @@ neterror-sslkeylogging-warning =
     .heading = 現在の接続はプライベートになりません
     .message = アプリまたはサービスがこのサイトからユーザーの暗号化された通信を見られる可能性があります。
 
+## Short descriptions of page load errors
+
+neterror-short-desc-malformed-uri = URL が正しいことを確認して再度試してください。
+neterror-short-desc-redirect-loop = URL の転送回数が制限値を超えました。要求されたページを読み込むことができません。Cookie がブロックされていることが原因であることもあります。
+neterror-short-desc-client-socket-misconfiguration = クライアントの設定に誤りがあるためサーバーとの通信方法が不明です。
+neterror-short-desc-net-reset = このページにはデータがありません。
+neterror-short-desc-not-cached = このドキュメントは利用できなくなりました。
+neterror-short-desc-net-offline = このページはオフラインでは表示できません。オンラインにするには、ファイルメニューから @@[@@オフライン作業@@]@@ のチェックを解除してください。
+neterror-short-desc-is-printing = @@Print@@中や@@Print@@プレビューの表示中はドキュメントを変更できません。
+neterror-short-desc-proxy-resolve-failure = 設定されているプロキシーサーバーが見つかりません。プロキシー設定を確認してから、再試行してください。
+neterror-short-desc-proxy-connect-failure = 設定されているプロキシーサーバーに接続を拒否されました。プロキシー設定を確認してから、再試行してください。
+neterror-short-desc-unsafe-content-type = 安全に処理できないファイルタイプを指定しているため、ページを表示できません。この問題についてはウェブサイトの管理者に問い合わせてください。
+neterror-short-desc-addon-blocked = 安全のためサイトをブロックしました。
+neterror-short-desc-csp-blocked = このページには、セキュリティポリシーによりページへの読み込みが禁止されたコンテンツが含まれています。
+neterror-short-desc-xfo-blocked = このページには、このコンテキストへの読み込みを禁止する X-Frame-Options ポリシーが設定されています。
+neterror-short-desc-inadequate-security = ウェブサイトが不適当なレベルのセキュリティを処理しようとしています。
+neterror-short-desc-network-protocol-error = 修復不能なネットワークプロトコル違反に遭遇しました。
+neterror-short-desc-http-auth-scheme-disabled = 接続設定により、サイトに要求された認証方式が無効化されています。
+neterror-short-desc-basic-http-auth-disabled = 何者かが偽サイトを装ってあなたの情報を盗み出そうとする可能性があります。また、接続設定が正しくない可能性もあります。
+neterror-short-desc-denied-port-access = セキュリティ上の理由で無効化されているポート番号に対してアクセスしようとしています。
+neterror-short-desc-coop-coep = セキュリティ設定が前のページと一致しないため、このページを読み込みませんでした。
+
+## Short descriptions of page load errors
+## Variables:
+##   $url (String) - The address that could not be loaded.
+
+neterror-short-desc-file-not-found = ファイル { $url } が見つかりません。ファイルの場所を再確認してください。
+neterror-short-desc-file-access-denied = { $url } のファイルを読めません。
+neterror-short-desc-http-error-page = { $url } がエラーを返しました。
+neterror-short-desc-server-error = { $url } に一時的な問題が起こっているか移転した可能性があります。
+neterror-short-desc-corrupted-content = { $url } のウェブサイトで修復不能なネットワークプロトコル違反が発生しました。
+neterror-short-desc-invalid-header-value = { $url } がウェブセキュリティ標準で許可されていない空文字を含むヘッダーを返しました。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostname (String) - The host name of the server, e.g. "example.com".
+
+neterror-short-desc-dns-not-found = { $hostname } のサーバーに接続できません。ドメイン名を再確認してください。
+neterror-short-desc-net-timeout = { $hostname } へのネットワーク接続を試みましたが接続がタイムアウトしました。
+neterror-short-desc-malware-blocked = { $hostname } のウェブサイトは攻撃サイトとして報告されており、セキュリティ設定に従いブロックされています。
+neterror-short-desc-harmful-blocked = { $hostname } のウェブサイトは潜在的に有害なサイトとして報告されており、セキュリティ設定に従いブロックされています。
+neterror-short-desc-unwanted-blocked = { $hostname } のウェブサイトは望ましくないソフトウェアを配布しているサイトとして報告されており、セキュリティ設定に従いブロックされています。
+neterror-short-desc-deceptive-blocked = { $hostname } のウェブページは詐欺サイトとして報告されており、セキュリティ設定に従いブロックされています。
+
+## Short descriptions of page load errors
+## Variables:
+##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
+
+neterror-short-desc-connection-failure = { $hostAndPort } へのネットワーク接続を試みましたが接続を拒否されました。
+neterror-short-desc-net-interrupt = { $hostAndPort } への接続が途中で切断されてしまいました。データの一部だけが転送されている可能性があります。
+
+## Short descriptions of page load errors
+## Variables:
+##   $protocols (String) - A comma-separated list of protocols, e.g. "foo, bar".
+
+neterror-short-desc-unknown-protocol-found = { $protocols } というプロトコルは登録されていないか、このコンテキストでは許可されていません。
+
 ## Specific error messages
 
 neterror-generic-error = 何らかの理由により { -brand-short-name } はこのページを正常に読み込めませんでした。
@@ -147,8 +204,8 @@ neterror-access-denied = ファイルが削除または移動されているか�
 neterror-unknown-protocol = このプロトコルを使用するアドレスを開くには、別のソフトウェアをインストールする必要があるかもしれません。
 neterror-redirect-loop = Cookie を無効化したり拒否していることにより、この問題が発生している可能性もあります。
 neterror-unknown-socket-type-client-config = クライアント側の設定エラーが原因となっている可能性があります。
-neterror-not-cached-intro = リクエストされたドキュメントは { -brand-short-name } のキャッシュ内にありません。
-neterror-not-cached-sensitive = 安全対策のため、{ -brand-short-name } は注意を要するドキュメントを自動的に再リクエストしません。
+neterror-not-cached-intro = 要求されたドキュメントは { -brand-short-name } のキャッシュ内にありません。
+neterror-not-cached-sensitive = 安全対策のため、{ -brand-short-name } は注意を要するドキュメントを自動的に再要求しません。
 neterror-not-cached-try-again = @@[@@再試行@@]@@ ボタンをクリックしてドキュメントをウェブサイトから読み込んでください。
 neterror-net-offline = @@[@@再試行@@]@@ ボタンを押してブラウザーをオンラインモードに切り替え、ページを再読み込みしてください。
 neterror-proxy-resolve-failure-settings = プロキシー設定が正しいか確認してください。
@@ -265,4 +322,4 @@ fp-neterror-vpn-error-title = VPN に接続できませんでした
 fp-neterror-vpn-error-description = 数分後にもう一度試してください。
 fp-neterror-vpn-error-continue-button = VPN 無しで続ける
     .accesskey = C
-fp-neterror-denied-port-access = 通常、ウェブサイトの表示以外の目的で使用されるネットワークポートがこのアドレスでは使用されています。ユーザーを保護するため { -brand-short-name } がリクエストをキャンセルしました。
+fp-neterror-denied-port-access = 通常、ウェブサイトの表示以外の目的で使用されるネットワークポートがこのアドレスでは使用されています。ユーザーを保護するため { -brand-short-name } が要求をキャンセルしました。

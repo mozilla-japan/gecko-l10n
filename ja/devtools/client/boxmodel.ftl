@@ -27,3 +27,28 @@ boxmodel-properties-show-label = 表示します
 boxmodel-offset-parent = 基準
 # Tooltip for the boxmodel-offset-parent label.
 boxmodel-offset-parent-title = 選択した要素の配置基準となる要素です。
+# Dimensions of the selected element, e.g. 100×200.
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+boxmodel-dimensions = { $width }×{ $height }
+
+## Labels read by screen readers, to communicate the visual information of the
+## box model in a more explicit form.
+
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+# Example: Size: Width 100, height 200
+boxmodel-size-label = サイズ: width { $width }、height { $height }
+# Variables:
+#   $width (String): The width of the selected element.
+#   $height (String): The height of the selected element.
+#   $position (String): The value of the CSS position property, e.g. static.
+# Example: Dimensions: Width 100, height 200, position static
+boxmodel-info-label = 寸法: width { $width }、height { $height }、position { $position }
+# Label of each value of the box model that can be clicked for editing.
+# Variables:
+#   $property (String): The CSS property, e.g. margin-left.
+#   $value (String): The value displayed in the box model, e.g. 0.
+boxmodel-editable-label = { $property }: { $value }

@@ -174,7 +174,7 @@ dnsNotFound-title = アクセスしようとしているサイトを見つけら
 internet-connection-offline-title = インターネット接続に問題があるようです
 fileNotFound-title = ファイルが見つかりませんでした
 fileAccessDenied-title = ファイルへのアクセスが拒否されました
-generic-title = リクエストを正常に完了できませんでした
+generic-title = 要求を正常に完了できませんでした
 captivePortal-title = ネットワークにログイン
 # "Hmm" is a sound made when considering or puzzling over something.
 # You don't have to include it in your translation if your language does not have a written word like this.

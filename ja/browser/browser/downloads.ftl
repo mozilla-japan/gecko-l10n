@@ -3,13 +3,18 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 
 
-## The title and aria-label attributes are used by screen readers to describe
-## the Downloads Panel.
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
 
 downloads-window =
     .title = ダウンロード
 downloads-panel =
     .aria-label = ダウンロード
+
+## The title message and aria-label attribute are used by screen readers to describe
+## the about:downloads page and Downloads Panel, respectively.
+
+about-downloads-title = ダウンロード
 
 ##
 
@@ -48,6 +53,12 @@ downloads-file-blocked-and-deleted = ファイルを破棄しました (ブロ�
 #   $unit (String) - The measurement unit, for example "MB".
 downloads-size-with-units = { $size } { $unit }
 downloads-size-unknown = サイズ不明
+# Displayed when hovering a download which is able to be retried by users,
+# indicates that it's possible to download this file again.
+downloads-retry-download-2 = ダウンロードを再試行
+# Displayed when hovering a download which is able to be cancelled by users,
+# indicates that it's possible to cancel and stop the download.
+downloads-cancel-download-2 = ダウンロードを中断
 
 ## Displayed in the downloads context menu for files that can be opened.
 ## Variables:
@@ -92,6 +103,11 @@ downloads-cmd-show-panel-2 =
             [macos] Finder に表示
            *[other] 保存フォルダーを開く
         }
+downloads-cmd-show-description-3 =
+    { PLATFORM() ->
+        [macos] Finder に表示
+       *[other] 保存フォルダーを開く
+    }
 downloads-cmd-show-description-2 =
     .value =
         { PLATFORM() ->
@@ -145,6 +161,12 @@ downloads-cmd-choose-open-panel =
     .aria-label = 開くまたはファイルを削除
 # Displayed when hovering a blocked download, indicates that it's possible to
 # show more information for user to take the next action.
+downloads-show-more-information-2 = 詳細情報を表示
+# Displayed when hovering a complete download, indicates that it's possible to
+# open the file using an app available in the system.
+downloads-open-file-2 = ファイルを開く
+# Displayed when hovering a blocked download, indicates that it's possible to
+# show more information for user to take the next action.
 downloads-show-more-information =
     .value = 詳細情報を表示
 # Displayed when hovering a complete download, indicates that it's possible to
@@ -172,6 +194,12 @@ downloading-file-opens-in-some-time-2 =
     .value = ダウンロードが完了したら開きます...
 downloading-file-click-to-open =
     .value = ダウンロードが完了したら開きます
+downloading-file-opens-in-hours-and-minutes-3 = { $hours } 時間 { $minutes } 分後に開きます...
+downloading-file-opens-in-minutes-3 = { $minutes } 分後に開きます...
+downloading-file-opens-in-minutes-and-seconds-3 = { $minutes } 分 { $seconds } 秒後に開きます...
+downloading-file-opens-in-seconds-3 = { $seconds } 秒後に開きます...
+downloading-file-opens-in-some-time-3 = ダウンロードが完了したら開きます...
+downloading-file-click-to-open-2 = ダウンロードが完了したら開きます
 
 ##
 

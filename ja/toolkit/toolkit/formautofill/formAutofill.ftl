@@ -21,6 +21,9 @@ autofill-delete-payment-method-os-prompt-macos = 保存した支払い時方法�
 autofill-delete-payment-method-os-prompt-windows = 保存した支払い方法情報を { -brand-short-name } が削除しようとしています。以下の Windows アカウントへのアクセスを確認してください。
 autofill-delete-payment-method-os-prompt-other = 保存した支払い方法情報を { -brand-short-name } が削除しようとしています。
 # The button leads users to Form Autofill browser preferences.
+credit-card-doorhanger-options-button-2 =
+    .tooltiptext = フォーム自動入力のオプション
+# The button leads users to Form Autofill browser preferences.
 credit-card-doorhanger-options-button =
     .title = フォーム自動入力のオプション
 # The link leads users to Form Autofill browser preferences.

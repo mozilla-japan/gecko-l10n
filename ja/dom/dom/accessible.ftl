@@ -46,7 +46,8 @@ a11y-role-section-footer = セクションのフッター
 # The role description for a section header.
 a11y-role-section-header = セクションのヘッダー
 
-## Role descriptions spoken by screen readers on macOS (VoiceOver).
+## Role descriptions spoken by screen readers on macOS (VoiceOver) and Android
+## (TalkBack).
 
 # The role description for the web content area.
 a11y-role-html-content = HTML コンテンツ
@@ -94,3 +95,59 @@ a11y-role-summary = 要約
 #   $green (Number) - Green component of the color, as a percentage.
 #   $blue (Number) - Blue component of the color, as a percentage.
 a11y-input-color-value = 赤 { $red }%、緑 { $green }%、青 { $blue }%
+
+## Role descriptions announced by TalkBack on Android. The identifier suffix
+## is the lowercase name of the role.
+
+a11y-android-role-menubar = メニューバー
+a11y-android-role-scrollbar = スクロールバー
+a11y-android-role-menupopup = メニューポップアップ
+a11y-android-role-pane = ペイン
+a11y-android-role-toolbar = ツールバー
+a11y-android-role-statusbar = ステータスバー
+a11y-android-role-columnheader = 列ヘッダー
+a11y-android-role-rowheader = 行ヘッダー
+a11y-android-role-link = リンク
+a11y-android-role-outline = アウトライン
+a11y-android-role-outlineitem = アウトライン項目
+a11y-android-role-propertypage = プロパティページ
+a11y-android-role-combobox = コンボボックス
+a11y-android-role-spinbutton = 回転ボタン
+a11y-android-role-diagram = ダイアグラム
+a11y-android-role-animation = アニメーション
+a11y-android-role-buttonmenu = ボタンメニュー
+a11y-android-role-whitespace = 空白文字
+a11y-android-role-pagetablist = タブリスト
+a11y-android-role-canvas = キャンバス
+a11y-android-role-checkmenuitem = チェックメニュー項目
+a11y-android-role-radiomenuitem = ラジオメニュー項目
+a11y-android-role-textcontainer = テキストコンテナー
+a11y-android-role-togglebutton = 切り替えボタン
+a11y-android-role-treetable = 折りたたみリスト
+a11y-android-role-caption = 表題
+a11y-android-role-comboboxlist = コンボボックスリスト
+a11y-android-role-comboboxoption = コンボボックスの項目
+a11y-android-role-imagemap = イメージマップ
+a11y-android-role-listboxoption = リストボックスの項目
+a11y-android-role-listbox = リストボックス
+a11y-android-role-flatequation = テキスト形式の方程式
+a11y-android-role-definitionlist = 定義リスト
+a11y-android-role-mathmltable = 表
+a11y-android-role-mathmlcell = セル
+a11y-android-role-mathmlenclosed = 囲み
+a11y-android-role-mathmlfraction = 分数
+a11y-android-role-mathmlroot = 累乗根
+a11y-android-role-mathmlsquareroot = 平方根
+a11y-android-role-subscript = 下付き
+a11y-android-role-superscript = 上付き
+
+## Object descriptions and states announced by TalkBack on Android.
+
+# Variables:
+#   $level (String) - The heading level, from 1 to 6.
+a11y-android-heading-level = 見出しレベル { $level }
+a11y-android-state-required = 必須
+a11y-android-state-partially-checked = 一部チェック入り
+
+## Keyboard modifier key names exposed to assistive technologies on macOS when
+## exposing aria-keyshortcuts via AXKeyShortcutsValue.
