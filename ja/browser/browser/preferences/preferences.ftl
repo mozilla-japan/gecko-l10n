@@ -1968,6 +1968,30 @@ notifications-empty-message =
 notifications-no-results-message =
     .label = 検索と一致するウェブサイト通知はありません。
 
+## Options of the dropdown on each row of the website notifications list.
+## If notifications can also be delivered while the browser is closed, the
+## options are "Always", "When { -brand-short-name } is open" and "Never".
+## Otherwise they are "Allow" and "Never".
+
+# The website can send notifications at any time, even while the browser is
+# closed.
+notifications-option-always =
+    .label = 常に許可する
+notifications-option-never =
+    .label = 許可しない
+# The website can send notifications. Used when notifications cannot be
+# delivered while the browser is closed, so the options `Always` and
+# `When Firefox is open` are not available.
+notifications-option-allow =
+    .label = 許可する
+
+## Announced to screen readers after a change on the website notifications list,
+## since changes apply immediately without a confirmation. The state should
+## match the option chosen in the dropdown.
+## Variables:
+##   $site (string) - Host of the website that changed, e.g. "example.com".
+
+
 ## Privacy Section - Data Collection
 
 backup-multi-profile-warning-message =
@@ -2209,6 +2233,10 @@ preferences-doh-custom-provider-label =
     .aria-label = カスタムプロバイダーの URL を入力してください
 preferences-doh-header2 =
     .heading = DNS over HTTPS
+
+## Network conditions that keep DNS over HTTPS off, shown in the message of
+## preferences-doh-status-item-off-reasons.
+
 
 ## Connection and software security section
 
