@@ -35,3 +35,30 @@ dom-svg-reference-chain-length-exceeded = ID “{ $tagName }” を持つ要素�
 
 dom-connection-failure = { $url } へのネットワーク接続を試みましたが接続を拒否されました。
 dom-connection-interrupted = { $url } への接続が途中で切断されてしまいました。データの一部だけが転送されている可能性があります。
+
+## Messages reported when a request for fullscreen is denied, or when
+## fullscreen is exited.
+
+dom-fullscreen-denied-disabled = ユーザー設定により Fullscreen API が無効化されているため、@@FullScreen@@の要求が拒否されました。
+# Document Picture-in-Picture is the name of a web API that provides a popup-like always-on-top document.
+dom-fullscreen-denied-pip = 要素がピクチャーインピクチャー@@Window@@内の Document であるため、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-denied-hidden = document が不可視になったため、@@FullScreen@@の要求が拒否されました。
+# Do not translate "<dialog>".
+dom-fullscreen-denied-html-dialog = 要求した要素が <dialog> 要素のため、@@FullScreen@@の要求が拒否されました。
+# Do not translate "iframe" and "allowfullscreen".
+dom-fullscreen-denied-container-not-allowed = document に含まれる要素が iframe でないか “allowfullscreen” 属性を持たないため、@@FullScreen@@の要求が拒否されました。
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-not-input-driven = Element.requestFullscreen() メソッドがユーザー生成の短期的なイベントハンドラーの内部から呼び出されたものではないため、@@FullScreen@@の要求が拒否されました。
+# Do not translate "Element.requestFullscreen()".
+dom-fullscreen-denied-mouse-event-only-left-button = Element.requestFullscreen() メソッドがマウスの左ボタンによらないマウスイベントハンドラーの内部から呼び出されたため、@@FullScreen@@の要求が拒否されました。
+# Do not translate "<svg>", "<math>", and "HTML".
+dom-fullscreen-denied-not-html-svg-or-mathml = 要求元の要素が <svg> または <math>、HTML 要素のいずれかでないため、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-denied-not-in-document = 要求元の要素が document 内に存在しなくなったため、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-denied-moved-document = 要求元の要素が document を移動したため、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-denied-lost-window = @@Window@@が存在しなくなったため、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-denied-popover-open = 要素がすでにポップオーバーとして開かれているため、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-denied-subdocument-fullscreen = 要求元の document のサブドキュメントがすでに@@FullScreen@@であるため、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-denied-not-focused-tab = 要求元の要素が現在のフォーカスされているタブでないため、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-denied-permissions-policy = 権限ポリシーディレクティブにより、@@FullScreen@@の要求が拒否されました。
+dom-fullscreen-exit-window-focus = @@Window@@にフォーカスが移動したため、@@FullScreen@@を終了しました。
+dom-fullscreen-element-removed = Fullscreen 要素が document から削除されたため、@@FullScreen@@を終了しました。
