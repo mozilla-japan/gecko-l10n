@@ -151,6 +151,12 @@ menu-edit-bidi-switch-text-direction =
     .label = テキストの記述方向を切り替える
     .accesskey = w
 
+## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
+## access keys, so these strings don't have any.
+
+menu-edit-use-selection-for-find =
+    .label = 選択内容を検索
+
 ## View Menu
 
 menu-view =
