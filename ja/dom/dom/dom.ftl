@@ -23,11 +23,11 @@ dom-performance-observer-no-valid-entry-types = 正しい entryTypes があり�
 # Variables:
 #   $tagName (String) - Tag name of the element that starts the loop.
 #   $id (String) - ID of the element.
-dom-svg-reference-loop = ID “{ $tagName }” を持つ SVG <{ $id }> の参照がループしています。
+dom-svg-reference-loop = ID <{ $id }> を持つ SVG “{ $tagName }” の参照がループしています。
 # Variables:
 #   $tagName (String) - Tag name of the element where the chain was broken.
 #   $id (String) - ID of the element.
-dom-svg-reference-chain-length-exceeded = ID “{ $tagName }” を持つ要素で SVG <{ $id }> の参照チェーンが長すぎるため放棄されました。
+dom-svg-reference-chain-length-exceeded = ID <{ $id }> を持つ要素で SVG “{ $tagName }” の参照チェーンが長すぎるため放棄されました。
 
 ## Messages reported when a WebSocket or EventSource connection fails.
 ## Variables:
