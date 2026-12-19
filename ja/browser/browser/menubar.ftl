@@ -404,7 +404,7 @@ menu-help-report-deceptive-site =
     .accesskey = D
 menu-help-not-deceptive =
     .label = 詐欺サイトの誤報告を指摘...
-    .accesskey = d
+    .accesskey = D
 menu-report-broken-site =
     .label = 動作しないサイトを報告
 # This menu item opens the referral page, where the user can invite others to

@@ -140,7 +140,7 @@ urlbar-result-menu-report-inaccurate-location3 = 位置情報の誤りを報告
 urlbar-result-menu-show-less-frequently3 = 表示頻度を減らす
     .accesskey = f
 urlbar-result-menu-dont-show-weather-suggestions3 = 天気予報の提案を表示しない
-    .accesskey = n
+    .accesskey = o
 # Shown in the urlbar input field context menu to dismiss an adaptive autofill
 # suggestion.
 urlbar-input-dismiss-autofill =
@@ -842,7 +842,7 @@ urlbar-result-realtime-opt-in-dismiss = 閉じる
 urlbar-result-realtime-opt-in-dismiss-all2 = これらの候補を表示しない
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-market3 = 市場データの候補を表示しない
-    .accesskey = n
+    .accesskey = o
 urlbar-result-realtime-opt-in-dismiss-all =
     .label = これらの候補を表示しない
 # This string is shown in the result menu.
@@ -894,7 +894,7 @@ urlbar-result-dates-ends-today = { $name } · 今日まで
 
 # This string is shown in the result menu.
 urlbar-result-menu-dont-show-flight-status = フライト状況の提案を表示しない
-    .accesskey = n
+    .accesskey = o
 urlbar-result-flight-status-status-ontime = 定刻通り
 urlbar-result-flight-status-status-inflight = 航行中
 urlbar-result-flight-status-status-arrived = 到着
@@ -942,7 +942,7 @@ urlbar-result-sports-game-date-with-time = { $date } { $time }
 urlbar-result-sports-status-live = ライブ
 urlbar-result-sports-status-final = 決勝戦
 urlbar-result-menu-dont-show-sports = スポーツの提案を表示しない
-    .accesskey = n
+    .accesskey = o
 # This accessibility label is read by screen readers when an item in the row is
 # selected.
 urlbar-result-aria-group-sports =
@@ -1092,7 +1092,7 @@ urlbar-group-trending =
     .label = { $engine } の検索トレンド
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show3 = 検索トレンドを表示しない
-    .accesskey = n
+    .accesskey = o
 # The result menu labels shown next to trending results.
 urlbar-result-menu-trending-dont-show =
     .label = 検索トレンドを表示しない
