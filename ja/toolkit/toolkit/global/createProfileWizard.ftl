@@ -41,3 +41,20 @@ create-profile-choose-folder =
 create-profile-use-default =
     .label = 標準のフォルダーを使用する
     .accesskey = U
+# Title of the file picker used to select the folder for the new profile.
+create-profile-choose-folder-title = プロファイルフォルダーの選択
+
+## Messages displayed at the bottom of the second wizard page, either to
+## complete the process or to report an invalid profile name.
+
+create-profile-finish-text = @@New-CMD@@プロファイルを作成するには @@[@@完了@@]@@ をクリックしてください。
+create-profile-name-empty = 名前のないプロファイルは作成できません。
+# Variables:
+#   $character (String) - Character that can’t be used in profile names.
+create-profile-name-invalid-character = プロファイル名には “{ $character }” といった文字は使用できません。名前を変更してください。
+create-profile-name-exists = この名前のプロファイルはすでに存在します。他の名前を指定してください。
+
+## Prompt displayed when the profile couldn’t be created.
+
+create-profile-creation-failed-title = プロファイル作成失敗
+create-profile-creation-failed-message = プロファイルを作成できませんでした。おそらく選択されたフォルダーが書き込み可能ではありません。

@@ -1348,6 +1348,36 @@ toolbar-button-zoom-in-without-shortcut =
     .label = 拡大
     .tooltiptext = 拡大
 
+## Tooltips of toolbar buttons and menu items that show the keyboard shortcut
+## of their command. They are replaced by the name of the button or menu item
+## while the shortcut is removed, for example in about:keyboard.
+## Variables:
+##   $shortcut (String) - The keyboard shortcut, e.g. "Ctrl+R".
+
+dynamic-shortcut-tooltip-bookmarks-menu = ブックマークを表示します ({ $shortcut })
+dynamic-shortcut-tooltip-reload = このページを再度読み込みます ({ $shortcut })
+dynamic-shortcut-tooltip-stop = このページの読み込みを中止します ({ $shortcut })
+dynamic-shortcut-tooltip-downloads = ダウンロードの進行状況を表示します ({ $shortcut })
+dynamic-shortcut-tooltip-fullscreen = @@Window@@を画面全体に表示します ({ $shortcut })
+dynamic-shortcut-tooltip-new-window = @@NewWindow@@を開きます ({ $shortcut })
+# Also used as the accessible name of the new tab button in the tab strip.
+dynamic-shortcut-tooltip-new-tab = @@NewTab@@を開きます ({ $shortcut })
+dynamic-shortcut-tooltip-new-tab-container =
+    @@NewTab@@を開きます ({ $shortcut })
+    長押しすると@@New-CMD@@コンテナータブを開きます
+# Tooltip of the zoom level button in the address bar.
+dynamic-shortcut-tooltip-urlbar-zoom-reset = @@Zoom@@をリセットします ({ $shortcut })
+# Tooltip of the zoom reset button in the app menu.
+dynamic-shortcut-tooltip-zoom-reset = ズームをリセット ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-in = ズームイン ({ $shortcut })
+dynamic-shortcut-tooltip-zoom-out = ズームアウト ({ $shortcut })
+dynamic-shortcut-tooltip-reader-mode = リーダービューに切り替えます ({ $shortcut })
+
+## Tooltip of the new tab button when containers are enabled and clicking the
+## button always opens the container menu.
+
+dynamic-shortcut-tooltip-new-tab-always-container = @@NewTab@@を開くコンテナーを選択します
+
 ## Default filenames used when saving a QR code. The file extension (.png)
 ## is added automatically.
 

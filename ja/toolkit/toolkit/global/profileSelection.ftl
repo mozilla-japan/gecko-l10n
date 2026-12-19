@@ -30,3 +30,47 @@ profile-manager-use-selected =
     .accesskey = s
 profile-has-selectable-profiles-title = 他のプロファイルとリンクしているプロファイルは削除できません
 profile-has-selectable-profiles-message = このプロファイルを削除するには、まずこのプロファイルを開き、{ -brand-short-name } メニューのプロファイルセクションから @@[@@プロファイルを管理@@]@@ を選択してください。ここで作成した追加のプロファイルを削除した後、about:profiles へ戻り、このプロファイルを削除してください。
+# Tooltip displayed when hovering a profile in the list.
+# Variables:
+#   $name (String) - Name of the profile.
+#   $path (String) - Path to the profile folder.
+profile-selection-list-item =
+    .tooltiptext = プロファイル: ‘{ $name }’ — パス: ‘{ $path }’
+
+## Prompt displayed when trying to start the application without selecting
+## a profile.
+
+profile-selection-no-profile-selected-title = プロファイルの選択
+profile-selection-no-profile-selected-message = { -brand-short-name } で使用するプロファイルを選択するか、@@New-CMD@@プロファイルを作成してください。
+
+## Prompts displayed when renaming a profile.
+
+profile-selection-rename-title = プロファイル名の変更
+# Variables:
+#   $name (String) - Current name of the profile.
+profile-selection-rename-prompt = プロファイル “{ $name }” の変更後の名前を入力してください:
+profile-selection-invalid-name-title = 無効なプロファイル名
+# Variables:
+#   $name (String) - Profile name entered by the user.
+profile-selection-invalid-name-message = プロファイル名として “{ $name }” を使用することはできません。
+
+## Prompts displayed when deleting a profile.
+
+profile-selection-delete-title = プロファイルの削除
+# Variables:
+#   $path (String) - Path to the profile folder.
+profile-selection-delete-message =
+    プロファイルを削除するとプロファイルの一覧から削除され、元には戻せません。
+    プロファイルの登録だけでなくあなたのユーザー設定や証明書などユーザーデータの入っているプロファイルデータファイルすべてを削除することもできます。この場合にはプロファイルフォルダー “{ $path }” 自体もすべて削除され、元には戻せません。
+    プロファイルのデータファイルも一緒に削除してよろしいですか？
+profile-selection-delete-files-button = ファイルもすべて削除
+profile-selection-dont-delete-files-button = プロファイル登録だけ削除
+profile-selection-deletion-failed-title = 削除失敗
+profile-selection-deletion-failed-message = プロファイルを削除できませんでした。おそらく使用中です。
+
+## Prompt displayed when changes to profiles couldn’t be saved.
+
+profile-selection-flush-failed-title = 変更は保存されません
+profile-selection-flush-failed-message = 予期しないエラーにより変更の保存が妨げられました。
+profile-selection-flush-failed-restart-button = { -brand-short-name } を再起動
+profile-selection-flush-failed-exit-button = 終了

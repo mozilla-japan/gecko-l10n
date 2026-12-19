@@ -35,3 +35,9 @@ primary-password-prompt-message = マスターパスワードを入力してく�
 password-manager-no-username-placeholder = ユーザー名なし
 password-manager-confirm-password-change = パスワード変更の確認
 password-manager-select-username = 更新するログイン情報を選択してください:
+# Shown in the autocomplete popup and context menu for a login without a
+# username, or whose username is shared by several logins.
+# Variables:
+#   $username (String) - The username, or the text of password-manager-no-username-placeholder.
+#   $date (Date) - When the password was last changed.
+password-manager-login-with-date = { $username } ({ DATETIME($date, dateStyle: "medium") })

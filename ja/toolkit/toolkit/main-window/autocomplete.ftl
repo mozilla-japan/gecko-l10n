@@ -26,6 +26,19 @@ autocomplete-import-learn-more = 詳細情報
 # Shown in the dropdown of a login field on a page that is not secure (HTTP).
 autocomplete-insecure-login-warning = この接続は安全ではありません。ここに入力したログイン情報は漏洩する可能性があります。
 
+## Login autocomplete
+
+# Fills a newly generated password into the password field.
+autocomplete-use-generated-password = 安全に生成されたパスワードを使用
+# Shown below the generated password.
+autocomplete-generated-password-will-be-saved = このウェブサイトのパスワードとして { -brand-shorter-name } に保存されます。
+# Shown below a saved login that belongs to the current website.
+autocomplete-login-from-this-website = このウェブサイトから
+# Accessible label for the edit button of a saved login.
+autocomplete-edit-login = ログイン情報を編集
+# Footer of the popup, opens the saved passwords.
+autocomplete-manage-passwords = パスワードを管理
+
 ## Secondary actions shown on form autocomplete dropdown rows.
 ## Gated by the browser.autocomplete.removeRecords.enabled pref.
 

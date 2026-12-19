@@ -107,15 +107,7 @@ should-restart-ok = { -brand-short-name } を今すぐ再起動
 cancel-no-restart-button = キャンセル
 restart-later = 後で再起動
 
-## Extension Control Notifications
-##
-## These strings are used to inform the user
-## about changes made by extensions to browser settings.
-##
-## <img data-l10n-name="icon"/> is going to be replaced by the extension icon.
-##
-## Variables:
-##   $name (string) - Name of the extension
+## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
 # is being controlled by an extension
@@ -163,6 +155,10 @@ extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ 
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
 extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> が { -brand-short-name } のインターネット接続方法を制御しています。
+# This string is shown to notify the user that a setting, such as the password
+# manager, the notifications permission or content blocking, is being
+# controlled by an extension.
+extension-controlling-feature = <strong>{ $name }</strong> がこの設定を制御しています。
 
 ## Preferences UI Search Results
 
@@ -2055,9 +2051,6 @@ data-collection-usage-ping =
     .accesskey = u
 
 ## Privacy Section - Security
-##
-## It is important that wording follows the guidelines outlined on this page:
-## https://developers.google.com/safe-browsing/developers_guide_v2#AcceptableUsage
 
 security-header = セキュリティ
 browsing-protection-group2 =
@@ -2426,7 +2419,7 @@ preferences-etp-advanced-settings-group =
 preferences-etp-customize-button =
     .label = トラッキング防止をカスタマイズ
 preferences-etp-reload-tabs-hint =
-    .message = これらの変更を適用するにはタブを再読み込みしてください。
+    .message = これらの変更を適用するにはタブを再度読み込んでください。
 preferences-etp-reload-tabs-hint-button =
     .label = すべてのタブを再読み込み
 preferences-etp-rfp-warning-message =
