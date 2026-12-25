@@ -542,6 +542,23 @@ identity-description-tls-key-logging-heading = 現在の接続はプライベー
 identity-description-tls-key-logging-message = アプリまたはサービスがこのサイトから暗号化された通信を読み取ることができます。
 identity-more-info-link-text =
     .label = 詳細を表示
+# Variables:
+#   $issuer (String) - The name of the certificate authority that verified the site’s certificate.
+identity-verified-by = 認証局: { $issuer }
+# Variables:
+#   $owner (String) - The name of the organization the site’s certificate was issued to.
+identity-ev-content-owner = 証明書の発行先: { $owner }
+# Variables:
+#   $state (String) - The state or province of the organization the site’s certificate was issued to.
+#   $country (String) - The country of the organization the site’s certificate was issued to.
+identity-state-and-country = { $state }, { $country }
+identity-not-secure-tooltip = この接続は安全ではありません
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-label = 拡張機能 ({ $extensionName })
+# Variables:
+#   $extensionName (String) - The name of the extension that loaded the page.
+identity-extension-tooltip = 拡張機能より読み込まれました: { $extensionName }
 
 ## Window controls
 
