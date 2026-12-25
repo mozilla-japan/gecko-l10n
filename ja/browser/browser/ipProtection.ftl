@@ -127,6 +127,9 @@ ipprotection-holiday-promo-primary-button = VPN を開く
 ipprotection-holiday-promo-secondary-button = 閉じる
 ipprotection-holiday-promo-title-1 = 1 月 31 日まで無制限の VPN を入手
 
+## Holiday Promotion Offramp Callout
+
+
 ## Panel
 
 # Also used for the callout shown in private browsing
@@ -160,6 +163,16 @@ site-rules-inclusion-prompt =
     .message = ルールは設定でいつでも更新できます。
 ipprotection-settings-link =
     .label = 設定
+
+## Auto-on at browser launch in-panel promo
+
+
+## Auto-on at browser launch in about:settings
+
+
+## Auto-on confirmation hint displayed when browser is launched with autostart enabled
+
+ip-protection-auto-on-confirmation-hint = VPN オン
 
 ## Status card
 
@@ -276,11 +289,6 @@ ipprotection-message-body-hide-location = { -brand-product-name } の接続元�
 ipprotection-connection-status-generic-error-title-1 = VPN に接続できませんでした
     .aria-label = VPN に接続できませんでした
 ipprotection-connection-status-try-again-button = 再試行
-# Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
-ipprotection-connection-error-continue-without-vpn = VPN 無しで続ける
-# Shown in place of the error title while the VPN tries to connect again
-ipprotection-connection-status-trying-again-title = 再試行...
-    .aria-label = もう一度試します...
 
 ## IP Protection bandwidth callouts
 

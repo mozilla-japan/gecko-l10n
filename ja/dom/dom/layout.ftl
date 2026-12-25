@@ -121,3 +121,31 @@ css-media-query-invalid-feature-value = メディア特性に不正な値が指�
 
 css-border-radius-too-large-dashed = ‘dashed’ スタイルの border radius が大きすぎます (最大 100000px まで)。実線で描画します。
 css-border-radius-too-large-dotted = ‘dotted’ スタイルの border radius が大きすぎます (最大 100000px まで)。実線で描画します。
+
+## Messages reported for invalid MathML markup.
+## Do not translate the MathML markup, like <mmultiscripts/>.
+
+# Variables:
+#   $childTag (String) - Tag name of the child element that is not allowed.
+#   $parentTag (String) - Tag name of the parent element.
+mathml-invalid-child = 不正なマークアップ: <{ $childTag }> タグを <{ $parentTag }> の子要素として置くことはできません。
+# Variables:
+#   $tagName (String) - Tag name of the element.
+mathml-incorrect-child-count = 不正なマークアップ: <{ $tagName }/> タグの子要素の数が正しくありません。
+mathml-duplicate-mprescripts = 不正なマークアップ: <mmultiscripts/> 内に <mprescripts/> を複数置くことはできません。
+# The first child of <mmultiscripts/> is the base, that is the element to which
+# scripts are attached.
+mathml-no-base = 不正なマークアップ: <mmultiscripts/> 内に Base 要素を 1 個置いてください。
+mathml-sub-sup-mismatch = 不正なマークアップ: <mmultiscripts/> 内の subscript/superscript の組が不完全です。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+#   $tagName (String) - Tag name of the element.
+mathml-attribute-parsing-error = <{ $tagName }/> タグの ‘{ $attribute }’ 属性の値 ‘{ $value }’ のパース中にエラーが発生しました。この属性は無視されます。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+#   $attribute (String) - Name of the attribute.
+mathml-attribute-parsing-error-no-tag = ‘{ $attribute }’ 属性の値 ‘{ $value }’ のパース中にエラーが発生しました。この属性は無視されます。
+# Variables:
+#   $value (String) - Value of the attribute that could not be parsed.
+mathml-length-parsing-error = MathML 属性値 ‘{ $value }’ を長さとしてパース中にエラーが発生しました。この属性は無視されます。
