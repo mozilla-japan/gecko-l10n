@@ -56,24 +56,34 @@ network-request-list-copy-url-params =
 network-request-list-copy-request-data =
     .label = { $method } データをコピー
     .accesskey = D
+network-request-list-copy-data-as-text =
+    .label = テキスト形式でコピー
+    .accesskey = T
+network-request-list-copy-data-as-b64 =
+    .label = Base64 形式でコピー
+    .accesskey = B
+network-request-list-copy-data-as-hex =
+    .label = HEX 形式でコピー
+    .accesskey = H
+
 # The capitalization of “cURL” is part of the official name and should be used
 # throughout all languages. http://en.wikipedia.org/wiki/CURL
 network-request-list-copy-as-curl =
-    .label = cURL としてコピー
+    .label = cURL 形式でコピー
     .accesskey = C
 # Shown on Windows instead of network-request-list-copy-as-curl, together with
 # network-request-list-copy-as-curl-posix.
 network-request-list-copy-as-curl-windows =
-    .label = cURL としてコピー (Windows)
+    .label = cURL 形式でコピー (Windows)
     .accesskey = C
 network-request-list-copy-as-curl-posix =
-    .label = cURL としてコピー (POSIX)
+    .label = cURL 形式でコピー (POSIX)
     .accesskey = X
 network-request-list-copy-as-powershell =
-    .label = PowerShell としてコピー
+    .label = PowerShell 形式でコピー
     .accesskey = S
 network-request-list-copy-as-fetch =
-    .label = fetch としてコピー
+    .label = fetch 形式でコピー
     .accesskey = F
 network-request-list-copy-request-headers =
     .label = 要求ヘッダーをコピー
@@ -85,7 +95,7 @@ network-request-list-copy-response =
     .label = 応答をコピー
     .accesskey = R
 network-request-list-copy-image-as-data-uri =
-    .label = 画像をデータ URI としてコピー
+    .label = 画像をデータ URI 形式でコピー
     .accesskey = I
 network-request-list-copy-all-as-har =
     .label = HAR 形式ですべてコピー

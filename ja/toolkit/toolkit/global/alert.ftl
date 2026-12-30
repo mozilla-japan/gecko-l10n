@@ -10,3 +10,9 @@ alert-settings-title =
 ## Reminder Notifications
 
 notification-default-dismiss = 閉じる
+# Item in the "..." menu of a Windows notification. Opens the notification
+# settings of the browser, to tell it apart from the Windows settings item.
+notification-settings-with-brand = { -brand-short-name } の通知設定
+# Item in the "..." menu of a Windows notification that arrived while the
+# browser was closed. Turns off notifications while the browser is closed.
+notification-disable-when-closed = { -brand-short-name } を開いていないときは通知しない

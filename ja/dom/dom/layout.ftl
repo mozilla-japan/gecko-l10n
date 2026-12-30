@@ -53,6 +53,7 @@ layout-compositor-animation-warning-transform-blocked-by-important-rules = trans
 layout-compositor-animation-warning-opacity-frame-inactive = フレームに ‘opacity’ アニメーションがアクティブであることを示すマークがないため、このコンポジターではアニメーションを実行できません。
 layout-compositor-animation-warning-has-rendering-observer = 要素の描画が -moz-element または SVG clipping/masking により監視されているため、このコンポジターではアニメーションを実行できません。
 layout-compositor-animation-warning-has-current-color = この ‘current-color’ キーフレームを持つコンポジターでは ‘background-color’ のアニメーションを実行できません。
+layout-compositor-animation-warning-maybe-anchor-or-ancestor-of = このコンポジターでは位置アンカーとその祖先要素のアニメーションを実行できません
 
 ## CSS parser errors, reported in the web console.
 ## A single error can combine up to three of these messages, separated by spaces, e.g.
@@ -60,6 +61,8 @@ layout-compositor-animation-warning-has-current-color = この ‘current-color�
 ## $snippet is the CSS source text where the error was found, as written in the
 ## stylesheet, e.g. “color: invalid;”.
 
+# Shown when the text of a CSS error is missing.
+css-error-unknown = CSS のパース中にエラーが発生しました。
 css-declaration-dropped = このスタイル宣言は無視されました。
 css-declaration-skipped = これを無視して次のスタイル宣言を処理します。
 css-declaration-expected = スタイル宣言であるべきところが ‘{ $snippet }’ になっています。
@@ -71,6 +74,7 @@ css-namespace-unexpected-token = @namespace 規則中に不正なトークン �
 css-keyframes-bad-name = @keyframes 規則名の識別子がありません。
 css-import-rule-disallowed = 後で構築されたスタイルシート内の @import 規則はまだ検証されていません。
 css-unknown-font-face-descriptor = @font-face 規則中に不明な記述子 ‘{ $snippet }’ が使用されています。
+css-unknown-view-transition-descriptor = @view-transition 規則中に不明な記述子 ‘{ $snippet }’ が使用されています。
 
 ## CSS parser errors in the descriptors of @property rules.
 ## $snippet is the CSS source text of the descriptor, e.g. “inherits: maybe;”.

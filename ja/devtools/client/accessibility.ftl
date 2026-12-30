@@ -41,7 +41,7 @@ accessibility-prefs-documentation =
 accessibility-simulation-label = シミュレート:
 # Checkbox used to display focusable elements of the page with their tabbing order.
 accessibility-display-tabbing-order = タブ移動順序を表示
-    .title = 要素と、それらの tabindex によるタブ移動順序を表示します。
+    .title = 要素のタブ移動順序とそれらの tabindex を表示します。
 
 ## Items of the menu used to filter the accessibility tree, displaying only
 ## nodes with specific accessibility issues. The selected filters are also
@@ -57,6 +57,8 @@ accessibility-filter-text-label = テキストラベル
 ## Items of the menu used to simulate vision deficiencies. The selected option
 ## is also displayed as the label of the menu button.
 
+# Turns off the simulation.
+accessibility-simulation-none = None
 accessibility-simulation-protanopia = 1 型 2 色覚 (Protanopia)
 accessibility-simulation-deuteranopia = 2 型 2 色覚 (Deuteranopia)
 accessibility-simulation-tritanopia = 3 型 2 色覚 (Tritanopia)
@@ -97,7 +99,7 @@ accessibility-badge-text-label = テキストラベル
 
 ## Sidebar displaying the details of the selected accessible object
 
-accessibility-sidebar-checks-header = チェック
+accessibility-sidebar-checks-header = チェック項目
 accessibility-sidebar-properties-header = プロパティ
 # Displayed in the checks section when the selected node has no
 # accessibility issues.
@@ -119,7 +121,7 @@ accessibility-contrast-error = 計算できません
 # Displayed next to the contrast ratio, when the criteria used to evaluate it is
 # the one for large text. This is lowercase because it’s displayed as a tag.
 accessibility-contrast-large-text = 大きな文字
-    .title = 文字は 14 ポイント以上で太字、または 18 ポイント以上の大きさです。
+    .title = 文字は 14 ポイント以上で、太字または 18 ポイント以上の大きさです。
 
 ## Descriptions of how the contrast ratio rates against the Web Content
 ## Accessibility Guidelines (WCAG). The text between <a> and </a> is a link to

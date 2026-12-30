@@ -230,7 +230,7 @@ intl-regional-prefs = 地域設定
 ## browser instrumentation, user interaction simulation,
 ## and for subscribing to browser-internal events.
 ##
-## See also https://firefox-source-docs.mozilla.org/remote/
+## See also https://source.firefox.dev/docs/remote/
 
 remote-debugging-title = リモートデバッグ (Chromium プロトコル)
 remote-debugging-accepting-connections = 接続の受け入れ
@@ -344,6 +344,7 @@ sandbox-proc-type-content = コンテンツ
 sandbox-proc-type-file = ファイルコンテンツ
 sandbox-proc-type-media-plugin = メディアプラグイン
 sandbox-proc-type-data-decoder = データデコーダー
+sandbox-proc-type-utility = ユーティリティ
 startup-cache-title = 起動時キャッシュ
 startup-cache-disk-cache-path = ディスクキャッシュのパス
 startup-cache-ignore-disk-cache = ディスクキャッシュ無視

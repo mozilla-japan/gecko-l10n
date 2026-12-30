@@ -25,6 +25,8 @@ experimental-features-group-productivity =
     .label = 生産性
 experimental-features-group-newtab-widgets =
     .label = { -firefox-home-brand-name } のウィジェット
+experimental-features-group-privacy =
+    .label = プライバシー保護
 # New Tab Custom Wallpapers
 experimental-features-custom-wallpaper =
     .label = @@NewTab@@の壁紙や背景@@Color@@を選べます
@@ -99,3 +101,11 @@ experimental-features-tab-context-menu-description = タブを右クリックす
 experimental-features-resource-monitor =
     .label = リソースモニター
 experimental-features-resource-monitor-description = 開いたタブのメモリーと CPU の推定消費量をサイドバーに表示し、使用していないタブを解放してリソースの空きを増やします。<a data-l10n-name="connect">フィードバックを共有してください</a>。
+# Copy Clean Link
+experimental-features-copy-clean-link =
+    .label = ‘追跡を除去したリンクをコピー’ を@@Default@@のコピーオプションに設定
+experimental-features-copy-clean-link-description = リンクから自動的にトラッカーなどの不要部分を除去してコピーするように、@@[@@追跡を除去したリンクをコピー@@]@@ 機能を@@Default-@@コピーにします。
+# Custom widgets are widgets that people create by describing them to AI.
+experimental-features-custom-widgets =
+    .label = カスタムウィジェット
+experimental-features-custom-widgets-description = 習慣トラッカーや単語カウンターなど、ホームページやサイドバーに欲しいウィジェットを簡単な操作で構成します。ユーザーのプライバシー保護のため、Mozilla はあなたのウィジェットにアクセスできません。<br/><a data-l10n-name="learn-more">詳細情報</a><br/><a data-l10n-name="connect">フィードバックを共有してください</a>
