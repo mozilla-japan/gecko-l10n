@@ -30,7 +30,6 @@
 -relay-brand-short-name = Relay
 -fakespot-brand-name = Fakespot
 -firefox-enterprise-brand-name = Firefox Enterprise
--solo-ai-brand-name = Solo
 -thunderbird-brand-name = Mozilla Thunderbird
 -thunderbird-brand-short-name = Thunderbird
 -mdn-brand-name = MDN Web Docs
@@ -57,3 +56,6 @@
 # and kept in English.
 -firefoxlabs-brand-name = Firefox Labs
 -smart-window-brand-name = スマート@@Window@@
+# “Account” can be localized, “Mozilla” must be treated as a brand,
+# and kept in English.
+-mozilla-account-brand-name = Mozilla アカウント

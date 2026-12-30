@@ -70,6 +70,9 @@ neterror-search-cta-learn-more = 詳細情報
 ##
 
 neterror-pref-reset = ネットワークセキュリティの設定がこの問題の原因になっている可能性があります。@@DefaultValue@@に戻しますか？
+# Shown in an alert dialog when a load fails and the application doesn’t
+# display an error page instead.
+neterror-alert-load-error = { -brand-short-name } はこのアドレスを読み込めません。
 
 ## Shown on about:neterror and about:certerror when the SSLKEYLOGFILE
 ## environment variable is set, which causes { -brand-short-name } to log TLS
@@ -95,7 +98,7 @@ neterror-short-desc-addon-blocked = 安全のためサイトをブロックし�
 neterror-short-desc-csp-blocked = このページには、セキュリティポリシーによりページへの読み込みが禁止されたコンテンツが含まれています。
 neterror-short-desc-xfo-blocked = このページには、このコンテキストへの読み込みを禁止する X-Frame-Options ポリシーが設定されています。
 neterror-short-desc-inadequate-security = ウェブサイトが不適当なレベルのセキュリティを処理しようとしています。
-neterror-short-desc-network-protocol-error = 修復不能なネットワークプロトコル違反に遭遇しました。
+neterror-short-desc-network-protocol-error = { -brand-short-name } が修復できないネットワークプロトコル違反に遭遇しました。
 neterror-short-desc-http-auth-scheme-disabled = 接続設定により、サイトに要求された認証方式が無効化されています。
 neterror-short-desc-basic-http-auth-disabled = 何者かが偽サイトを装ってあなたの情報を盗み出そうとする可能性があります。また、接続設定が正しくない可能性もあります。
 neterror-short-desc-denied-port-access = セキュリティ上の理由で無効化されているポート番号に対してアクセスしようとしています。
@@ -207,7 +210,7 @@ neterror-unknown-socket-type-client-config = クライアント側の設定エ�
 neterror-not-cached-intro = 要求されたドキュメントは { -brand-short-name } のキャッシュ内にありません。
 neterror-not-cached-sensitive = 安全対策のため、{ -brand-short-name } は注意を要するドキュメントを自動的に再要求しません。
 neterror-not-cached-try-again = @@[@@再試行@@]@@ ボタンをクリックしてドキュメントをウェブサイトから読み込んでください。
-neterror-net-offline = @@[@@再試行@@]@@ ボタンを押してブラウザーをオンラインモードに切り替え、ページを再読み込みしてください。
+neterror-net-offline = @@[@@再試行@@]@@ ボタンを押してブラウザーをオンラインモードに切り替え、ページを再度読み込んでください。
 neterror-proxy-resolve-failure-settings = プロキシー設定が正しいか確認してください。
 neterror-proxy-resolve-failure-connection = コンピューターが有効なネットワークに接続されているか確認してください。
 neterror-proxy-resolve-failure-firewall = ファイアウォールやプロキシーでネットワークが保護されている場合、{ -brand-short-name } によるウェブアクセスが許可されているか確認してください。
@@ -246,7 +249,7 @@ neterror-inadequate-security-code = エラーコード: NS_ERROR_NET_INADEQUATE_
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 # $now (Date) - The current datetime, to be formatted as a date
-neterror-clock-skew-error = あなたのコンピューターは現在の日時を { DATETIME($now, dateStyle: "medium") } だと誤解しており、{ -brand-short-name } の安全な接続を妨げる原因になります。<b>{ $hostname }</b> にアクセスするには、コンピューターの現在の日付と時刻、タイムゾーンを正しいものに更新して、<b>{ $hostname }</b> を再読み込みしてください。
+neterror-clock-skew-error = あなたのコンピューターは現在の日時を { DATETIME($now, dateStyle: "medium") } だと誤解しており、{ -brand-short-name } の安全な接続を妨げる原因になります。<b>{ $hostname }</b> にアクセスするには、コンピューターの現在の日付と時刻、タイムゾーンを正しいものに更新し、<b>{ $hostname }</b> を再度読み込んでください。
 neterror-network-protocol-error-intro = 表示しようとしているページは、ネットワークプロトコルにエラーが検出されたため表示できません。
 neterror-network-protocol-error-contact-website = ウェブサイトの所有者に連絡を取り、この問題を報告してください。
 certerror-expired-cert-second-para = ウェブサイトの証明書が有効期限切れの可能性があるため、{ -brand-short-name } の安全な接続が妨げられています。このサイトを訪問すると、パスワードやメールアドレス、クレジットカードの詳細情報を攻撃者に盗み取られる恐れがあります。
@@ -257,7 +260,7 @@ certerror-unknown-issuer-what-can-you-do-about-it-contact-admin = 組織内の�
 # Variables:
 # $hostname (String) - Hostname of the website to which the user was trying to connect.
 # $now (Date) - The current datetime, to be formatted as a date
-certerror-expired-cert-what-can-you-do-about-it-clock = あなたのコンピューターの時刻は { DATETIME($now, dateStyle: "medium") } に設定されています。正しい日付と時刻、タイムゾーンをコンピューターに設定して、<b>{ $hostname }</b> を再読み込みしてください。
+certerror-expired-cert-what-can-you-do-about-it-clock = あなたのコンピューターの時刻は { DATETIME($now, dateStyle: "medium") } に設定されています。正しい日付と時刻、タイムゾーンをコンピューターに設定し、<b>{ $hostname }</b> を再度読み込んでください。
 certerror-expired-cert-what-can-you-do-about-it-contact-website = すでに正しい時刻が設定されている場合は、ウェブサイトに問題があるため、あなたにできることはありません。ウェブサイトの管理者に問題を報告するのもよいでしょう。
 certerror-bad-cert-domain-what-can-you-do-about-it = この問題はウェブサイトに原因があり、あなたにできることはありません。ウェブサイトの管理者に問題を報告するのもよいでしょう。
 certerror-mitm-what-can-you-do-about-it-antivirus = ウイルス対策ソフトウェアに暗号化された接続をスキャンする機能 (“ウェブスキャン” または “HTTPS スキャン” という機能名) が含まれている場合は、その機能を無効にしてください。無効にしても解決できない場合は、ウイルス対策ソフトウェアを削除して再インストールしてください。
@@ -319,6 +322,9 @@ fp-neterror-http-auth-disabled-what-can-you-do-body = URL を HTTPS に変更し
 fp-neterror-coop-coep-why-did-this-happen-body = 時々、ウェブサイト側で他のサイトとの望まない通信を防止するよう設定されていることがあります。
 fp-learn-more-about-https-connections = HTTPS 接続についての詳細情報
 fp-neterror-vpn-error-title = VPN に接続できませんでした
+# Variables:
+# $hostname (String) - Hostname of the website to which the user was trying to connect.
+fp-neterror-vpn-error-description-1 = もう一度接続を試してください。VPN 無しで接続した場合、{ $hostname } はあなたの位置情報を知ることができます。
 fp-neterror-vpn-error-description = 数分後にもう一度試してください。
 fp-neterror-vpn-error-continue-button = VPN 無しで続ける
     .accesskey = C

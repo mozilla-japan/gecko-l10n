@@ -4,8 +4,13 @@
 
 about-studies-page-title = 調査
 about-studies-status-enabled = これは何？ { -brand-short-name } は時折、調査をインストールして実行することがあります。
-about-studies-status-disabled = 参加している調査の一覧です。新しい調査は実行してません。
+about-studies-status-disabled = 参加している調査の一覧です。新しい調査は実行されません。
 about-studies-learn-more = 詳細情報
+about-studies-update-preferences-button-label =
+    { PLATFORM() ->
+        [windows] 設定を更新
+       *[other] 設定を更新
+    }
 about-studies-list-no-studies = 参加している調査はありません。
 # Title above a list of active studies
 about-studies-list-active-title = 実施中の調査

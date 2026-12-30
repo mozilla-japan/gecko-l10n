@@ -20,7 +20,7 @@ webext-perms-list-intro-unsigned = この未検証の拡張機能はユーザー
 webext-perms-header-required-perms = 必要な権限:
 webext-perms-header-optional-settings = 任意の設定:
 webext-perms-header-update-required-perms = 新たに必要な権限:
-webext-perms-header-optional-required-perms = 新たに追加の許可設定:
+webext-perms-header-optional-required-perms = 新たに追加の権限:
 webext-perms-header-data-collection-perms = 必要なデータ収集:
 webext-perms-header-data-collection-is-none = 任意のデータ収集:
 # This is a header used in the add-ons "update" prompt, shown when the new
@@ -143,7 +143,7 @@ webext-site-perms-description-gated-perms-webserial =
 webext-site-perms-header-with-perms = { $extension } を追加しますか？ この拡張機能は以下の機能を { $hostname } に付与します:
 webext-site-perms-header-unsigned-with-perms = { $extension } を追加しますか？ この拡張機能は検証されていません。悪意のある拡張機能はあなたの機密情報を盗んだり、コンピューターを損傷させることができます。提供元を信用できる場合のみ追加してください。この拡張機能は以下の機能を { $hostname } に付与します:
 
-## These should remain in sync with permissions.NAME.label in sitePermissions.properties
+## These should remain in sync with site-permissions-name-NAME in browser/sitePermissions.ftl
 
 webext-site-perms-midi = MIDI デバイスへのアクセス
 webext-site-perms-midi-sysex = SysEx 対応 MIDI デバイスへのアクセス

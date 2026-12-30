@@ -129,16 +129,16 @@ debugger-editor-unignore-lines =
     .label = 行を無視しない
     .accesskey = n
 debugger-editor-jump-to-generated-location =
-    .label = 生成場所 の位置へジャンプ
+    .label = 生成場所の位置へジャンプ
     .accesskey = m
 debugger-editor-jump-to-original-location =
-    .label = 元の場所 の位置へジャンプ
+    .label = 元の場所の位置へジャンプ
     .accesskey = m
 debugger-editor-add-watch-expression =
     .label = 監視式を追加
     .accesskey = e
 debugger-editor-evaluate-in-console =
-    .label = コンソール内で評価します
+    .label = コンソール内で評価
     .accesskey = v
 debugger-editor-show-inline-preview =
     .label = インラインプレビューを表示
@@ -254,3 +254,10 @@ debugger-source-tree-ignore-outside-directory =
 debugger-source-tree-unignore-outside-directory =
     .label = このディレクトリー以外のファイルを無視しない
     .accesskey = o
+
+## The source editor footer
+
+# Tooltip and accessible name of the lock icon displayed in the editor footer
+# when the selected source is a read-only style sheet.
+debugger-source-footer-readonly-icon =
+    .title = このスタイルシートは読み取り専用のため visibility を切り替えられません。

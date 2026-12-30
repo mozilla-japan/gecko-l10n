@@ -35,7 +35,7 @@ about-webauthn-bio-enrollment-list-subsection-title = 登録:
 about-webauthn-add-bio-enrollment-section-title = @@New-CMD@@生体情報を追加
 about-webauthn-logging-warning = ログにはユーザー名やアカウント情報、ウェブサイトのアドレスなどの個人情報が含まれる可能性があります。共有する前に内容を確認してください。
 # CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
-about-webauthn-logging-scope-note = これは { -brand-short-name } ネイティブの CTAP 実装への要求のみが記録されます。プラットフォームの WebAuthn API やブラウザー拡張への要求は記録しません。
+about-webauthn-logging-scope-note = これは { -brand-short-name } ネイティブの CTAP 実装への要求のみを記録します。プラットフォームの WebAuthn API やブラウザー拡張への要求は記録しません。
 
 ## Results label
 
@@ -126,6 +126,10 @@ about-webauthn-auth-option-null = 未対応
 ## Info fields correspond to the CTAP2 authenticatorGetInfo field member name and definitions found in https://fidoalliance.org/specs/fido-v2.1-ps-20210615/fido-client-to-authenticator-protocol-v2.1-ps-20210615.html#authenticatorGetInfo
 
 about-webauthn-auth-info-vendor-prototype-config-commands = ベンダーの基本的な設定コマンド
+about-webauthn-auth-info-attestation-formats = 証明書の様式
+about-webauthn-auth-info-uv-count-since-last-pin-entry = 最後の PIN 入力からのユーザー検証回数
+# Whether the authenticator requires the user to touch it for several seconds before it can be reset.
+about-webauthn-auth-info-long-touch-for-reset = 長押ししてリセット
 about-webauthn-auth-info-remaining-discoverable-credentials = 発見可能な残りの認証情報
 about-webauthn-auth-info-certifications = 証明書
 about-webauthn-auth-info-uv-modality = 生体認証の様式
@@ -159,11 +163,7 @@ about-webauthn-auth-info-null = 未対応
 # This shows how many the user still has to do.
 # Variables:
 #  $repeatCount (Number): number of tries left
-about-webauthn-samples-still-needed =
-    { $repeatCount ->
-        [one] あと { $repeatCount } 個のサンプルが必要です。
-       *[other] あと { $repeatCount } 個のサンプルが必要です。
-    }
+about-webauthn-samples-still-needed = あと { $repeatCount } 個のサンプルが必要です。
 # Scan (e.g. of fingerprint) was successful.
 about-webauthn-ctap2-enroll-feedback-good = サンプルのスキャンが完了しました。
 

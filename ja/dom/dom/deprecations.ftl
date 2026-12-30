@@ -63,6 +63,8 @@ dom-deprecated-mathml-math-variant = MathML 要素の “mathvariant='{ $value }
 dom-compat-hack-ckeditor4 = CKEditor 4 によるブラウザー検知との互換性のため、iframe 読み込みイベントのタイミングが変更されました
 dom-compat-hack-gwt-rich-text-area = GWT RichTextArea のブラウザー検知との互換性のため、iframe 読み込みイベントのタイミングが変更されました
 dom-compat-hack-old-ze = ZE リッチテキストエディターの古いバージョンとの互換性のため、iframe 読み込みイベントのタイミングが変更されました
+# Do not translate “application/x-moz-file” (a MIME type).
+dom-compat-hack-synology-file-station = Synology File Station のブラウザー検出との互換性のため、application/x-moz-file を DataTransfer.types に追加しました
 
 ## Testing-only messages. There's no need to translate them.
 

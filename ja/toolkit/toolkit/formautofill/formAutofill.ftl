@@ -17,7 +17,7 @@ autofill-edit-payment-method-os-prompt-windows = 保存した支払い方法情�
 autofill-edit-payment-method-os-prompt-other = 保存した支払い方法情報を { -brand-short-name } が表示しようとしています。
 # In macOS, this string is preceded by the operating system with "Firefox is trying to ",
 # and has a period added to its end. Make sure to test in your locale.
-autofill-delete-payment-method-os-prompt-macos = 保存した支払い時方法情報を削除しようとしています
+autofill-delete-payment-method-os-prompt-macos = 保存した支払い方法情報を削除しようとしています
 autofill-delete-payment-method-os-prompt-windows = 保存した支払い方法情報を { -brand-short-name } が削除しようとしています。以下の Windows アカウントへのアクセスを確認してください。
 autofill-delete-payment-method-os-prompt-other = 保存した支払い方法情報を { -brand-short-name } が削除しようとしています。
 # The button leads users to Form Autofill browser preferences.

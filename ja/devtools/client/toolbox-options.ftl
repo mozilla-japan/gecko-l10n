@@ -216,7 +216,7 @@ options-source-maps-tooltip =
     .title = このオプションを有効にすると、ソースがツールにマッピングされます
 # The message shown for settings that trigger page reload and will only apply to the current session
 # This appears underneath the applicable options (e.g. options-disable-javascript-label-2).
-options-context-triggers-page-refresh-temporary = (現在のセッションのみ有効、ページを再読み込みします)
+options-context-triggers-page-refresh-temporary = (現在のセッションのみ有効、ページを再度読み込みます)
 # The message shown for settings that trigger page reload
 # This appears underneath the applicable options (e.g. options-show-user-agent-shadow-dom-label).
 options-context-triggers-page-refresh-persists = (このページを再読み込み)

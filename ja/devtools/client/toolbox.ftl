@@ -15,8 +15,8 @@ toolbox-meatball-menu-dock-bottom-label = 下側に表示
 toolbox-meatball-menu-dock-left-label = 左側に表示
 toolbox-meatball-menu-dock-right-label = 右側に表示
 toolbox-meatball-menu-dock-separate-window-label = @@Window@@分割
-toolbox-meatball-menu-splitconsole-label = コンソールペインを表示
-toolbox-meatball-menu-hideconsole-label = コンソールペインを隠す
+toolbox-meatball-menu-splitconsole-label = 分割コンソールを表示
+toolbox-meatball-menu-hideconsole-label = 分割コンソールを隠す
 toolbox-meatball-menu-settings-label = 設定
 toolbox-meatball-menu-documentation-label = ドキュメント...
 toolbox-meatball-menu-community-label = コミュニティ...
@@ -54,3 +54,11 @@ toolbox-local-mode-notice-add-to-settings-button = 設定に追加
 toolbox-local-mode-notice-try-it-button = 試してみる
 toolbox-local-mode-notice-navigate-to-existing-mapping = 既存のマッピングへ移動
 toolbox-local-mode-notice-always-hide = 今後は表示しない
+
+## The following labels are shown on toolbox startup, when loading
+## DevTools in a tab, via "about:devtools-toolbox?type=..." URLs.
+
+toolbox-onboarding-page-title = 使用上の注意
+toolbox-onboarding-page-message = 開発ツールはユーザーのセキュリティに影響があるため注意して使用しなければなりません。
+toolbox-onboarding-page-checkbox-label = 開発ツールを開こうとするときに警告する
+toolbox-onboarding-page-accept-button = 危険性を承知の上で開発ツールを開く
