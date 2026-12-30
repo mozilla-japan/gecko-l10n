@@ -17,8 +17,8 @@ boxmodel-properties-label = ボックスモデルの@@Property@@
 ## Accessible labels for the button that collapses or expands the list of
 ## properties, depending on its current state.
 
-boxmodel-properties-hide-label = 隠します
-boxmodel-properties-show-label = 表示します
+boxmodel-properties-hide-label = 隠す
+boxmodel-properties-show-label = 表示
 
 ##
 

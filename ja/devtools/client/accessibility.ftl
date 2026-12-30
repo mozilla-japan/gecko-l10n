@@ -58,7 +58,7 @@ accessibility-filter-text-label = テキストラベル
 ## is also displayed as the label of the menu button.
 
 # Turns off the simulation.
-accessibility-simulation-none = None
+accessibility-simulation-none = なし
 accessibility-simulation-protanopia = 1 型 2 色覚 (Protanopia)
 accessibility-simulation-deuteranopia = 2 型 2 色覚 (Deuteranopia)
 accessibility-simulation-tritanopia = 3 型 2 色覚 (Tritanopia)

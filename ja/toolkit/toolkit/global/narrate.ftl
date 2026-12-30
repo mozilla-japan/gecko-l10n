@@ -29,7 +29,7 @@ narrate-rate-input =
 narrate-rate-slow =
     .title = ナレーションを遅くする
 narrate-rate-fast =
-    .title = ナレーションを早くする
+    .title = ナレーションを速くする
 narrate-voice-header = ボイス
 # Default voice is determined by the language of the document.
 narrate-voice-default = @@Default@@

@@ -35,7 +35,7 @@ about-webauthn-bio-enrollment-list-subsection-title = 登録:
 about-webauthn-add-bio-enrollment-section-title = @@New-CMD@@生体情報を追加
 about-webauthn-logging-warning = ログにはユーザー名やアカウント情報、ウェブサイトのアドレスなどの個人情報が含まれる可能性があります。共有する前に内容を確認してください。
 # CTAP (Client to Authenticator Protocol) and WebAuthn are protocol names and should not be translated.
-about-webauthn-logging-scope-note = これは { -brand-short-name } ネイティブの CTAP 実装への要求のみが記録されます。プラットフォームの WebAuthn API やブラウザー拡張への要求は記録しません。
+about-webauthn-logging-scope-note = これは { -brand-short-name } ネイティブの CTAP 実装への要求のみを記録します。プラットフォームの WebAuthn API やブラウザー拡張への要求は記録しません。
 
 ## Results label
 
@@ -163,11 +163,7 @@ about-webauthn-auth-info-null = 未対応
 # This shows how many the user still has to do.
 # Variables:
 #  $repeatCount (Number): number of tries left
-about-webauthn-samples-still-needed =
-    { $repeatCount ->
-        [one] あと { $repeatCount } 個のサンプルが必要です。
-       *[other] あと { $repeatCount } 個のサンプルが必要です。
-    }
+about-webauthn-samples-still-needed = あと { $repeatCount } 個のサンプルが必要です。
 # Scan (e.g. of fingerprint) was successful.
 about-webauthn-ctap2-enroll-feedback-good = サンプルのスキャンが完了しました。
 
