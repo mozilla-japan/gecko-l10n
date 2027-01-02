@@ -18,6 +18,7 @@ customkeys-conflict-confirm = このキーはすでに { $conflict } に割り�
 customkeys-reset-all-confirm = 本当にすべてのキーボードショートカットを初期設定にリセットしてもよろしいですか？
 customkeys-file-duplicate-tab = タブを複製
 customkeys-file-copy-tab-url = タブの URL をコピー
+customkeys-file-unload-tab = タブを解放
 customkeys-file-focus-search = 検索バーを選択
 customkeys-history-reopen-tab = 最後に閉じたタブを開き直す
 customkeys-history-reopen-window = 最後に閉じた@@Window@@を開き直す
@@ -61,6 +62,14 @@ customkeys-edit-find-previous = 前を検索
 customkeys-edit-find-selection = 選択内容を検索
 customkeys-tools-screenshot = スクリーンショットを撮る
 customkeys-tools-lock-windows = プライベート@@Window@@をロック
+customkeys-category-split-view =
+    .heading = 分割ビュー
+customkeys-split-view-add-split-view = 分割ビューを追加
+# Separate is a verb
+customkeys-split-view-separate-split-view = 分割ビューを終了
+# Reverses the order left/right of two split view tabs
+customkeys-split-view-reverse-tabs-split-view = 分割ビューのタブを左右入れ替える
+customkeys-split-view-close-tabs-split-view = 分割ビューのタブを閉じる
 customkeys-category-navigation-2 =
     .heading = ナビゲーション
 customkeys-caution-message = この機能は実験段階のため、期待通りに動作しない可能性があります。

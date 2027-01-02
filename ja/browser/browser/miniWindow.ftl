@@ -84,5 +84,3 @@ mini-window-panel-header = ミニ@@Window@@へ移動する範囲を選んでく�
 mini-window-panel-part-of-page = ページの一部
 # Selection for what to move to a Mini Window
 mini-window-panel-full-page = ページ全体
-mini-window-panel-move-selection = 選択範囲を移動する
-mini-window-panel-move-full-tab = タブ全体を移動する

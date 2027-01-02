@@ -27,6 +27,30 @@ smartwindow-retry-btn = 再試行
 smartwindow-clear-btn = @@New-CMD@@チャット
 smartwindow-signin-btn = ログイン
 
+## Chat errors for limits on Smart Window requests
+
+# Header and body of the chat error shown when Smart Window gets too many
+# requests. The message is sent again on its own after a countdown.
+smartwindow-assistant-error-rate-limit-header = { -smart-window-brand-name }が要求を処理しています
+smartwindow-assistant-error-rate-limit-body = 要求が多すぎます。
+# Shown after smartwindow-assistant-error-rate-limit-body, counting down
+# every second.
+# Variables:
+#   $seconds (Number) - Seconds left before the message is sent again
+smartwindow-assistant-error-rate-limit-countdown = { $seconds } 秒以内に再試行します。
+
+## Chat errors for limits on people who use Smart Window without an account
+
+# Shown when access without an account is turned off on the server.
+smartwindow-assistant-error-guests-disabled-header = アカウントなしでは AI 機能が一時的に利用できません。
+smartwindow-assistant-error-guests-disabled-body = { -mozilla-account-brand-name(capitalization: "sentence") }にログインするかアカウントを作成してください。{ -smart-window-brand-name }での閲覧は続けられます。
+smartwindow-assistant-error-guest-pool-header = アカウントなしでは AI 機能が利用できません
+smartwindow-assistant-error-guest-pool-body = 後でもう一度試すか、続けるには { -mozilla-account-brand-name(capitalization: "sentence") }にログインまたはアカウントを作成してください。
+smartwindow-assistant-error-guest-budget-header = 一日の AI 使用上限に達しました
+# Variables:
+#   $resetTime (Number) - When the limit resets, shown as a local time such as 9:20 PM
+smartwindow-assistant-error-guest-budget-body = アカウントなしの場合、AI 機能には一日の上限があります。{ DATETIME($resetTime, hour: "numeric", minute: "numeric") } 以降に試すか、続けるには { -mozilla-account-brand-name(capitalization: "sentence") }にログインまたはアカウントを作成してください。
+
 ## Assistant Message footer
 
 aiwindow-memories-used = AI メモリーを使用
@@ -152,6 +176,10 @@ action-log-searching-web-with-exa = <a data-l10n-name="exa-link">Exa</a> でウ�
 # should not be translated. The <a> wraps "Exa" as a link to a support
 # article explaining the third-party web search integration.
 action-log-searched-web-with-exa = <a data-l10n-name="exa-link">Exa</a> でウェブを検索しました
+# Shown on a second line under the web search row.
+# Variables
+#   $query (String) - the search query sent to the web search API
+action-log-query-detail = 検索クエリー: { $query }
 # Shown instead of action-log-searched-web-with-exa when Exa both searched the
 # web and wrote the reply shown to the user, rather than the assistant answering
 # from the search results. Exa is the name of a third-party web search API and a
@@ -169,8 +197,6 @@ action-log-completed-steps = { $count } ステップ完了しました
 # Variables
 #   $model (String) - name of the model that answered
 action-log-picked-model = タスクのために選択した AI モデル: { $model }
-# Header of the assistant action log while the assistant picks the model for the response.
-action-log-deciding-model = 最適なモデルの決定
 
 ## Assistant Loader
 

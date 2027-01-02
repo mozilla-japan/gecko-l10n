@@ -30,14 +30,12 @@ ipprotection-feature-introduction-title-privacy = プライバシーの別のレ
 ipprotection-feature-introduction-title-privacy-1 = 組み込み VPN でプライバシーの別のレイヤーを追加
 ipprotection-feature-introduction-link-text-privacy-1 = <a data-l10n-name="learn-more-vpn">{ -brand-product-name } の組み込み VPN</a> はブラウジングの保護に役立ちます。いくつかの場所から選んで接続元のプライバシーを維持しましょう。
 ipprotection-feature-introduction-link-text-privacy-3 = ブラウジングの接続元を隠す場所を複数から選んで <a data-l10n-name="learn-more-vpn">プライバシー保護を強化</a> しましょう。
-# Used for multiple discovery callouts after release of the site inclusions feature
 ipprotection-feature-introduction-description-inclusions = 現在位置を隠してブラウジングの <a data-l10n-name="learn-more-vpn">プライバシー保護を強化</a> しましょう。特定のサイトで VPN をオンまたはオフに設定できます。
 ipprotection-feature-introduction-text-summer-promo-1 = 有効にしてブラウジングのプライバシー保護を維持しましょう。今から 8 月末まで、<a data-l10n-name="summer-promo-link">帯域制限なし</a> でさらに多くの接続場所を選べます。
 ipprotection-feature-introduction-title-summer-promo = 旅行の予定を立てるときはプライバシー保護も一緒に。
 ipprotection-feature-introduction-description-summer-promo = { -brand-product-name } の組み込み VPN でその先へ。8 月末まで、帯域制限なしでさらに多くの接続場所を選択可能です。
 ipprotection-feature-introduction-link-text-private-browsing-2 = 新たな <a data-l10n-name="learn-more-vpn">組み込み VPN</a> を利用すると、プライベート@@Window@@であっても、あなたの現在位置を隠してユーザーデータを保護します。
 ipprotection-feature-introduction-description-private-browsing = プライベート@@Window@@であっても、ユーザーの現在位置を隠してブラウジングのプライバシー保護を強化します。
-# Alternate version of the feature discovery callout copy used after we've released site inclusions for the VPN. Users have the option to turn the VPN on for specific sites only
 ipprotection-feature-introduction-description-private-browsing-3 = 閲覧時の現在位置を隠します。<a data-l10n-name="learn-more-vpn">プライバシー保護を強化</a> したいサイトや位置ベースのブラウジングでは VPN をオンにするルールを設定し、そうでないサイトではオフに設定してください。
 ipprotection-feature-introduction-title-captive-portal = 公衆 Wi-Fi なら { -brand-product-name } の組み込み VPN を試してください。
 ipprotection-feature-introduction-description-captive-portal = 公衆 Wi-Fi であっても、ユーザーの現在位置を隠してプライバシー保護を強化します。
@@ -129,6 +127,17 @@ ipprotection-holiday-promo-title-1 = 1 月 31 日まで無制限の VPN を入�
 
 ## Holiday Promotion Offramp Callout
 
+ipprotection-holiday-promo-offramp-title = Unlimited VPN data ends January 31
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+# "Your monthly limit returns" means the usual monthly data limit applies again starting February 1.
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-description = 公衆 Wi-Fi やお買い物では VPN の利用がブラウジングのプライバシー保護に役立ちます。毎月の { $maxUsage } GB 制限は 2 月 1 日にリセットされます。
+# Variables
+#   $maxUsage (number) - The maximum amount of data a user can use in a month (in GB)
+ipprotection-holiday-promo-offramp-confirmation-title = 組み込み VPN の { $maxUsage } GB 制限は 2 月 1 日にリセットされます。
+# "On public Wi-Fi or shopping?" is short for "Are you on public Wi-Fi or shopping online?".
+ipprotection-holiday-promo-offramp-confirmation-description = 公衆 Wi-Fi やお買い物では VPN の利用がブラウジングのプライバシー保護に役立ちます。
 
 ## Panel
 
@@ -155,6 +164,12 @@ site-rules-status-heading = あなたのルール
 site-rules-description-exclusion = このサイトでは VPN をオフにします
 # Used in the panel when a user navigates to a site where the VPN is on due to a site inclusion
 site-rules-description-inclusion = このサイトでは VPN をオンにします
+# Status shown in the panel when a user navigates to a site where the VPN is off due to a site exclusion
+site-rules-status-on-elsewhere = 他のサイトでは VPN がオン
+    .aria-label = 他のサイトでは VPN がオン
+# Status shown in the panel when a user navigates to a site where the VPN is on due to a site inclusion
+site-rules-status-off-elsewhere = 他のサイトでは VPN がオフ
+    .aria-label = 他のサイトでは VPN がオフ
 # Message shown in the panel the first time a user turns on the VPN, offering to always turn on VPN for the current website
 # Variables
 #   $website (string) - The host of the current website (e.g. "example.com")
@@ -166,13 +181,28 @@ ipprotection-settings-link =
 
 ## Auto-on at browser launch in-panel promo
 
+ip-protection-auto-on-promo =
+    .heading = VPN を自動的にオンにしますか？
+    .message = { -brand-short-name } 起動時に毎回 VPN がオンになります。
+ip-protection-auto-on-promo-button = この設定を使用
+ip-protection-auto-on-promo-success-1 =
+    .heading = 設定を保存しました。{ -brand-short-name } 起動時に VPN がオンになります。
+    .message = この設定はいつでも変更できます。
 
 ## Auto-on at browser launch in about:settings
 
+ip-protection-site-rules-button-2 =
+    .label = VPN ルールを管理
+    .description = VPN を自動的にオンまたはオフにするルールを設定します。
+ip-protection-browser-rules-section =
+    .label = ブラウザールール
+    .description = { -brand-short-name } における VPN の動作ルールを設定します。指定したウェブサイトのルールは常に最初に適用されます。
+ip-protection-auto-on-toggle =
+    .label = { -brand-short-name } 起動時に常に VPN をオンにする
 
 ## Auto-on confirmation hint displayed when browser is launched with autostart enabled
 
-ip-protection-auto-on-confirmation-hint = VPN オン
+ip-protection-auto-on-confirmation-hint = VPN がオンです
 
 ## Status card
 
@@ -256,8 +286,10 @@ ipprotection-connection-status-generic-error-try-again = 後でもう一度試�
 ipprotection-connection-status-network-error-title-1 = インターネット接続を確認してください
     .aria-label = インターネット接続を確認してください
 ipprotection-connection-status-network-error-description = インターネットに接続してから、VPN をオンにしてみてください。
-ipprotection-connection-status-blocked-error-title-1 = VPN の利用不可
-    .aria-label = VPN の利用不可
+ipprotection-connection-status-blocked-error-title-2 = VPN に接続できません
+    .aria-label = VPN に接続できません
+ipprotection-connection-status-blocked-error-title-1 = VPN が利用できません
+    .aria-label = VPN が利用できません
 # "Where" refers to the user's location. It does not refer to apps or devices because the built-in VPN only protects a user's browsing in Firefox
 ipprotection-connection-status-blocked-error-description-1 = この地域では VPN サービスの提供が法律により規制されています。<a data-l10n-name="learn-more-link">詳細情報</a>
 ipprotection-connection-status-blocked-error-description = この地域では VPN サービスの提供が法律により妨げられています。<a data-l10n-name="learn-more-link">詳細情報</a>
@@ -289,6 +321,11 @@ ipprotection-message-body-hide-location = { -brand-product-name } の接続元�
 ipprotection-connection-status-generic-error-title-1 = VPN に接続できませんでした
     .aria-label = VPN に接続できませんでした
 ipprotection-connection-status-try-again-button = 再試行
+ # Label for button that causes the VPN to deactivate the VPN (but any site inclusions continue to use the VPN)
+ipprotection-connection-error-continue-without-vpn-1 = VPN をオフにする
+# Shown in place of the error title while the VPN tries to connect again
+ipprotection-connection-status-trying-again-title-1 = 接続中...
+    .aria-label = 接続中...
 
 ## IP Protection bandwidth callouts
 

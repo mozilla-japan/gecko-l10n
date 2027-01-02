@@ -50,8 +50,9 @@ screenshot-toolbar-button-without-shortcut =
     .label = スクリーンショット
     .tooltiptext = スクリーンショットを撮影します
 
-## The below strings are used to capture keydown events so the strings should
-## not be changed unless the keyboard layout in the locale requires it.
+## These are the letters shown in the copy and download button tooltips.
+## Changing them will not change the shortcut, which always uses the C and S
+## keys, so they should not be changed.
 
 screenshots-component-download-key = S
 screenshots-component-copy-key = C

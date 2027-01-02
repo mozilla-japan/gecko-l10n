@@ -32,6 +32,11 @@ origin-controls-option-always-on =
 
 origin-controls-state-no-access = このサイトのデータの取得と変更: 不可
 origin-controls-state-quarantined = このサイトのデータの取得と変更: { -vendor-short-name } により不許可
+# The extension is blocked on this site by an enterprise policy.
+origin-controls-state-blocked-by-policy = 所属組織により、このサイトでは許可されていません
+# The extension is blocked on this site because it is on a list of sites
+# that only extensions approved by Mozilla may access.
+origin-controls-state-blocked-by-mozilla = { -vendor-short-name } により、このサイトでは許可されていません
 origin-controls-state-always-on = このサイトのデータの取得と変更: 常に可能
 origin-controls-state-when-clicked = このサイトのデータの取得と変更: 権限が必要
 origin-controls-state-hover-run-visit-only = 今回のみ実行

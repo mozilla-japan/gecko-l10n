@@ -8,6 +8,12 @@ navbar-tooltip-instruction =
             [macos] 長押しで履歴を表示します
            *[other] 右クリック、または長押しで履歴を表示します
         }
+# Replaces the "Copy" command and is shown next to "Copy Link" when the
+# selected text includes a link. Copies the selected text rather than the
+# link's URL.
+main-context-menu-copy-selection =
+    .label = 選択範囲をコピー
+    .accesskey = C
 
 ## Back
 
@@ -414,6 +420,14 @@ main-context-menu-manage-passwords =
 main-context-menu-add-engine =
     .label = 検索エンジンを追加
     .accesskey = S
+# Only shown on macOS. Opens the system dictionary popover for the selected
+# text. "Look Up" is the name macOS uses for this command, so it should match
+# the macOS translation of "Look Up “…”" where possible.
+# Variables
+#   $text (String) - The selected text, shortened if it is long.
+main-context-menu-look-up =
+    .label = “{ $text }” を調べる
+
 # Actions menu that appears when selecting text with actions like Ask AI, Search, or Copy.
 main-context-menu-turn-on-actions-menu =
     .label = アクションメニューをオンにする

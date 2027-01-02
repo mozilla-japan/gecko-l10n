@@ -4,6 +4,8 @@
 
 menu-view-genai-chat =
     .label = AI チャットボット
+menu-view-custom-widgets =
+    .label = カスタムウィジェット
 menu-view-contextual-password-manager =
     .label = パスワード
 menu-view-resource-monitor =
@@ -18,6 +20,10 @@ sidebar-options-menu-button =
 # Accessible label for the splitter used to resize the sidebar.
 sidebar-resize-splitter =
     .aria-label = サイドバーのサイズを変更
+# Label for a tab group that has no name, in the open tabs and synced tabs
+# panels.
+sidebar-tab-group-unnamed =
+    .label = @@UnnamedGroup@@
 
 ## Labels for sidebar history panel
 
@@ -254,6 +260,8 @@ sidebar-opentabs-preview-unmute-tab =
 
 sidebar-menu-genai-chat-label =
     .label = AI チャットボット
+sidebar-menu-custom-widgets-label =
+    .label = カスタムウィジェット
 sidebar-menu-history-label =
     .label = 履歴
 sidebar-menu-synced-tabs-label =
@@ -337,6 +345,9 @@ sidebar-syncedtabs-title = 他の端末からのタブ
 # Title of the Open Tabs sidebar panel. "Open tabs" refers to the tabs
 # currently open in the browser.
 sidebar-opentabs-title = 開いているタブ
+# Title of the Custom Widgets sidebar panel, where people create widgets by
+# describing them.
+custom-widgets-title = カスタムウィジェット
 # Title attribute for the pinned tabs section in the Open Tabs sidebar
 # panel.
 sidebar-opentabs-pinned-tabs =
@@ -354,6 +365,34 @@ sidebar-opentabs-current-window-header =
 sidebar-opentabs-window-header =
     .heading = @@Window@@ { $winID }
 sidebar-bookmarks-title = ブックマーク
+
+## Menu in the header of the Custom Widgets sidebar.
+
+# Opens Mozilla Connect to share feedback about custom widgets.
+widget-studio-menu-share-feedback = フィードバックを共有
+# Opens the support page about custom widgets.
+widget-studio-menu-about = カスタムウィジェットについて
+
+## Labels for the synced tabs panel
+
+# Context menu item that opens a copy of a tab group from another device in
+# this window, as a new tab group.
+sidebar-syncedtabs-context-duplicate-tab-group =
+    .label = この端末に複製
+# Variables:
+#   $linkCount (Number) - The number of links in the tab group.
+sidebar-syncedtabs-context-copy-tab-group-links =
+    .label =
+        { $linkCount ->
+            [1] グループ内のリンクをコピー
+           *[other] グループ内の { $linkCount } 件のリンクをコピー
+        }
+# The name of a tab group duplicated from another device. A number is added
+# to tell the copies apart, starting at 1.
+# Variables:
+#   $groupName (String) - The name of the original tab group.
+#   $copyNumber (Number) - The number of this copy.
+sidebar-syncedtabs-duplicate-tab-group-name = { $groupName } ({ $copyNumber })
 
 ## Context for closing synced tabs when hovering over the items
 

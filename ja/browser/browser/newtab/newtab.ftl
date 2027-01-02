@@ -270,6 +270,9 @@ newtab-privacy-message-milestone-year-cta = 保護を表示
 #   $count (number) - Trackers blocked all-time
 newtab-privacy-message-milestone-total = { $count } 個のトラッカーをブロックしました。あなたの望むかたちのプライバシーにおける大きな進捗です。
 newtab-privacy-message-milestone-total-cta = 保護を表示
+# Shown when today's blocked-tracker count reaches the display cap. The widget
+# shows the count, such as "100+", on its own next to this message.
+newtab-privacy-message-daily-cap2 = トラッカーを減らすほどプライバシーが保護されています。
 # Shown when today's blocked-tracker count reaches the display cap ("100+").
 newtab-privacy-message-daily-cap = (今日は 100 個以上のトラッカーをブロックしました。) トラッカーを減らすほどプライバシーが保護されています。
 newtab-privacy-message-daily-cap-cta = 保護を表示
@@ -564,6 +567,47 @@ newtab-widget-wrexhamafc-view-table = 対戦表
 newtab-widget-wrexhamafc-view-fixtures = 試合日程
 # Menu item opening the New Tab customize panel, where wallpapers are chosen.
 newtab-widget-wrexhamafc-menu-wallpapers = 壁紙
+
+## Custom widgets, which people create by describing them in the Custom
+## Widgets sidebar.
+
+# Shown at the end of the “Manage widgets” subpanel of the Customize panel
+# until someone has a custom widget, next to a button that opens the Custom
+# Widgets sidebar, where people describe a widget and Firefox builds it.
+newtab-widget-manage-first-widget-message = はじめてのカスタムウィジェットを作成します
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-first-widget-button =
+    .label = ウィジェットを作成
+# Heading of the section at the end of the “Manage widgets” subpanel of the
+# Customize panel once someone has a custom widget.
+newtab-widget-manage-custom-widgets-title = カスタムウィジェット
+# Button that opens the Custom Widgets sidebar.
+newtab-widget-manage-custom-widgets-button =
+    .label = カスタムウィジェットを管理
+# Button next to the Widgets section heading on New Tab, shown whenever the
+# Custom Widgets feature is available, whether or not the user has created any
+# custom widgets. Opens the Custom Widgets sidebar.
+newtab-widget-section-create-widget-button =
+    .label = ウィジェットを作成
+
+## “About” dialog showing information on a custom widget.
+
+# Context menu item that opens the About dialog for a custom widget.
+newtab-widget-about-menu-item = このウィジェットについて
+newtab-widget-about-title = このカスタムウィジェットについて
+newtab-widget-about-description-label = このウィジェットへの指示内容
+# Followed, on a new line, by the widget’s creation date
+newtab-widget-about-created-label = 作成日
+# Variables:
+#   $date (number) - when the widget was created.
+newtab-widget-about-created-date = { DATETIME($date, month: "short", day: "numeric", year: "numeric") }
+# Followed, on a new line, by the widget’s last update date
+newtab-widget-about-updated-label = 更新日
+# Variables:
+#   $date (number) - when the widget was last updated.
+newtab-widget-about-updated-date = { DATETIME($date, month: "short", day: "numeric", year: "numeric") }
+newtab-widget-about-ai-note = AI も誤ることがあります。ウィジェットが期待通りに動作することを確かめてください。
+newtab-widget-about-close-button = 閉じる
 
 ## Strings for the navigable panels that new tab content area can be
 ## split into.
@@ -1035,7 +1079,7 @@ newtab-wallpaper-abstract-purple-green = 紫色と緑色の明るいグラデー
 newtab-wallpaper-abstract-blue-purple-waves = 青色と紫色の波形の形状
 newtab-wallpaper-abstract-black-waves = 黒色の波形の形状
 
-## Firefox wallpaper descriptions used for screen readers
+## Wallpaper attribution and feature highlight
 
 newtab-wallpaper-category-title-photographs = 写真
 newtab-wallpaper-beach-at-sunrise = 早朝の砂浜
@@ -1087,6 +1131,19 @@ newtab-wallpaper-firefox-sky-light = おだやかな空の下の明るい丘
 # by in your language, if it has one: in Welsh, “CPD Wrecsam”.
 # "crest" refers to the football club's logo (team badge).
 newtab-wallpaper-firefox-wrexham = 赤色の背景に Wrexham AFC のチームクレスト
+
+## Seasonal Firefox wallpaper descriptions used for screen readers.
+## Each wallpaper has a light and a dark variation. The light variation shows
+## the scene during the day and the dark variation shows the same scene at
+## night. Each string describes one variation.
+## “Kit” is the name of the Firefox mascot and should not be translated.
+
+newtab-wallpaper-firefox-seasonal-summer-light = サングラスをかけた Kit が昼間のプールで浮き輪に乗っている
+newtab-wallpaper-firefox-seasonal-summer-dark = サングラスをかけた Kit が夜間のプールで浮き輪に乗っている
+newtab-wallpaper-firefox-seasonal-new-year-light = 明るい空の下で花火を打ち上げている街のほうを向いた Kit が丘の上でパーティホルンを鳴らしている
+newtab-wallpaper-firefox-seasonal-new-year-dark = 夜空を照らす花火を打ち上げている街のほうを向いた Kit が丘の上でパーティホルンを鳴らしている
+newtab-wallpaper-firefox-seasonal-winter-light = ニット帽をかぶった Kit が昼間の雪の中でキツネの形をした雪だるまを見ている
+newtab-wallpaper-firefox-seasonal-winter-dark = ニット帽をかぶった Kit が夜間の雪の中でキツネの形をした雪だるまを見ている
 
 ## Firefox
 
@@ -1343,6 +1400,10 @@ newtab-report-content-requires-payment-subscription =
 newtab-report-content-requires-payment-subscription-learn-more = 詳細情報
 newtab-report-cancel = キャンセル
 newtab-report-submit = 送信
+# Accessible name for the dialog used to report a story or sponsored content.
+# "Report" is a verb here, as in "Report this content".
+newtab-report-dialog-label =
+    .aria-label = この内容を報告
 newtab-toast-thanks-for-reporting =
     .message = ご報告ありがとうございます。
 newtab-toast-widgets-hidden =
@@ -1536,9 +1597,6 @@ newtab-promo-card-dismiss-button =
 newtab-crossword-widget-open-menu-button =
     .title = クロスワードのメニューを開きます
     .aria-label = クロスワードのメニューを開く
-# Context menu item linking to the Particle website, the provider of the
-# crossword. “Particle” is a brand name and should not be translated.
-newtab-crossword-menu-powered-by-particle = Powered by Particle
 
 ## Strings introduced by the Nova redesign of the Timer widget
 
@@ -1836,6 +1894,32 @@ newtab-nova-customization-callout-header = { -brand-product-name } をあなた�
 newtab-nova-customization-callout-message = { -brand-product-name } を新たな装いにする壁紙やライトテーマ、ダークテーマを探索してください。
 newtab-nova-customization-callout-primary-button =
     .label = 外観を選ぶ
+
+## Strings for the New Tab callouts promoting seasonal wallpapers. The call to
+## action opens the New Tab customization panel, where wallpapers and colors
+## can be chosen. The winter variant is shown in the Northern Hemisphere, and
+## the summer variant in the Southern Hemisphere, where New Year’s falls in
+## summer.
+
+# "Cozy season" means the cold months, when people enjoy staying warm and
+# comfortable at home. Do not refer to any specific holiday.
+newtab-seasonal-wallpaper-callout-winter-header = 冬の季節の新しい壁紙です
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "New Year’s" means the celebration at the end
+# of the calendar year. Do not refer to any other holiday, and keep winter and
+# New Year’s equally important.
+newtab-seasonal-wallpaper-callout-winter-message = 雪の風景や新年を祝うものなど、雰囲気に合った壁紙を選んでください。
+# "A splash of summer" means a bright, cheerful bit of summer. The water image
+# isn’t important; the meaning is.
+newtab-seasonal-wallpaper-callout-summer-header = 新しい壁紙が弾ける夏をもたらします
+# "Pick your vibe" means "choose the mood or style you like." Translate to a
+# natural equivalent or remove. "Soaking up the sun" means enjoying sunny summer
+# days, and "ringing in the new year" means celebrating at the end of the
+# calendar year. Translate the meaning, not the words, and keep summer and the
+# new year equally important.
+newtab-seasonal-wallpaper-callout-summer-message = 陽射しを満喫したり新年のベルを鳴らしたり、雰囲気に合った壁紙を選んでください。
+newtab-seasonal-wallpaper-callout-explore-button =
+    .label = 壁紙を探す
 
 ## Strings for the Clock widget
 

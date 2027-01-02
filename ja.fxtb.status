@@ -326,4 +326,5 @@ tbsrc | mail, calendar, chat     99a1a84a (2026-11-24)  mar          sync mail, 
 repo  | target dir               gh-rev   (pushdate)    by           comment
 -------------------------------------------------------------------------------------
 fxsrc | devtools, dom, toolkit   ea781254 (2026-12-28)  mar          sync devtools, dom, toolkit
+fxsrc | browser                  3a93d6dc (2026-12-31)  mar          sync browser
 
