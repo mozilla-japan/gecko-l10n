@@ -559,6 +559,9 @@ identity-extension-label = 拡張機能 ({ $extensionName })
 # Variables:
 #   $extensionName (String) - The name of the extension that loaded the page.
 identity-extension-tooltip = 拡張機能より読み込まれました: { $extensionName }
+# Displayed in the address bar next to the identity icon on secure internal
+# pages (like about:preferences).
+identity-icon-label-brand = { -brand-shorter-name }
 
 ## Window controls
 
@@ -714,7 +717,7 @@ urlbar-result-action-visit = 開く
 # $container (String): the name of the target container
 urlbar-result-action-switch-tab-with-container = タブを表示 · <span>{ $container }</span>
 # Used when the target tab is in a tab group that doesn't have a label.
-urlbar-result-action-tab-group-unnamed = 無名のグループ
+urlbar-result-action-tab-group-unnamed = @@UnnamedGroup@@
 # Allows the user to visit a URL that was previously copied to the clipboard.
 urlbar-result-action-visit-from-clipboard = クリップボードから開く
 # Directs a user to press the Tab key to perform a search with the specified

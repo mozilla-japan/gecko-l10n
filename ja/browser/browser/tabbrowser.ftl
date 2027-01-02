@@ -158,7 +158,7 @@ tabbrowser-confirm-close-all-duplicate-tabs-button-closetabs = タブを閉じ�
 ## Confirmation dialog when reloading a page that was the result of a form
 ## submission.
 
-tabbrowser-confirm-repost-message = このページを表示するにはフォームデータを再度送信する必要があります。フォームデータを再送信すると以前実行した検索、投稿や注文などの処理が繰り返されます。
+tabbrowser-confirm-repost-message = このページを表示するには { -brand-short-name } からフォームデータを再送信する必要があります。フォームデータを再送信すると、以前実行した検索や投稿、注文などの処理が繰り返されます。
 tabbrowser-confirm-repost-resend-button = 再送信
 
 ##
@@ -222,6 +222,10 @@ tabbrowser-manager-current-window-tab-group-expanded =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — 現在の@@Window@@
     .aria-description = { $tabGroupName } — タブグループ
+tabbrowser-manager-current-window-tab-group-collapsed =
+    .label = { $tabGroupName }
+    .tooltiptext = { $tabGroupName } — 現在の@@Window@@
+    .aria-description = { $tabGroupName } — 折りたたまれたタブグループ
 tabbrowser-manager-current-window-tab-group =
     .label = { $tabGroupName }
     .tooltiptext = { $tabGroupName } — 現在の@@Window@@
@@ -265,8 +269,8 @@ tab-group-label-tooltip-expanded = { $tabGroupName } — 展開された
 tab-group-preview-name =
     .aria-label = グループ内のタブ
 tab-context-unnamed-group =
-    .label = 無名のグループ
-tab-group-name-default = 無名のグループ
+    .label = @@UnnamedGroup@@
+tab-group-name-default = @@UnnamedGroup@@
 
 ## Tab Groups
 ## Variables:
@@ -430,6 +434,9 @@ tab-note-preview-edit-icon =
 tab-note-preview-expand = 続きを読む
 tab-note-panel-add-note-new-badge =
     .label = 新機能
+# Shown in the tab hover preview when this tab's contents are being captured
+# by a screen sharing session, for example in a video call.
+tab-preview-is-being-shared = このタブは共有されています
 # Displayed within the tab note edit dialog box when the user has entered more
 # characters than are allowed.
 # Variables:

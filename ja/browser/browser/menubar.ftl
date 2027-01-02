@@ -102,6 +102,8 @@ menu-file-close =
 menu-file-close-window =
     .label = @@Window@@を閉じる
     .accesskey = d
+menu-file-close-all-windows =
+    .label = すべての@@Window@@を閉じる
 menu-file-save-page =
     .label = @@Save-AsCMD@@ページを保存...
     .accesskey = A
@@ -154,6 +156,12 @@ menu-edit-bidi-switch-text-direction =
 ## Edit > Find submenu, only shown on macOS. The macOS menubar doesn't use
 ## access keys, so these strings don't have any.
 
+menu-edit-find-submenu =
+    .label = 検索
+menu-edit-find-next =
+    .label = 次を検索
+menu-edit-find-previous =
+    .label = 前を検索
 menu-edit-use-selection-for-find =
     .label = 選択内容を検索
 

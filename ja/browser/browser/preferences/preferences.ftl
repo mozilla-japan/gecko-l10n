@@ -110,7 +110,7 @@ restart-later = 後で再起動
 ## Browser Restart Dialog
 
 # This string is shown to notify the user that the password manager setting
-# is being controlled by an extension
+# is being controlled by an extension.
 extension-controlling-password-saving = <img data-l10n-name="icon"/> <strong>{ $name }</strong> がこの設定を制御しています。
 # This string is shown to notify the user that their notifications permission
 # is being controlled by an extension.
@@ -123,7 +123,7 @@ extension-controlling-privacy-containers = <img data-l10n-name="icon"/> <strong>
 extension-controlling-websites-content-blocking-all-trackers = <img data-l10n-name="icon"/> <strong>{ $name }</strong> がこの設定を制御しています。
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
-extension-controlling-proxy-config = <img data-l10n-name="icon"/> <strong>{ $name }</strong> が { -brand-short-name } のインターネット接続方法を制御しています。
+extension-controlling-proxy-config = <img data-l10n-name="icon"/> <strong>{ $name }</strong> が { -brand-short-name } のインターネット接続方式を制御しています。
 # This string is shown after the user disables an extension to notify the user
 # how to enable an extension that they disabled.
 #
@@ -154,7 +154,16 @@ extension-controlling-privacy-containers-noicon = <strong>{ $name }</strong> が
 extension-controlling-websites-content-blocking-all-trackers-noicon = <strong>{ $name }</strong> がこの設定を制御しています。
 # This string is shown to notify the user that their proxy configuration preferences
 # are being controlled by an extension.
-extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> が { -brand-short-name } のインターネット接続方法を制御しています。
+extension-controlling-proxy-config-noicon = <strong>{ $name }</strong> が { -brand-short-name } のインターネット接続方式を制御しています。
+# This string is shown to notify the user that their DNS over HTTPS settings
+# are being controlled by an extension.
+extension-controlling-doh-noicon = <strong>{ $name }</strong> が DNS over HTTPS 設定を制御しています。 
+# This string is shown to notify the user that their notifications permission
+# is being controlled by an extension, in the new notifications settings
+# where the message carries no icon.
+# Variables:
+#   $name (string) - Name of the extension controlling the setting.
+extension-controlling-web-notifications-noicon = <strong>{ $name }</strong> がこの設定を制御しています。
 # This string is shown to notify the user that a setting, such as the password
 # manager, the notifications permission or content blocking, is being
 # controlled by an extension.
@@ -167,7 +176,7 @@ search-results-header = 検索結果
 search-results-empty-message2 = 申し訳ありません。“<span data-l10n-name="query"></span>” の設定についての検索結果はありません。
 search-results-help-link = ヘルプが必要な方は、<a data-l10n-name="url">{ -brand-short-name } サポート</a> をご利用ください
 
-## General Section
+## Tabs and browsing page
 
 always-check-default =
     .label = { -brand-short-name } が@@DefaultBrowser@@か確認する
@@ -282,7 +291,28 @@ containers-disable-alert-ok-button = { $tabCount } 個のコンテナータブ�
 
 ##
 
-containers-disable-alert-cancel-button = このままにする
+containers-disable-alert-cancel-button = 有効状態を維持する
+# Title of the confirmation dialog shown before deleting a container.
+# Variables:
+#   $name (string) - Name of the container being deleted.
+containers-delete-alert-title = { $name } コンテナーを削除しますか？
+# Variables:
+#   $tabCount (number) - Number of tabs open in the container that will be closed.
+containers-delete-alert-msg-with-tabs =
+    { $tabCount ->
+        [one] { -brand-short-name } がこのコンテナーで開いているタブを閉じます。このタブの Cookie とサイトデータを消去し、そこで利用していたサイトからログアウトします。
+       *[other] { -brand-short-name } がこのコンテナーで開いている { $tabCount } 個のタブを閉じます。これらのタブの Cookie とサイトデータを消去し、そこで利用していたサイトからログアウトします。
+    }
+containers-delete-alert-msg = { -brand-short-name } がこのコンテナーの Cookie とサイトデータを消去し、そこで利用していたサイトからログアウトします。
+containers-delete-alert-ok-button = 削除
+# Shown after the message of the dialog shown before deleting a container, when
+# the container has browsing history.
+containers-delete-alert-history-kept = このコンテナーを削除しても、その閲覧履歴はコンテナー外で維持されます。
+# Checkbox in the dialog shown before deleting a container. When unchecked, the
+# history of the container is kept and moved outside of any container.
+# Variables:
+#   $pageCount (number) - Number of pages visited in the container.
+containers-delete-alert-history-checkbox = このコンテナー ({ $pageCount } ページ) の閲覧履歴も削除する
 containers-remove-alert-title = このコンテナーを削除しますか？
 # Variables:
 #   $count (number) - Number of tabs that will be closed.
@@ -310,7 +340,7 @@ browser-layout-show-sidebar2 =
 page-navigation-group =
     .label = ページナビゲーション
 
-## General Section - Language & Appearance
+## Languages page
 
 language-and-appearance-header = 言語と外観
 appearance-group2 =
@@ -672,7 +702,7 @@ newsletter-settings-heading =
 newsletter-sign-up-link =
     .label = アカウント登録
 
-## General Section - Performance
+## Tabs and browsing page - Performance
 
 performance-settings-learn-more = 詳細情報
 performance-allow-hw-accel =
@@ -770,11 +800,11 @@ preferences-fonts-advanced-settings =
     .label = 詳細設定
     .accesskey = A
 
-## General Section - Proxy
+## Connection security subpage - Proxy
 
 network-proxy-group2 =
     .label = プロキシー設定
-    .description = { -brand-short-name } のインターネットへの接続方法を設定します。
+    .description = { -brand-short-name } のインターネットへの接続方式を設定します。
 network-proxy-connection-settings2 =
     .label = プロキシーを設定
     .description = これらの設定を変更すると接続の問題の原因となることがあります
@@ -1068,6 +1098,17 @@ containers-sites-card-header =
 containers-sites-add-button =
     .label = ウェブサイトを追加
     .accesskey = w
+# Shown below a site in the list of site-specific containers when the
+# association also applies to its subdomains.
+containers-site-row-with-subdomains = サブドメインを含む
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-edit-button =
+    .title = { $site } を編集
+# Variables:
+#   $site (string) - Domain of the website, for example “example.com”.
+containers-site-remove-button2 =
+    .title = { $site } を削除
 # The dropdown that picks which container a site opens in.
 # Variables:
 #   $site (string) - Domain of the website, for example “example.com”.
@@ -1948,6 +1989,28 @@ notifications-list-header-empty =
 # column headed "Allow notifications". "Always" is used where notifications can
 # also be delivered while Firefox is closed.
 notifications-state-always = 常に許可する
+# Dropdown on each row of the website notifications list, under the column
+# headed "Allow notifications".
+# Variables:
+#   $site (string) - Host of the website the dropdown applies to, e.g. "example.com".
+notifications-site-select =
+    .aria-label = { $site } からの通知
+# Removes the website's stored decision, so it may ask again on a future visit.
+# Variables:
+#   $site (string) - Host of the website to remove, e.g. "example.com".
+notifications-site-remove-button =
+    .title = 削除
+    .aria-label = { $site } を削除
+# Description of a website row whose notification setting is controlled by an
+# enterprise policy, so its dropdown and Remove button are disabled.
+# Variables:
+#   $site (string) - Host of the website, e.g. "example.com".
+notifications-site-locked =
+    .label = { $site }
+    .description = 所属組織により管理されています。
+# Shown under the "Block new requests" checkbox when an enterprise policy
+# controls it, so the checkbox is disabled.
+notifications-block-new-requests-locked = この設定は所属組織により管理されています。
 # Read-only state shown on each row of the website notifications list, in the
 # column headed "Allow notifications". "Allow" is used where notifications
 # cannot be delivered while Firefox is closed.
@@ -1973,6 +2036,9 @@ notifications-no-results-message =
 # closed.
 notifications-option-always =
     .label = 常に許可する
+# The website can send notifications only while the browser is running.
+notifications-option-when-open =
+    .label = { -brand-short-name } が開いているとき
 notifications-option-never =
     .label = 許可しない
 # The website can send notifications. Used when notifications cannot be
@@ -1987,6 +2053,11 @@ notifications-option-allow =
 ## Variables:
 ##   $site (string) - Host of the website that changed, e.g. "example.com".
 
+notifications-announce-always = { $site } を常に許可する設定にしました
+notifications-announce-allow = { $site } を許可する設定にしました
+notifications-announce-when-open = { $site } を { -brand-short-name } が開いているときに許可する設定にしました
+notifications-announce-never = { $site } を許可しない設定にしました
+notifications-announce-removed = { $site } を削除しました
 
 ## Privacy Section - Data Collection
 
@@ -2172,6 +2243,12 @@ preferences-doh-overview-custom =
 preferences-doh-overview-off =
     .label = オフ
     .description = @@Default@@の DNS リゾルバーを利用します。
+preferences-doh-advanced-button-on =
+    .label = 詳細設定
+    .description = DNS over HTTPS はオンです。
+preferences-doh-advanced-button-off =
+    .label = 詳細設定
+    .description = DNS over HTTPS はオフです。
 preferences-doh-advanced-button =
     .label = 詳細設定
 preferences-doh-advanced-section =
@@ -2193,6 +2270,16 @@ preferences-doh-fallback-label =
     .label = 安全な DNS が利用できない場合は常に警告する
 preferences-doh-status-item-off =
     .message = DNS over HTTPS はオフです
+# The message below this heading is one or more preferences-doh-off-reason-* or preferences-doh-heuristic-* sentences.
+preferences-doh-status-item-off-reasons =
+    .heading = DNS over HTTPS はオフです
+# Variables:
+#   $region (string) - The localized name of the region DNS over HTTPS used for this decision, for example Germany.
+preferences-doh-off-reason-region = { $region } では自動 DNS over HTTPS がまだ利用できません。
+preferences-doh-off-reason-region-unknown = { -brand-short-name } のご利用の地域を特定できませんでした。
+preferences-doh-off-reason-user = 以下でオフを選択しています。
+preferences-doh-off-reason-manual = about:config の設定で自動設定を上書きしています。
+preferences-doh-off-reason-pending = { -brand-short-name } がネットワークを確認しています。
 # Variables:
 #   $reason (string) - A string representation of the reason DoH is not active. For example NS_ERROR_UNKNOWN_HOST or TRR_RCODE_FAIL.
 #   $name (string) - The name of the DNS over HTTPS resolver. If a custom resolver is used, the name will be the domain of the URL.
@@ -2230,6 +2317,16 @@ preferences-doh-header2 =
 ## Network conditions that keep DNS over HTTPS off, shown in the message of
 ## preferences-doh-status-item-off-reasons.
 
+preferences-doh-heuristic-google = ご利用のネットワークでは Google SafeSearch が制限されています。
+preferences-doh-heuristic-youtube = ご利用のネットワークでは YouTube 制限モードに制限されています。
+preferences-doh-heuristic-zscaler-canary = ご利用のネットワークでは Zscaler Shift が使用されています。
+preferences-doh-heuristic-canary = ご利用のネットワークが { -brand-short-name } で DNS over HTTPS を使用しないように求めています。
+preferences-doh-heuristic-browser-parent = ペアレンタルコントロールがオンです。
+preferences-doh-heuristic-policy = { -brand-short-name } が所属組織により管理されています。
+preferences-doh-heuristic-vpn = VPN を利用しています。
+preferences-doh-heuristic-proxy = プロキシーを利用しています。
+# NRPT is the Windows Name Resolution Policy Table.
+preferences-doh-heuristic-nrpt = ご使用のシステムでは名前解決ポリシーテーブルの規則が適用されています。
 
 ## Connection and software security section
 

@@ -67,6 +67,16 @@ mr1-onboarding-theme-label-dark = Dark
 mr1-onboarding-theme-label-alpenglow = Alpenglow
 onboarding-theme-primary-button-label = 完了
 
+## Labels for the play/pause toggle that controls animated illustrations on
+## the onboarding screens. The button shows only an icon until it is hovered
+## or focused, then expands to show the label. Clicking it replaces the
+## animations with static images.
+
+onboarding-animations-pause-button =
+    .label = アニメーションを一時停止
+onboarding-animations-play-button =
+    .label = アニメーションを再生
+
 ## Accessible labels for the icon-only play/pause toggle that controls animated
 ## illustrations on the onboarding screen. The button replaces the animation
 ## with a static image when clicked.
@@ -406,7 +416,8 @@ tab-groups-onboarding-saved-groups-no-alltabs-button-title-2 = アドレスバ�
 # The text "list all tabs" refers to the string tabs-toolbar-list-all-tabs
 tab-groups-onboarding-session-restore-title-2 = タブグループは @@[@@タブを一覧表示@@]@@ メニューからいつでも再び開けます。
 tab-groups-onboarding-dismiss = OK
-# "here" refers to the application menu button
+# "here" refers to the Tab Groups toolbar button, or to the application menu
+# button if the Tab Groups button isn't on the toolbar
 tab-groups-onboarding-auto-saved-title = タブグループは自動保存されます。ここで検索してください。
 
 ## Multi Profiles feature onboarding messages
@@ -575,6 +586,29 @@ onboarding-minimal-tabs-tooltip =
 onboarding-minimal-tabs-description =
     .aria-description = ブラウザー@@Window@@の側面に沿って、タブを最小化されたサイドバー内に小さなアイコンのように表示します。
 
+# AI Killswitch screen: present users with the choice to use or block AI features
+onboarding-refresh-ai-killswitch-title = AI はあなたの選択を尊重します
+onboarding-refresh-ai-killswitch-use-label = { -brand-short-name } の AI 機能を利用する
+onboarding-refresh-ai-killswitch-use-body = 組み込みの翻訳機能やタブの整理など。
+onboarding-refresh-ai-killswitch-use-tooltip =
+    .title = 組み込みの翻訳機能やタブの整理などを助けます。
+onboarding-refresh-ai-killswitch-use-description =
+    .aria-description = 組み込みの翻訳機能やタブの整理などを助けます。
+onboarding-refresh-ai-killswitch-block-label = { -brand-short-name } AI 機能をブロックする
+onboarding-refresh-ai-killswitch-block-body = AI 機能とそれらを宣伝するポップアップを隠します。
+onboarding-refresh-ai-killswitch-block-tooltip =
+    .title = AI 機能とそれらを宣伝するポップアップを隠します。
+onboarding-refresh-ai-killswitch-block-description =
+    .aria-description = AI 機能とそれらを宣伝するポップアップを隠します。
+onboarding-refresh-ai-killswitch-block-notice = AI 制御は Google 検索の結果や訪れたサイト上の AI 機能には影響しません。
+onboarding-refresh-ai-killswitch-block-notice-link = 詳細情報
+onboarding-refresh-primary-button-save-start = 保存して閲覧を開始
+
+## Model choice screen
+
+onboarding-refresh-model-choice-title = サイドバーで動作する AI モデルを選んでください。
+onboarding-refresh-dont-use-model-choice = { -brand-short-name } のサイドバーで AI を利用しない
+
 ## Smart window switcher callout
 
 smartwindow-switcher-callout = いつでもスマート@@Window@@とクラシック@@Window@@を切り替えられます。
@@ -650,7 +684,6 @@ hnt-card-pin-body =
 hnt-card-mobile-header = スマートフォンでユーザー保護が組み込まれたブラウザーを使いましょう
 hnt-card-mobile-body = モバイル版 { -brand-product-name } をダウンロードすると、追加のプライバシー保護が得られます。
 hnt-card-mobile-primary-button2 = モバイル版 { -brand-product-name } を入手
-hnt-card-mobile-primary-button = モバイル版 { -brand-product-name } を入手
 hnt-card-wallpaper-header = 新しい壁紙を選びましょう
 hnt-card-wallpaper-body = この画面をお好みの背景で彩ります。
 hnt-card-wallpaper-primary-button = カスタマイズを始める

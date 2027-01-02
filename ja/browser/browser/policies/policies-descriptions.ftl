@@ -39,6 +39,7 @@ policy-ClearOnShutdown = { -brand-short-name } の終了時に閲覧データを
 # Security Algorithm Suite 2.0. ML-KEM-1024 is a post-quantum key agreement
 # algorithm. Neither should be translated.
 policy-CNSA2KeyAgreementEnabled = TLS の CNSA 2.0 ML-KEM-1024 鍵共有を有効にします。
+policy-CompressionDictionaryTransportEnabled = HTTP 圧縮辞書を有効または無効にします。
 policy-ContentAnalysis = データ損失防止エージェントへの接続を有効または無効にします。
 policy-Cookies = ウェブサイトの Cookie の保存を許可するか拒否するか設定します。
 # Containers in this context is referring to container tabs in Firefox.
@@ -90,6 +91,9 @@ policy-EnableTrackingProtection = コンテンツブロッキングを有効ま�
 # “lock” means that the user won’t be able to change this setting
 policy-EncryptedMediaExtensions = Encrypted Media Extensions を有効または無効にし、任意で設定をロックします。
 policy-ExemptDomainFileTypePairsFromFileTypeDownloadWarnings = 指定のドメインで指定のファイル形式のダウンロード警告を無効にします。
+policy-ExtensionInstallAllowlist = 拡張機能インストールのブロックリスト内の “*” のすべての拡張機能から、ブロック対象外の拡張機能 ID を指定します。
+policy-ExtensionInstallBlocklist = インストールできない拡張機能 ID を指定します。すべての拡張機能をブロックするには “*” を使用してください。
+policy-ExtensionInstallForcelist = 自動的にインストールされる拡張機能 ID を指定します。これらは無効化や削除ができません。
 # A “locked” extension can’t be disabled or removed by the user. This policy
 # takes 3 keys (“Install”, ”Uninstall”, ”Locked”), you can either keep them in
 # English or translate them as verbs.

@@ -7,18 +7,18 @@
 ## generic neterror-short-desc-* messages from toolkit/neterror/netError.ftl,
 ## which other applications use.
 
-browser-neterror-short-desc-redirect-loop = このアドレスへの要求に対するサーバーの自動転送設定がループしています。
-browser-neterror-short-desc-client-socket-misconfiguration = このサーバーとの通信方法が不明です。
+browser-neterror-short-desc-redirect-loop = このアドレスへの要求に対するサーバーの自動転送設定のループを { -brand-short-name } が検出しました。
+browser-neterror-short-desc-client-socket-misconfiguration = { -brand-short-name } のこのサーバーとの通信方法が不明です。
 browser-neterror-short-desc-net-reset = ページの読み込み中にサーバーへの接続がリセットされました。
 browser-neterror-short-desc-net-offline = 現在 { -brand-short-name } はオフラインモードで動作しており、このページは表示できません。
-browser-neterror-short-desc-proxy-resolve-failure = プロキシーサーバーが見つかりませんでした。インターネット接続の設定を確認してください。
-browser-neterror-short-desc-proxy-connect-failure = プロキシーサーバーへの接続を拒否されました。インターネット接続の設定を確認してください。
+browser-neterror-short-desc-proxy-resolve-failure = { -brand-short-name } に設定されたプロキシーサーバーが見つかりませんでした。インターネット接続の設定を確認してください。
+browser-neterror-short-desc-proxy-connect-failure = { -brand-short-name } に設定されたプロキシーサーバーへの接続が拒否されました。インターネット接続の設定を確認してください。
 
 ## Short descriptions of page load errors
 ## Variables:
 ##   $url (String) - The address that could not be loaded.
 
-browser-neterror-short-desc-file-not-found = { $url } にはファイルが見つかりませんでした。
+browser-neterror-short-desc-file-not-found = { $url } のファイルが見つかりませんでした。
 
 ## Short descriptions of page load errors
 ## Variables:
@@ -31,7 +31,7 @@ browser-neterror-short-desc-net-timeout = { $hostname } のサーバーからの
 ## Variables:
 ##   $hostAndPort (String) - The host name and port of the server, e.g. "example.com:8080".
 
-browser-neterror-short-desc-connection-failure = { $hostAndPort } のサーバーへの接続を確立できませんでした。
+browser-neterror-short-desc-connection-failure = { $hostAndPort } のサーバーとの接続を確立できませんでした。
 browser-neterror-short-desc-net-interrupt = ページの読み込み中に { $hostAndPort } への接続が切断されました。
 
 ## Short descriptions of page load errors

@@ -85,8 +85,15 @@ genai-shortcut-copy-confirmation = コピーしました
 genai-shortcut-more-actions-button =
     .tooltiptext = 他のオプション
     .aria-label = 他のオプション
+# Screen reader description for panel with actions when selecting text
+genai-shortcut-panel =
+    .aria-label = 選択したテキストへのアクション
 genai-more-actions-panel =
     .aria-label = 表示するアクションを選んでください
+# Header above a list of toggles that choose which actions (Ask AI, Search,
+# Copy) appear in the shortcuts bar when the user selects text. The colon
+# introduces that list, so it doesn't need to read as a standalone sentence.
+genai-more-actions-header = テキスト選択時に表示:
 # $provider (string) - name of the chatbot provider
 genai-more-actions-ai-provider =
     .label = { $provider } に尋ねる
@@ -101,6 +108,8 @@ genai-more-actions-copy =
 genai-more-actions-all-off-notice = テキストを選択してもこのメニューは表示されません。@@[@@設定@@]@@ <span data-l10n-name="chevron"></span> @@[@@タブ@@]@@ から再び表示してください。
 genai-more-actions-manage-settings =
     .label = 設定を管理
+genai-more-actions-turn-off =
+    .label = アクションメニューをオフにする
 genai-selection-callout-title = テキストを強調表示してアクションを選ぶ
 # "Search" and "Copy" are verbs.
 genai-selection-callout-text = テキストを選択して検索またはコピーします。<span data-l10n-name="more-actions">•••</span> メニューで表示するアクションを選んでください。

@@ -61,6 +61,9 @@ site-permissions-name-popup-only = ポップアップ@@Window@@を開く
 site-permissions-name-popup-and-framebusting = ポップアップとサードパーティによるリダイレクト
 site-permissions-name-framebusting-only = サードパーティによるリダイレクト
 site-permissions-name-geo = 位置情報の送信
+# Set by an organization's policy. Lets a site read clipboard contents without
+# showing the "Paste" confirmation.
+site-permissions-name-clipboard-read = クリップボードの読み取り
 site-permissions-name-localhost = この端末へのアクセス
 site-permissions-name-local-network = ローカルネットワーク端末へのアクセス
 site-permissions-name-xr = VR デバイスへのアクセス

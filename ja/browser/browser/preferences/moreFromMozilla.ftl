@@ -39,12 +39,6 @@ more-from-moz-mozilla-monitor-title = { -mozmonitor-brand-name }
 more-from-moz-mozilla-monitor-global-description = 個人情報のデータ侵害があればメールで通知します。
 more-from-moz-mozilla-monitor-button = { -monitor-brand-short-name } を使う
 
-## These strings are for the Solo card in about:preferences moreFromMozilla page
-
-more-from-moz-solo-description = あなたのウェブサイトを AI が無料で作成します。あなただけのカスタムドメインに接続してください。
-more-from-moz-solo-button = { -solo-ai-brand-name } を試す
-more-from-moz-solo-title-2 = { -solo-ai-brand-name } AI ウェブサイトクリエーター
-
 ## These strings are for the MDN card in about:preferences moreFromMozilla page
 
 more-from-moz-mdn-description = 無料の総合的なガイドとリファレンスでウェブ開発を学べます。
@@ -91,9 +85,6 @@ more-from-moz-thunderbird-card =
 more-from-moz-firefox-enterprise-card =
     .label = { -firefox-enterprise-brand-name }
     .description = セキュリティが重要な規制された組織向けのブラウザーのガバナンス。
-more-from-moz-solo-card-1 =
-    .label = { -solo-ai-brand-name }
-    .description = ウェブサイトを即座に制作して、無料であなたのカスタムドメインに接続します。
 more-from-moz-new-products-card2 =
     .label = { -vendor-short-name } の新製品
     .description = 私たちの最新のアイデアと実験的な技術を探索してください。
@@ -109,7 +100,5 @@ more-from-moz-thunderbird-box-link =
     .label = { -thunderbird-brand-short-name } を入手する
 more-from-moz-firefox-enterprise-box-link =
     .label = { -firefox-enterprise-brand-name } について学ぶ
-more-from-moz-solo-box-link =
-    .label = { -solo-ai-brand-name } を試す
 more-from-moz-new-products-box-link =
     .label = 新製品を見る

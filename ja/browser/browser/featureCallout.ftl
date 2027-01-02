@@ -176,15 +176,6 @@ windows-10-eos-sync-callout-primary-advance-button-label = 次へ
 link-preview-onboarding-callout-title = 新機能: リンクを長押ししてプレビュー
 link-preview-onboarding-callout-description = 概要や読了時間などを確認して、リンクにクリックする価値があるか確認できます。右クリックからも選択できます。
 
-## Sidebar Strings
-
-sidebar-button-callout-title = タブのタイトルをサイドバーに表示する
-sidebar-button-callout-subtitle = サイドバーボタンでサイドバーを展開すると、タブのタイトルを確認できます。
-sidebar-button-callout-vertical-tabs = タブを表示するには、ツールバーのサイドバーボタンを選択します。
-sidebar-deprecation-callout-title = 新しくなったサイドバーが間もなく登場
-sidebar-deprecation-callout-subtitle = 現在ご使用のバージョンのサイドバーは段階的に廃止されます。新しいサイドバーをお試しください。より速く、多くのツールにアクセスできます。
-sidebar-deprecation-cta-button = 今すぐ試す
-
 ## Tab Groups Onboarding Strings
 ## These strings appear in a callout shown to users to introduce tab groups,
 ## a feature that lets people organize related tabs into named collections.
@@ -216,6 +207,29 @@ closed-browser-notifications-callout-manage-button = 管理
 closed-browser-notifications-callout-turn-off-button = オフにする
 # Keeps notifications being delivered while the browser is closed.
 closed-browser-notifications-callout-keep-on-button = 維持する
+
+## Custom Widgets callout
+## Shown once after the user turns on Custom Widgets in Firefox Labs, pointing
+## at the Custom Widgets button in the sidebar.
+
+# “Dream up” means to imagine or invent something.
+custom-widgets-callout-title = あなただけのウィジェットを想像してください
+# The examples are widgets users could ask for: a “recipe scaler” changes
+# ingredient amounts for a different number of servings, a “plant tracker”
+# keeps track of watering, and a “movie quiz” is a film trivia game. “Put into
+# words” means “describe”.
+custom-widgets-callout-subtitle = ほしいウィジェットを { -brand-short-name } に指示して作成します。料理の分量調整、植木の成長記録、映画クイズなど、言葉で表してください。
+# Opens the Custom Widgets sidebar, where users describe the widget to create.
+custom-widgets-callout-create-button = ウィジェットを作成
+
+## Sidebar Strings
+
+sidebar-button-callout-title = タブのタイトルをサイドバーに表示する
+sidebar-button-callout-subtitle = サイドバーボタンでサイドバーを展開すると、タブのタイトルを確認できます。
+sidebar-button-callout-vertical-tabs = タブを表示するには、ツールバーのサイドバーボタンを選択します。
+sidebar-deprecation-callout-title = 新しくなったサイドバーが間もなく登場
+sidebar-deprecation-callout-subtitle = 現在ご使用のバージョンのサイドバーは段階的に廃止されます。新しいサイドバーをお試しください。より速く、多くのツールにアクセスできます。
+sidebar-deprecation-cta-button = 今すぐ試す
 
 ## Sidebar Vertical Tabs Strings
 

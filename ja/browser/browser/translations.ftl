@@ -121,7 +121,9 @@ translations-panel-restore-button =
 # selecting a language will translate the page again.
 translations-panel-revisit-to-label = 翻訳先
 
-## Firefox Translations language management in about:preferences.
+## The translation panel appears from the url bar, and this view is the "restore" view
+## that lets a user restore a page to the original language, or translate into another
+## language.
 
 translations-manage-header = 翻訳
 translations-manage-settings-button =
@@ -195,6 +197,19 @@ main-context-menu-translate-link-text =
 main-context-menu-translate-link-text-to-language =
     .label = リンクテキストを { $language } に翻訳
     .accesskey = n
+# Text displayed in the right-click context menu for translating
+# the current page to a yet-to-be-determined language.
+main-context-menu-translate-page =
+    .label = ページを翻訳...
+    .accesskey = l
+# Text displayed in the right-click context menu for translating
+# the current page to a target language.
+#
+# Variables:
+#   $language (string) - The localized display name of the target language
+main-context-menu-translate-page-to-language =
+    .label = ページを { $language } に翻訳
+    .accesskey = l
 # Text displayed in the select translations panel header.
 select-translations-panel-header = 翻訳
 # Text displayed above the from-language dropdown menu.

@@ -5,21 +5,21 @@
 appmenu-update-available2 =
     .label = 更新可能
     .buttonlabel = ダウンロード
-    .buttonaccesskey = D
+    .buttonaccesskey = o
     .secondarybuttonlabel = 閉じる
     .secondarybuttonaccesskey = m
 appmenu-update-available-message2 = { -brand-shorter-name } の最新版をダウンロードできます。
 appmenu-update-manual2 =
     .label = 更新可能
     .buttonlabel = ダウンロード
-    .buttonaccesskey = D
+    .buttonaccesskey = o
     .secondarybuttonlabel = 閉じる
     .secondarybuttonaccesskey = m
 appmenu-update-manual-message2 = { -brand-shorter-name } を自動更新できません。最新版をダウンロードしてください。保存した情報と設定変更は保持されます。
 appmenu-update-unsupported2 =
     .label = 更新不可
-    .buttonlabel = 詳細
-    .buttonaccesskey = L
+    .buttonlabel = 詳細情報
+    .buttonaccesskey = r
     .secondarybuttonlabel = 閉じる
     .secondarybuttonaccesskey = m
 appmenu-update-unsupported-message2 = ご使用の OS は { -brand-shorter-name } の最新版と互換性がありません。
@@ -64,7 +64,7 @@ appmenu-tab-hide-controlled =
     .buttonlabel = タブの非表示を維持
     .buttonaccesskey = K
     .secondarybuttonlabel = 拡張機能を無効化
-    .secondarybuttonaccesskey = D
+    .secondarybuttonaccesskey = x
 
 ## Descriptions of the doorhangers shown when an extension changes a setting.
 ## The <img data-l10n-name="addon-icon"/> element is the icon of the extension.
